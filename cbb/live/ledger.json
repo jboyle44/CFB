@@ -28103,7 +28103,1435 @@
      "edge": 0.2
     }
    ]
+  },
+  "375503": {
+   "gameId": 375503,
+   "date": "2026-12-01T16:00:00.000Z",
+   "home": "West Georgia",
+   "away": "Southern Indiana",
+   "neutral": false,
+   "pick": "West Georgia",
+   "pick_line": "West Georgia -2.5",
+   "spread_home": -2.5,
+   "book": "Draft Kings",
+   "edge": 0.73,
+   "tier": "lean",
+   "tempo_flag": false,
+   "stake": 0,
+   "locked_at": "2026-12-01T03:05:32.405310Z",
+   "recorded_at": "2026-12-01T03:06:20.670265+00:00",
+   "first_spread_home": -2.5,
+   "first_edge": 0.73,
+   "first_at": "2026-12-01T03:05:32.405310Z",
+   "first_pick_line": "West Georgia -2.5",
+   "line_history": [
+    {
+     "at": "2026-12-01T03:05:32.405310Z",
+     "spread_home": -2.5,
+     "edge": 0.73
+    }
+   ]
+  },
+  "372996": {
+   "gameId": 372996,
+   "date": "2026-12-01T22:00:00.000Z",
+   "home": "Georgia",
+   "away": "Boston College",
+   "neutral": false,
+   "pick": "Boston College",
+   "pick_line": "Boston College +8.5",
+   "spread_home": -8.5,
+   "book": "Draft Kings",
+   "edge": 1.61,
+   "tier": "play",
+   "tempo_flag": true,
+   "stake": 1,
+   "locked_at": "2026-12-01T03:05:32.405310Z",
+   "recorded_at": "2026-12-01T03:06:20.670265+00:00",
+   "first_spread_home": -8.5,
+   "first_edge": 1.61,
+   "first_at": "2026-12-01T03:05:32.405310Z",
+   "first_pick_line": "Boston College +8.5",
+   "line_history": [
+    {
+     "at": "2026-12-01T03:05:32.405310Z",
+     "spread_home": -8.5,
+     "edge": 1.61
+    }
+   ]
+  },
+  "372978": {
+   "gameId": 372978,
+   "date": "2026-12-01T23:00:00.000Z",
+   "home": "VMI",
+   "away": "UNC Greensboro",
+   "neutral": false,
+   "pick": "VMI",
+   "pick_line": "VMI -3.5",
+   "spread_home": -3.5,
+   "book": "Draft Kings",
+   "edge": 0.04,
+   "tier": "lean",
+   "tempo_flag": false,
+   "stake": 0,
+   "locked_at": "2026-12-01T03:05:32.405310Z",
+   "recorded_at": "2026-12-01T03:06:20.670265+00:00",
+   "first_spread_home": -3.5,
+   "first_edge": 0.04,
+   "first_at": "2026-12-01T03:05:32.405310Z",
+   "first_pick_line": "VMI -3.5",
+   "line_history": [
+    {
+     "at": "2026-12-01T03:05:32.405310Z",
+     "spread_home": -3.5,
+     "edge": 0.04
+    }
+   ]
+  },
+  "375494": {
+   "gameId": 375494,
+   "date": "2026-12-01T23:30:00.000Z",
+   "home": "St. John's",
+   "away": "Columbia",
+   "neutral": false,
+   "pick": "St. John's",
+   "pick_line": "St. John's -28.5",
+   "spread_home": -28.5,
+   "book": "Draft Kings",
+   "edge": 0.48,
+   "tier": "lean",
+   "tempo_flag": true,
+   "stake": 0,
+   "locked_at": "2026-12-01T03:05:32.405310Z",
+   "recorded_at": "2026-12-01T03:06:20.670265+00:00",
+   "first_spread_home": -28.5,
+   "first_edge": 0.48,
+   "first_at": "2026-12-01T03:05:32.405310Z",
+   "first_pick_line": "St. John's -28.5",
+   "line_history": [
+    {
+     "at": "2026-12-01T03:05:32.405310Z",
+     "spread_home": -28.5,
+     "edge": 0.48
+    }
+   ]
+  },
+  "375491": {
+   "gameId": 375491,
+   "date": "2026-12-01T23:30:00.000Z",
+   "home": "Temple",
+   "away": "Villanova",
+   "neutral": false,
+   "pick": "Temple",
+   "pick_line": "Temple +8.5",
+   "spread_home": 8.5,
+   "book": "Draft Kings",
+   "edge": 0.93,
+   "tier": "lean",
+   "tempo_flag": false,
+   "stake": 0,
+   "locked_at": "2026-12-01T03:05:32.405310Z",
+   "recorded_at": "2026-12-01T03:06:20.670265+00:00",
+   "first_spread_home": 8.5,
+   "first_edge": 0.93,
+   "first_at": "2026-12-01T03:05:32.405310Z",
+   "first_pick_line": "Temple +8.5",
+   "line_history": [
+    {
+     "at": "2026-12-01T03:05:32.405310Z",
+     "spread_home": 8.5,
+     "edge": 0.93
+    }
+   ]
+  },
+  "372989": {
+   "gameId": 372989,
+   "date": "2026-12-02T00:00:00.000Z",
+   "home": "Providence",
+   "away": "Stonehill",
+   "neutral": false,
+   "pick": "Providence",
+   "pick_line": "Providence -32.0",
+   "spread_home": -32.0,
+   "book": "Odds feed (3 books)",
+   "edge": 0.49,
+   "tier": "lean",
+   "tempo_flag": true,
+   "stake": 0,
+   "locked_at": "2026-12-01T03:05:32.405310Z",
+   "recorded_at": "2026-12-01T03:06:20.670265+00:00",
+   "first_spread_home": -32.0,
+   "first_edge": 0.49,
+   "first_at": "2026-12-01T03:05:32.405310Z",
+   "first_pick_line": "Providence -32.0",
+   "line_history": [
+    {
+     "at": "2026-12-01T03:05:32.405310Z",
+     "spread_home": -32.0,
+     "edge": 0.49
+    }
+   ]
+  },
+  "378169": {
+   "gameId": 378169,
+   "date": "2026-12-02T00:00:00.000Z",
+   "home": "Old Dominion",
+   "away": "Drexel",
+   "neutral": false,
+   "pick": "Drexel",
+   "pick_line": "Drexel +5.5",
+   "spread_home": -5.5,
+   "book": "Draft Kings",
+   "edge": 0.2,
+   "tier": "lean",
+   "tempo_flag": false,
+   "stake": 0,
+   "locked_at": "2026-12-01T03:05:32.405310Z",
+   "recorded_at": "2026-12-01T03:06:20.670265+00:00",
+   "first_spread_home": -5.5,
+   "first_edge": 0.2,
+   "first_at": "2026-12-01T03:05:32.405310Z",
+   "first_pick_line": "Drexel +5.5",
+   "line_history": [
+    {
+     "at": "2026-12-01T03:05:32.405310Z",
+     "spread_home": -5.5,
+     "edge": 0.2
+    }
+   ]
+  },
+  "378164": {
+   "gameId": 378164,
+   "date": "2026-12-02T00:00:00.000Z",
+   "home": "Georgia State",
+   "away": "Mercer",
+   "neutral": false,
+   "pick": "Mercer",
+   "pick_line": "Mercer +3.5",
+   "spread_home": -3.5,
+   "book": "Draft Kings",
+   "edge": 0.68,
+   "tier": "lean",
+   "tempo_flag": false,
+   "stake": 0,
+   "locked_at": "2026-12-01T03:05:32.405310Z",
+   "recorded_at": "2026-12-01T03:06:20.670265+00:00",
+   "first_spread_home": -3.5,
+   "first_edge": 0.68,
+   "first_at": "2026-12-01T03:05:32.405310Z",
+   "first_pick_line": "Mercer +3.5",
+   "line_history": [
+    {
+     "at": "2026-12-01T03:05:32.405310Z",
+     "spread_home": -3.5,
+     "edge": 0.68
+    }
+   ]
+  },
+  "372994": {
+   "gameId": 372994,
+   "date": "2026-12-02T00:00:00.000Z",
+   "home": "Tennessee",
+   "away": "Florida State",
+   "neutral": false,
+   "pick": "Florida State",
+   "pick_line": "Florida State +5.5",
+   "spread_home": -5.5,
+   "book": "Draft Kings",
+   "edge": 2.91,
+   "tier": "strong",
+   "tempo_flag": false,
+   "stake": 2,
+   "locked_at": "2026-12-01T03:05:32.405310Z",
+   "recorded_at": "2026-12-01T03:06:20.670265+00:00",
+   "first_spread_home": -5.5,
+   "first_edge": 2.91,
+   "first_at": "2026-12-01T03:05:32.405310Z",
+   "first_pick_line": "Florida State +5.5",
+   "line_history": [
+    {
+     "at": "2026-12-01T03:05:32.405310Z",
+     "spread_home": -5.5,
+     "edge": 2.91
+    }
+   ]
+  },
+  "372981": {
+   "gameId": 372981,
+   "date": "2026-12-02T00:00:00.000Z",
+   "home": "East Carolina",
+   "away": "Richmond",
+   "neutral": false,
+   "pick": "East Carolina",
+   "pick_line": "East Carolina +2.5",
+   "spread_home": 2.5,
+   "book": "DraftKings",
+   "edge": 0.75,
+   "tier": "lean",
+   "tempo_flag": false,
+   "stake": 0,
+   "locked_at": "2026-12-01T03:05:32.405310Z",
+   "recorded_at": "2026-12-01T03:06:20.670265+00:00",
+   "first_spread_home": 2.5,
+   "first_edge": 0.75,
+   "first_at": "2026-12-01T03:05:32.405310Z",
+   "first_pick_line": "East Carolina +2.5",
+   "line_history": [
+    {
+     "at": "2026-12-01T03:05:32.405310Z",
+     "spread_home": 2.5,
+     "edge": 0.75
+    }
+   ]
+  },
+  "372980": {
+   "gameId": 372980,
+   "date": "2026-12-02T00:00:00.000Z",
+   "home": "Rhode Island",
+   "away": "Brown",
+   "neutral": false,
+   "pick": "Brown",
+   "pick_line": "Brown +12.5",
+   "spread_home": -12.5,
+   "book": "Draft Kings",
+   "edge": 1.33,
+   "tier": "play",
+   "tempo_flag": false,
+   "stake": 1,
+   "locked_at": "2026-12-01T03:05:32.405310Z",
+   "recorded_at": "2026-12-01T03:06:20.670265+00:00",
+   "first_spread_home": -12.5,
+   "first_edge": 1.33,
+   "first_at": "2026-12-01T03:05:32.405310Z",
+   "first_pick_line": "Brown +12.5",
+   "line_history": [
+    {
+     "at": "2026-12-01T03:05:32.405310Z",
+     "spread_home": -12.5,
+     "edge": 1.33
+    }
+   ]
+  },
+  "372998": {
+   "gameId": 372998,
+   "date": "2026-12-02T00:00:00.000Z",
+   "home": "Charleston Southern",
+   "away": "The Citadel",
+   "neutral": false,
+   "pick": "The Citadel",
+   "pick_line": "The Citadel +4.0",
+   "spread_home": -4.0,
+   "book": "Odds feed (3 books)",
+   "edge": 0.4,
+   "tier": "lean",
+   "tempo_flag": false,
+   "stake": 0,
+   "locked_at": "2026-12-01T03:05:32.405310Z",
+   "recorded_at": "2026-12-01T03:06:20.670265+00:00",
+   "first_spread_home": -4.0,
+   "first_edge": 0.4,
+   "first_at": "2026-12-01T03:05:32.405310Z",
+   "first_pick_line": "The Citadel +4.0",
+   "line_history": [
+    {
+     "at": "2026-12-01T03:05:32.405310Z",
+     "spread_home": -4.0,
+     "edge": 0.4
+    }
+   ]
+  },
+  "375502": {
+   "gameId": 375502,
+   "date": "2026-12-02T00:00:00.000Z",
+   "home": "Penn State",
+   "away": "UAlbany",
+   "neutral": false,
+   "pick": "UAlbany",
+   "pick_line": "UAlbany +20.5",
+   "spread_home": -20.5,
+   "book": "Draft Kings",
+   "edge": 1.69,
+   "tier": "play",
+   "tempo_flag": false,
+   "stake": 1,
+   "locked_at": "2026-12-01T03:05:32.405310Z",
+   "recorded_at": "2026-12-01T03:06:20.670265+00:00",
+   "first_spread_home": -20.5,
+   "first_edge": 1.69,
+   "first_at": "2026-12-01T03:05:32.405310Z",
+   "first_pick_line": "UAlbany +20.5",
+   "line_history": [
+    {
+     "at": "2026-12-01T03:05:32.405310Z",
+     "spread_home": -20.5,
+     "edge": 1.69
+    }
+   ]
+  },
+  "375509": {
+   "gameId": 375509,
+   "date": "2026-12-02T00:00:00.000Z",
+   "home": "Clemson",
+   "away": "Auburn",
+   "neutral": false,
+   "pick": "Auburn",
+   "pick_line": "Auburn -3.5",
+   "spread_home": 3.5,
+   "book": "Draft Kings",
+   "edge": 0.17,
+   "tier": "lean",
+   "tempo_flag": false,
+   "stake": 0,
+   "locked_at": "2026-12-01T03:05:32.405310Z",
+   "recorded_at": "2026-12-01T03:06:20.670265+00:00",
+   "first_spread_home": 3.5,
+   "first_edge": 0.17,
+   "first_at": "2026-12-01T03:05:32.405310Z",
+   "first_pick_line": "Auburn -3.5",
+   "line_history": [
+    {
+     "at": "2026-12-01T03:05:32.405310Z",
+     "spread_home": 3.5,
+     "edge": 0.17
+    }
+   ]
+  },
+  "375489": {
+   "gameId": 375489,
+   "date": "2026-12-02T00:00:00.000Z",
+   "home": "Purdue",
+   "away": "Iowa",
+   "neutral": false,
+   "pick": "Purdue",
+   "pick_line": "Purdue -1.5",
+   "spread_home": -1.5,
+   "book": "Draft Kings",
+   "edge": 1.27,
+   "tier": "play",
+   "tempo_flag": false,
+   "stake": 1,
+   "locked_at": "2026-12-01T03:05:32.405310Z",
+   "recorded_at": "2026-12-01T03:06:20.670265+00:00",
+   "first_spread_home": -1.5,
+   "first_edge": 1.27,
+   "first_at": "2026-12-01T03:05:32.405310Z",
+   "first_pick_line": "Purdue -1.5",
+   "line_history": [
+    {
+     "at": "2026-12-01T03:05:32.405310Z",
+     "spread_home": -1.5,
+     "edge": 1.27
+    }
+   ]
+  },
+  "375483": {
+   "gameId": 375483,
+   "date": "2026-12-02T00:00:00.000Z",
+   "home": "La Salle",
+   "away": "Wofford",
+   "neutral": false,
+   "pick": "La Salle",
+   "pick_line": "La Salle -5.5",
+   "spread_home": -5.5,
+   "book": "Draft Kings",
+   "edge": 1.26,
+   "tier": "play",
+   "tempo_flag": false,
+   "stake": 1,
+   "locked_at": "2026-12-01T03:05:32.405310Z",
+   "recorded_at": "2026-12-01T03:06:20.670265+00:00",
+   "first_spread_home": -5.5,
+   "first_edge": 1.26,
+   "first_at": "2026-12-01T03:05:32.405310Z",
+   "first_pick_line": "La Salle -5.5",
+   "line_history": [
+    {
+     "at": "2026-12-01T03:05:32.405310Z",
+     "spread_home": -5.5,
+     "edge": 1.26
+    }
+   ]
+  },
+  "375481": {
+   "gameId": 375481,
+   "date": "2026-12-02T00:00:00.000Z",
+   "home": "Troy",
+   "away": "Furman",
+   "neutral": false,
+   "pick": "Furman",
+   "pick_line": "Furman -3.5",
+   "spread_home": 3.5,
+   "book": "Draft Kings",
+   "edge": 1.32,
+   "tier": "play",
+   "tempo_flag": false,
+   "stake": 1,
+   "locked_at": "2026-12-01T03:05:32.405310Z",
+   "recorded_at": "2026-12-01T03:06:20.670265+00:00",
+   "first_spread_home": 3.5,
+   "first_edge": 1.32,
+   "first_at": "2026-12-01T03:05:32.405310Z",
+   "first_pick_line": "Furman -3.5",
+   "line_history": [
+    {
+     "at": "2026-12-01T03:05:32.405310Z",
+     "spread_home": 3.5,
+     "edge": 1.32
+    }
+   ]
+  },
+  "378170": {
+   "gameId": 378170,
+   "date": "2026-12-02T00:00:00.000Z",
+   "home": "Jacksonville State",
+   "away": "Little Rock",
+   "neutral": false,
+   "pick": "Little Rock",
+   "pick_line": "Little Rock +4.5",
+   "spread_home": -4.5,
+   "book": "Draft Kings",
+   "edge": 1.14,
+   "tier": "lean",
+   "tempo_flag": false,
+   "stake": 0,
+   "locked_at": "2026-12-01T03:05:32.405310Z",
+   "recorded_at": "2026-12-01T03:06:20.670265+00:00",
+   "first_spread_home": -4.5,
+   "first_edge": 1.14,
+   "first_at": "2026-12-01T03:05:32.405310Z",
+   "first_pick_line": "Little Rock +4.5",
+   "line_history": [
+    {
+     "at": "2026-12-01T03:05:32.405310Z",
+     "spread_home": -4.5,
+     "edge": 1.14
+    }
+   ]
+  },
+  "372988": {
+   "gameId": 372988,
+   "date": "2026-12-02T00:00:00.000Z",
+   "home": "Missouri",
+   "away": "Pittsburgh",
+   "neutral": false,
+   "pick": "Missouri",
+   "pick_line": "Missouri -7.5",
+   "spread_home": -7.5,
+   "book": "Draft Kings",
+   "edge": 0.23,
+   "tier": "lean",
+   "tempo_flag": false,
+   "stake": 0,
+   "locked_at": "2026-12-01T03:05:32.405310Z",
+   "recorded_at": "2026-12-01T03:06:20.670265+00:00",
+   "first_spread_home": -7.5,
+   "first_edge": 0.23,
+   "first_at": "2026-12-01T03:05:32.405310Z",
+   "first_pick_line": "Missouri -7.5",
+   "line_history": [
+    {
+     "at": "2026-12-01T03:05:32.405310Z",
+     "spread_home": -7.5,
+     "edge": 0.23
+    }
+   ]
+  },
+  "375507": {
+   "gameId": 375507,
+   "date": "2026-12-02T00:00:00.000Z",
+   "home": "Chattanooga",
+   "away": "Alabama A&M",
+   "neutral": false,
+   "pick": "Chattanooga",
+   "pick_line": "Chattanooga -12.0",
+   "spread_home": -12.0,
+   "book": "Odds feed (2 books)",
+   "edge": 2.22,
+   "tier": "strong",
+   "tempo_flag": false,
+   "stake": 2,
+   "locked_at": "2026-12-01T03:05:32.405310Z",
+   "recorded_at": "2026-12-01T03:06:20.670265+00:00",
+   "first_spread_home": -12.0,
+   "first_edge": 2.22,
+   "first_at": "2026-12-01T03:05:32.405310Z",
+   "first_pick_line": "Chattanooga -12.0",
+   "line_history": [
+    {
+     "at": "2026-12-01T03:05:32.405310Z",
+     "spread_home": -12.0,
+     "edge": 2.22
+    }
+   ]
+  },
+  "375492": {
+   "gameId": 375492,
+   "date": "2026-12-02T00:00:00.000Z",
+   "home": "UCF",
+   "away": "Jacksonville",
+   "neutral": false,
+   "pick": "Jacksonville",
+   "pick_line": "Jacksonville +20.5",
+   "spread_home": -20.5,
+   "book": "Draft Kings",
+   "edge": 0.31,
+   "tier": "lean",
+   "tempo_flag": true,
+   "stake": 0,
+   "locked_at": "2026-12-01T03:05:32.405310Z",
+   "recorded_at": "2026-12-01T03:06:20.670265+00:00",
+   "first_spread_home": -20.5,
+   "first_edge": 0.31,
+   "first_at": "2026-12-01T03:05:32.405310Z",
+   "first_pick_line": "Jacksonville +20.5",
+   "line_history": [
+    {
+     "at": "2026-12-01T03:05:32.405310Z",
+     "spread_home": -20.5,
+     "edge": 0.31
+    }
+   ]
+  },
+  "375495": {
+   "gameId": 375495,
+   "date": "2026-12-02T00:00:00.000Z",
+   "home": "West Virginia",
+   "away": "Mercyhurst",
+   "neutral": false,
+   "pick": "Mercyhurst",
+   "pick_line": "Mercyhurst +31.5",
+   "spread_home": -31.5,
+   "book": "Draft Kings",
+   "edge": 0.61,
+   "tier": "lean",
+   "tempo_flag": false,
+   "stake": 0,
+   "locked_at": "2026-12-01T03:05:32.405310Z",
+   "recorded_at": "2026-12-01T03:06:20.670265+00:00",
+   "first_spread_home": -31.5,
+   "first_edge": 0.61,
+   "first_at": "2026-12-01T03:05:32.405310Z",
+   "first_pick_line": "Mercyhurst +31.5",
+   "line_history": [
+    {
+     "at": "2026-12-01T03:05:32.405310Z",
+     "spread_home": -31.5,
+     "edge": 0.61
+    }
+   ]
+  },
+  "375508": {
+   "gameId": 375508,
+   "date": "2026-12-02T00:00:00.000Z",
+   "home": "NC State",
+   "away": "South Carolina",
+   "neutral": false,
+   "pick": "South Carolina",
+   "pick_line": "South Carolina +8.5",
+   "spread_home": -8.5,
+   "book": "Draft Kings",
+   "edge": 0.43,
+   "tier": "lean",
+   "tempo_flag": false,
+   "stake": 0,
+   "locked_at": "2026-12-01T03:05:32.405310Z",
+   "recorded_at": "2026-12-01T03:06:20.670265+00:00",
+   "first_spread_home": -8.5,
+   "first_edge": 0.43,
+   "first_at": "2026-12-01T03:05:32.405310Z",
+   "first_pick_line": "South Carolina +8.5",
+   "line_history": [
+    {
+     "at": "2026-12-01T03:05:32.405310Z",
+     "spread_home": -8.5,
+     "edge": 0.43
+    }
+   ]
+  },
+  "372983": {
+   "gameId": 372983,
+   "date": "2026-12-02T00:00:00.000Z",
+   "home": "Fordham",
+   "away": "Boston University",
+   "neutral": false,
+   "pick": "Boston University",
+   "pick_line": "Boston University +8.5",
+   "spread_home": -8.5,
+   "book": "Odds feed (3 books)",
+   "edge": 0.68,
+   "tier": "lean",
+   "tempo_flag": false,
+   "stake": 0,
+   "locked_at": "2026-12-01T03:05:32.405310Z",
+   "recorded_at": "2026-12-01T03:06:20.670265+00:00",
+   "first_spread_home": -8.5,
+   "first_edge": 0.68,
+   "first_at": "2026-12-01T03:05:32.405310Z",
+   "first_pick_line": "Boston University +8.5",
+   "line_history": [
+    {
+     "at": "2026-12-01T03:05:32.405310Z",
+     "spread_home": -8.5,
+     "edge": 0.68
+    }
+   ]
+  },
+  "372990": {
+   "gameId": 372990,
+   "date": "2026-12-02T00:30:00.000Z",
+   "home": "Marquette",
+   "away": "Wagner",
+   "neutral": false,
+   "pick": "Marquette",
+   "pick_line": "Marquette -36.0",
+   "spread_home": -36.0,
+   "book": "Odds feed (3 books)",
+   "edge": 3.26,
+   "tier": "strong",
+   "tempo_flag": true,
+   "stake": 2,
+   "locked_at": "2026-12-01T03:05:32.405310Z",
+   "recorded_at": "2026-12-01T03:06:20.670265+00:00",
+   "first_spread_home": -36.0,
+   "first_edge": 3.26,
+   "first_at": "2026-12-01T03:05:32.405310Z",
+   "first_pick_line": "Marquette -36.0",
+   "line_history": [
+    {
+     "at": "2026-12-01T03:05:32.405310Z",
+     "spread_home": -36.0,
+     "edge": 3.26
+    }
+   ]
+  },
+  "372977": {
+   "gameId": 372977,
+   "date": "2026-12-02T00:30:00.000Z",
+   "home": "North Carolina",
+   "away": "Arkansas",
+   "neutral": false,
+   "pick": "Arkansas",
+   "pick_line": "Arkansas -1.5",
+   "spread_home": 1.5,
+   "book": "Draft Kings",
+   "edge": 1.63,
+   "tier": "play",
+   "tempo_flag": false,
+   "stake": 1,
+   "locked_at": "2026-12-01T03:05:32.405310Z",
+   "recorded_at": "2026-12-01T03:06:20.670265+00:00",
+   "first_spread_home": 1.5,
+   "first_edge": 1.63,
+   "first_at": "2026-12-01T03:05:32.405310Z",
+   "first_pick_line": "Arkansas -1.5",
+   "line_history": [
+    {
+     "at": "2026-12-01T03:05:32.405310Z",
+     "spread_home": 1.5,
+     "edge": 1.63
+    }
+   ]
+  },
+  "375493": {
+   "gameId": 375493,
+   "date": "2026-12-02T00:30:00.000Z",
+   "home": "Western Kentucky",
+   "away": "Belmont",
+   "neutral": false,
+   "pick": "Western Kentucky",
+   "pick_line": "Western Kentucky -9.5",
+   "spread_home": -9.5,
+   "book": "Draft Kings",
+   "edge": 0.0,
+   "tier": "lean",
+   "tempo_flag": true,
+   "stake": 0,
+   "locked_at": "2026-12-01T03:05:32.405310Z",
+   "recorded_at": "2026-12-01T03:06:20.670265+00:00",
+   "first_spread_home": -9.5,
+   "first_edge": 0.0,
+   "first_at": "2026-12-01T03:05:32.405310Z",
+   "first_pick_line": "Western Kentucky -9.5",
+   "line_history": [
+    {
+     "at": "2026-12-01T03:05:32.405310Z",
+     "spread_home": -9.5,
+     "edge": 0.0
+    }
+   ]
+  },
+  "375480": {
+   "gameId": 375480,
+   "date": "2026-12-02T00:30:00.000Z",
+   "home": "Middle Tennessee",
+   "away": "Tennessee Tech",
+   "neutral": false,
+   "pick": "Tennessee Tech",
+   "pick_line": "Tennessee Tech -2.5",
+   "spread_home": 2.5,
+   "book": "Draft Kings",
+   "edge": 1.0,
+   "tier": "lean",
+   "tempo_flag": false,
+   "stake": 0,
+   "locked_at": "2026-12-01T03:05:32.405310Z",
+   "recorded_at": "2026-12-01T03:06:20.670265+00:00",
+   "first_spread_home": 2.5,
+   "first_edge": 1.0,
+   "first_at": "2026-12-01T03:05:32.405310Z",
+   "first_pick_line": "Tennessee Tech -2.5",
+   "line_history": [
+    {
+     "at": "2026-12-01T03:05:32.405310Z",
+     "spread_home": 2.5,
+     "edge": 1.0
+    }
+   ]
+  },
+  "378166": {
+   "gameId": 378166,
+   "date": "2026-12-02T00:30:00.000Z",
+   "home": "Delaware State",
+   "away": "New Haven",
+   "neutral": false,
+   "pick": "New Haven",
+   "pick_line": "New Haven +1.5",
+   "spread_home": -1.5,
+   "book": "Odds feed (3 books)",
+   "edge": 0.97,
+   "tier": "lean",
+   "tempo_flag": false,
+   "stake": 0,
+   "locked_at": "2026-12-01T03:05:32.405310Z",
+   "recorded_at": "2026-12-01T03:06:20.670265+00:00",
+   "first_spread_home": -1.5,
+   "first_edge": 0.97,
+   "first_at": "2026-12-01T03:05:32.405310Z",
+   "first_pick_line": "New Haven +1.5",
+   "line_history": [
+    {
+     "at": "2026-12-01T03:05:32.405310Z",
+     "spread_home": -1.5,
+     "edge": 0.97
+    }
+   ]
+  },
+  "375484": {
+   "gameId": 375484,
+   "date": "2026-12-02T01:00:00.000Z",
+   "home": "Michigan",
+   "away": "Mississippi Valley State",
+   "neutral": false,
+   "pick": "Michigan",
+   "pick_line": "Michigan -44.5",
+   "spread_home": -44.5,
+   "book": "Odds feed (3 books)",
+   "edge": 2.1,
+   "tier": "strong",
+   "tempo_flag": true,
+   "stake": 2,
+   "locked_at": "2026-12-01T03:05:32.405310Z",
+   "recorded_at": "2026-12-01T03:06:20.670265+00:00",
+   "first_spread_home": -44.5,
+   "first_edge": 2.1,
+   "first_at": "2026-12-01T03:05:32.405310Z",
+   "first_pick_line": "Michigan -44.5",
+   "line_history": [
+    {
+     "at": "2026-12-01T03:05:32.405310Z",
+     "spread_home": -44.5,
+     "edge": 2.1
+    }
+   ]
+  },
+  "375490": {
+   "gameId": 375490,
+   "date": "2026-12-02T01:00:00.000Z",
+   "home": "Indiana",
+   "away": "Rutgers",
+   "neutral": false,
+   "pick": "Indiana",
+   "pick_line": "Indiana -11.5",
+   "spread_home": -11.5,
+   "book": "Draft Kings",
+   "edge": 1.41,
+   "tier": "play",
+   "tempo_flag": false,
+   "stake": 1,
+   "locked_at": "2026-12-01T03:05:32.405310Z",
+   "recorded_at": "2026-12-01T03:06:20.670265+00:00",
+   "first_spread_home": -11.5,
+   "first_edge": 1.41,
+   "first_at": "2026-12-01T03:05:32.405310Z",
+   "first_pick_line": "Indiana -11.5",
+   "line_history": [
+    {
+     "at": "2026-12-01T03:05:32.405310Z",
+     "spread_home": -11.5,
+     "edge": 1.41
+    }
+   ]
+  },
+  "375485": {
+   "gameId": 375485,
+   "date": "2026-12-02T01:00:00.000Z",
+   "home": "Iowa State",
+   "away": "Alcorn State",
+   "neutral": false,
+   "pick": "Iowa State",
+   "pick_line": "Iowa State -40.5",
+   "spread_home": -40.5,
+   "book": "Odds feed (5 books)",
+   "edge": 1.6,
+   "tier": "play",
+   "tempo_flag": false,
+   "stake": 1,
+   "locked_at": "2026-12-01T03:05:32.405310Z",
+   "recorded_at": "2026-12-01T03:06:20.670265+00:00",
+   "first_spread_home": -40.5,
+   "first_edge": 1.6,
+   "first_at": "2026-12-01T03:05:32.405310Z",
+   "first_pick_line": "Iowa State -40.5",
+   "line_history": [
+    {
+     "at": "2026-12-01T03:05:32.405310Z",
+     "spread_home": -40.5,
+     "edge": 1.6
+    }
+   ]
+  },
+  "372984": {
+   "gameId": 372984,
+   "date": "2026-12-02T01:00:00.000Z",
+   "home": "Kansas",
+   "away": "Northern Iowa",
+   "neutral": false,
+   "pick": "Kansas",
+   "pick_line": "Kansas -31.5",
+   "spread_home": -31.5,
+   "book": "Draft Kings",
+   "edge": 0.44,
+   "tier": "lean",
+   "tempo_flag": true,
+   "stake": 0,
+   "locked_at": "2026-12-01T03:05:32.405310Z",
+   "recorded_at": "2026-12-01T03:06:20.670265+00:00",
+   "first_spread_home": -31.5,
+   "first_edge": 0.44,
+   "first_at": "2026-12-01T03:05:32.405310Z",
+   "first_pick_line": "Kansas -31.5",
+   "line_history": [
+    {
+     "at": "2026-12-01T03:05:32.405310Z",
+     "spread_home": -31.5,
+     "edge": 0.44
+    }
+   ]
+  },
+  "375496": {
+   "gameId": 375496,
+   "date": "2026-12-02T01:00:00.000Z",
+   "home": "SMU",
+   "away": "Stephen F. Austin",
+   "neutral": false,
+   "pick": "Stephen F. Austin",
+   "pick_line": "Stephen F. Austin +13.0",
+   "spread_home": -13.0,
+   "book": "Odds feed (2 books)",
+   "edge": 0.09,
+   "tier": "lean",
+   "tempo_flag": true,
+   "stake": 0,
+   "locked_at": "2026-12-01T03:05:32.405310Z",
+   "recorded_at": "2026-12-01T03:06:20.670265+00:00",
+   "first_spread_home": -13.0,
+   "first_edge": 0.09,
+   "first_at": "2026-12-01T03:05:32.405310Z",
+   "first_pick_line": "Stephen F. Austin +13.0",
+   "line_history": [
+    {
+     "at": "2026-12-01T03:05:32.405310Z",
+     "spread_home": -13.0,
+     "edge": 0.09
+    }
+   ]
+  },
+  "375498": {
+   "gameId": 375498,
+   "date": "2026-12-02T01:00:00.000Z",
+   "home": "Abilene Christian",
+   "away": "Pepperdine",
+   "neutral": false,
+   "pick": "Abilene Christian",
+   "pick_line": "Abilene Christian +4.5",
+   "spread_home": 4.5,
+   "book": "Draft Kings",
+   "edge": 0.46,
+   "tier": "lean",
+   "tempo_flag": false,
+   "stake": 0,
+   "locked_at": "2026-12-01T03:05:32.405310Z",
+   "recorded_at": "2026-12-01T03:06:20.670265+00:00",
+   "first_spread_home": 4.5,
+   "first_edge": 0.46,
+   "first_at": "2026-12-01T03:05:32.405310Z",
+   "first_pick_line": "Abilene Christian +4.5",
+   "line_history": [
+    {
+     "at": "2026-12-01T03:05:32.405310Z",
+     "spread_home": 4.5,
+     "edge": 0.46
+    }
+   ]
+  },
+  "372991": {
+   "gameId": 372991,
+   "date": "2026-12-02T01:00:00.000Z",
+   "home": "DePaul",
+   "away": "North Alabama",
+   "neutral": false,
+   "pick": "DePaul",
+   "pick_line": "DePaul -23.5",
+   "spread_home": -23.5,
+   "book": "Draft Kings",
+   "edge": 0.52,
+   "tier": "lean",
+   "tempo_flag": false,
+   "stake": 0,
+   "locked_at": "2026-12-01T03:05:32.405310Z",
+   "recorded_at": "2026-12-01T03:06:20.670265+00:00",
+   "first_spread_home": -23.5,
+   "first_edge": 0.52,
+   "first_at": "2026-12-01T03:05:32.405310Z",
+   "first_pick_line": "DePaul -23.5",
+   "line_history": [
+    {
+     "at": "2026-12-01T03:05:32.405310Z",
+     "spread_home": -23.5,
+     "edge": 0.52
+    }
+   ]
+  },
+  "372985": {
+   "gameId": 372985,
+   "date": "2026-12-02T02:00:00.000Z",
+   "home": "Colorado",
+   "away": "UTEP",
+   "neutral": false,
+   "pick": "UTEP",
+   "pick_line": "UTEP +7.5",
+   "spread_home": -7.5,
+   "book": "Draft Kings",
+   "edge": 0.85,
+   "tier": "lean",
+   "tempo_flag": false,
+   "stake": 0,
+   "locked_at": "2026-12-01T03:05:32.405310Z",
+   "recorded_at": "2026-12-01T03:06:20.670265+00:00",
+   "first_spread_home": -7.5,
+   "first_edge": 0.85,
+   "first_at": "2026-12-01T03:05:32.405310Z",
+   "first_pick_line": "UTEP +7.5",
+   "line_history": [
+    {
+     "at": "2026-12-01T03:05:32.405310Z",
+     "spread_home": -7.5,
+     "edge": 0.85
+    }
+   ]
+  },
+  "372999": {
+   "gameId": 372999,
+   "date": "2026-12-02T02:00:00.000Z",
+   "home": "Air Force",
+   "away": "Denver",
+   "neutral": false,
+   "pick": "Air Force",
+   "pick_line": "Air Force -2.5",
+   "spread_home": -2.5,
+   "book": "Draft Kings",
+   "edge": 1.88,
+   "tier": "play",
+   "tempo_flag": false,
+   "stake": 1,
+   "locked_at": "2026-12-01T03:05:32.405310Z",
+   "recorded_at": "2026-12-01T03:06:20.670265+00:00",
+   "first_spread_home": -2.5,
+   "first_edge": 1.88,
+   "first_at": "2026-12-01T03:05:32.405310Z",
+   "first_pick_line": "Air Force -2.5",
+   "line_history": [
+    {
+     "at": "2026-12-01T03:05:32.405310Z",
+     "spread_home": -2.5,
+     "edge": 1.88
+    }
+   ]
+  },
+  "372987": {
+   "gameId": 372987,
+   "date": "2026-12-02T02:00:00.000Z",
+   "home": "LSU",
+   "away": "Wake Forest",
+   "neutral": false,
+   "pick": "Wake Forest",
+   "pick_line": "Wake Forest +10.5",
+   "spread_home": -10.5,
+   "book": "Draft Kings",
+   "edge": 0.72,
+   "tier": "lean",
+   "tempo_flag": true,
+   "stake": 0,
+   "locked_at": "2026-12-01T03:05:32.405310Z",
+   "recorded_at": "2026-12-01T03:06:20.670265+00:00",
+   "first_spread_home": -10.5,
+   "first_edge": 0.72,
+   "first_at": "2026-12-01T03:05:32.405310Z",
+   "first_pick_line": "Wake Forest +10.5",
+   "line_history": [
+    {
+     "at": "2026-12-01T03:05:32.405310Z",
+     "spread_home": -10.5,
+     "edge": 0.72
+    }
+   ]
+  },
+  "378165": {
+   "gameId": 378165,
+   "date": "2026-12-02T02:00:00.000Z",
+   "home": "Colorado State",
+   "away": "UT Arlington",
+   "neutral": false,
+   "pick": "UT Arlington",
+   "pick_line": "UT Arlington +13.5",
+   "spread_home": -13.5,
+   "book": "Draft Kings",
+   "edge": 0.06,
+   "tier": "lean",
+   "tempo_flag": false,
+   "stake": 0,
+   "locked_at": "2026-12-01T03:05:32.405310Z",
+   "recorded_at": "2026-12-01T03:06:20.670265+00:00",
+   "first_spread_home": -13.5,
+   "first_edge": 0.06,
+   "first_at": "2026-12-01T03:05:32.405310Z",
+   "first_pick_line": "UT Arlington +13.5",
+   "line_history": [
+    {
+     "at": "2026-12-01T03:05:32.405310Z",
+     "spread_home": -13.5,
+     "edge": 0.06
+    }
+   ]
+  },
+  "375487": {
+   "gameId": 375487,
+   "date": "2026-12-02T02:00:00.000Z",
+   "home": "Northwestern",
+   "away": "Wisconsin",
+   "neutral": false,
+   "pick": "Wisconsin",
+   "pick_line": "Wisconsin -6.5",
+   "spread_home": 6.5,
+   "book": "Draft Kings",
+   "edge": 1.96,
+   "tier": "play",
+   "tempo_flag": false,
+   "stake": 1,
+   "locked_at": "2026-12-01T03:05:32.405310Z",
+   "recorded_at": "2026-12-01T03:06:20.670265+00:00",
+   "first_spread_home": 6.5,
+   "first_edge": 1.96,
+   "first_at": "2026-12-01T03:05:32.405310Z",
+   "first_pick_line": "Wisconsin -6.5",
+   "line_history": [
+    {
+     "at": "2026-12-01T03:05:32.405310Z",
+     "spread_home": 6.5,
+     "edge": 1.96
+    }
+   ]
+  },
+  "372993": {
+   "gameId": 372993,
+   "date": "2026-12-02T02:00:00.000Z",
+   "home": "Louisville",
+   "away": "Texas",
+   "neutral": false,
+   "pick": "Texas",
+   "pick_line": "Texas +4.5",
+   "spread_home": -4.5,
+   "book": "Draft Kings",
+   "edge": 0.68,
+   "tier": "lean",
+   "tempo_flag": false,
+   "stake": 0,
+   "locked_at": "2026-12-01T03:05:32.405310Z",
+   "recorded_at": "2026-12-01T03:06:20.670265+00:00",
+   "first_spread_home": -4.5,
+   "first_edge": 0.68,
+   "first_at": "2026-12-01T03:05:32.405310Z",
+   "first_pick_line": "Texas +4.5",
+   "line_history": [
+    {
+     "at": "2026-12-01T03:05:32.405310Z",
+     "spread_home": -4.5,
+     "edge": 0.68
+    }
+   ]
+  },
+  "372986": {
+   "gameId": 372986,
+   "date": "2026-12-02T02:00:00.000Z",
+   "home": "Arizona",
+   "away": "New Orleans",
+   "neutral": false,
+   "pick": "Arizona",
+   "pick_line": "Arizona -36.5",
+   "spread_home": -36.5,
+   "book": "Draft Kings",
+   "edge": 0.27,
+   "tier": "lean",
+   "tempo_flag": false,
+   "stake": 0,
+   "locked_at": "2026-12-01T03:05:32.405310Z",
+   "recorded_at": "2026-12-01T03:06:20.670265+00:00",
+   "first_spread_home": -36.5,
+   "first_edge": 0.27,
+   "first_at": "2026-12-01T03:05:32.405310Z",
+   "first_pick_line": "Arizona -36.5",
+   "line_history": [
+    {
+     "at": "2026-12-01T03:05:32.405310Z",
+     "spread_home": -36.5,
+     "edge": 0.27
+    }
+   ]
+  },
+  "375510": {
+   "gameId": 375510,
+   "date": "2026-12-02T02:00:00.000Z",
+   "home": "Virginia Tech",
+   "away": "Ole Miss",
+   "neutral": false,
+   "pick": "Ole Miss",
+   "pick_line": "Ole Miss +1.5",
+   "spread_home": -1.5,
+   "book": "Draft Kings",
+   "edge": 0.17,
+   "tier": "lean",
+   "tempo_flag": false,
+   "stake": 0,
+   "locked_at": "2026-12-01T03:05:32.405310Z",
+   "recorded_at": "2026-12-01T03:06:20.670265+00:00",
+   "first_spread_home": -1.5,
+   "first_edge": 0.17,
+   "first_at": "2026-12-01T03:05:32.405310Z",
+   "first_pick_line": "Ole Miss +1.5",
+   "line_history": [
+    {
+     "at": "2026-12-01T03:05:32.405310Z",
+     "spread_home": -1.5,
+     "edge": 0.17
+    }
+   ]
+  },
+  "372979": {
+   "gameId": 372979,
+   "date": "2026-12-02T02:00:00.000Z",
+   "home": "UC Davis",
+   "away": "Portland",
+   "neutral": false,
+   "pick": "UC Davis",
+   "pick_line": "UC Davis -3.5",
+   "spread_home": -3.5,
+   "book": "Draft Kings",
+   "edge": 2.31,
+   "tier": "strong",
+   "tempo_flag": false,
+   "stake": 2,
+   "locked_at": "2026-12-01T03:05:32.405310Z",
+   "recorded_at": "2026-12-01T03:06:20.670265+00:00",
+   "first_spread_home": -3.5,
+   "first_edge": 2.31,
+   "first_at": "2026-12-01T03:05:32.405310Z",
+   "first_pick_line": "UC Davis -3.5",
+   "line_history": [
+    {
+     "at": "2026-12-01T03:05:32.405310Z",
+     "spread_home": -3.5,
+     "edge": 2.31
+    }
+   ]
+  },
+  "372995": {
+   "gameId": 372995,
+   "date": "2026-12-02T02:00:00.000Z",
+   "home": "Oklahoma",
+   "away": "Syracuse",
+   "neutral": false,
+   "pick": "Oklahoma",
+   "pick_line": "Oklahoma -5.5",
+   "spread_home": -5.5,
+   "book": "Draft Kings",
+   "edge": 0.49,
+   "tier": "lean",
+   "tempo_flag": false,
+   "stake": 0,
+   "locked_at": "2026-12-01T03:05:32.405310Z",
+   "recorded_at": "2026-12-01T03:06:20.670265+00:00",
+   "first_spread_home": -5.5,
+   "first_edge": 0.49,
+   "first_at": "2026-12-01T03:05:32.405310Z",
+   "first_pick_line": "Oklahoma -5.5",
+   "line_history": [
+    {
+     "at": "2026-12-01T03:05:32.405310Z",
+     "spread_home": -5.5,
+     "edge": 0.49
+    }
+   ]
+  },
+  "372997": {
+   "gameId": 372997,
+   "date": "2026-12-02T02:30:00.000Z",
+   "home": "Florida",
+   "away": "Duke",
+   "neutral": false,
+   "pick": "Florida",
+   "pick_line": "Florida -3.5",
+   "spread_home": -3.5,
+   "book": "Draft Kings",
+   "edge": 0.89,
+   "tier": "lean",
+   "tempo_flag": false,
+   "stake": 0,
+   "locked_at": "2026-12-01T03:05:32.405310Z",
+   "recorded_at": "2026-12-01T03:06:20.670265+00:00",
+   "first_spread_home": -3.5,
+   "first_edge": 0.89,
+   "first_at": "2026-12-01T03:05:32.405310Z",
+   "first_pick_line": "Florida -3.5",
+   "line_history": [
+    {
+     "at": "2026-12-01T03:05:32.405310Z",
+     "spread_home": -3.5,
+     "edge": 0.89
+    }
+   ]
+  },
+  "375499": {
+   "gameId": 375499,
+   "date": "2026-12-02T02:30:00.000Z",
+   "home": "San Diego",
+   "away": "Hawai'i",
+   "neutral": false,
+   "pick": "Hawai'i",
+   "pick_line": "Hawai'i +6.5",
+   "spread_home": -6.5,
+   "book": "Draft Kings",
+   "edge": 1.05,
+   "tier": "lean",
+   "tempo_flag": false,
+   "stake": 0,
+   "locked_at": "2026-12-01T03:05:32.405310Z",
+   "recorded_at": "2026-12-01T03:06:20.670265+00:00",
+   "first_spread_home": -6.5,
+   "first_edge": 1.05,
+   "first_at": "2026-12-01T03:05:32.405310Z",
+   "first_pick_line": "Hawai'i +6.5",
+   "line_history": [
+    {
+     "at": "2026-12-01T03:05:32.405310Z",
+     "spread_home": -6.5,
+     "edge": 1.05
+    }
+   ]
+  },
+  "375500": {
+   "gameId": 375500,
+   "date": "2026-12-02T02:30:00.000Z",
+   "home": "Saint Mary's",
+   "away": "Hofstra",
+   "neutral": false,
+   "pick": "Saint Mary's",
+   "pick_line": "Saint Mary's -23.5",
+   "spread_home": -23.5,
+   "book": "Draft Kings",
+   "edge": 0.56,
+   "tier": "lean",
+   "tempo_flag": true,
+   "stake": 0,
+   "locked_at": "2026-12-01T03:05:32.405310Z",
+   "recorded_at": "2026-12-01T03:06:20.670265+00:00",
+   "first_spread_home": -23.5,
+   "first_edge": 0.56,
+   "first_at": "2026-12-01T03:05:32.405310Z",
+   "first_pick_line": "Saint Mary's -23.5",
+   "line_history": [
+    {
+     "at": "2026-12-01T03:05:32.405310Z",
+     "spread_home": -23.5,
+     "edge": 0.56
+    }
+   ]
+  },
+  "375488": {
+   "gameId": 375488,
+   "date": "2026-12-02T03:00:00.000Z",
+   "home": "UCLA",
+   "away": "Oregon",
+   "neutral": false,
+   "pick": "UCLA",
+   "pick_line": "UCLA -12.5",
+   "spread_home": -12.5,
+   "book": "Draft Kings",
+   "edge": 1.07,
+   "tier": "lean",
+   "tempo_flag": false,
+   "stake": 0,
+   "locked_at": "2026-12-01T03:05:32.405310Z",
+   "recorded_at": "2026-12-01T03:06:20.670265+00:00",
+   "first_spread_home": -12.5,
+   "first_edge": 1.07,
+   "first_at": "2026-12-01T03:05:32.405310Z",
+   "first_pick_line": "UCLA -12.5",
+   "line_history": [
+    {
+     "at": "2026-12-01T03:05:32.405310Z",
+     "spread_home": -12.5,
+     "edge": 1.07
+    }
+   ]
+  },
+  "375501": {
+   "gameId": 375501,
+   "date": "2026-12-02T03:00:00.000Z",
+   "home": "Seattle U",
+   "away": "Norfolk State",
+   "neutral": false,
+   "pick": "Norfolk State",
+   "pick_line": "Norfolk State +22.5",
+   "spread_home": -22.5,
+   "book": "Draft Kings",
+   "edge": 0.11,
+   "tier": "lean",
+   "tempo_flag": false,
+   "stake": 0,
+   "locked_at": "2026-12-01T03:05:32.405310Z",
+   "recorded_at": "2026-12-01T03:06:20.670265+00:00",
+   "first_spread_home": -22.5,
+   "first_edge": 0.11,
+   "first_at": "2026-12-01T03:05:32.405310Z",
+   "first_pick_line": "Norfolk State +22.5",
+   "line_history": [
+    {
+     "at": "2026-12-01T03:05:32.405310Z",
+     "spread_home": -22.5,
+     "edge": 0.11
+    }
+   ]
   }
  },
- "updated": "2026-11-30T12:39:27.317546+00:00"
+ "updated": "2026-12-01T03:06:20.672199+00:00"
 }
