@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-11-27T21:52:03.083267+00:00",
-  "ourladsUpdatedAt": "2026-11-27T21:52:03.083267+00:00",
+  "generatedAt": "2026-12-02T11:28:59.171114+00:00",
+  "ourladsUpdatedAt": "2026-12-02T11:28:59.171114+00:00",
   "madden27UpdatedAt": "2026-11-04T20:35:31.273854+00:00",
   "pffUpdatedAt": "2026-09-03T03:39:31.345612+00:00",
   "team": "New York Giants",
@@ -265,22 +265,6 @@
     },
     {
       "position": "TE",
-      "player": "Theo Johnson",
-      "jersey": "84",
-      "code": "24/4",
-      "isAcquired": false,
-      "isReserve": false,
-      "reserveStatus": null,
-      "pffGrade": 57.9,
-      "madden27Rating": 77,
-      "madden27Dev": "Normal",
-      "pffPositionRank": 49,
-      "pffPositionTotal": 68,
-      "pffPositionLabel": "TE",
-      "pffTied": false
-    },
-    {
-      "position": "TE",
       "player": "Chris Manhertz",
       "jersey": "85",
       "code": "CC/Den",
@@ -310,6 +294,22 @@
       "pffPositionTotal": null,
       "pffPositionLabel": null,
       "pffTied": null
+    },
+    {
+      "position": "TE",
+      "player": "Theo Johnson",
+      "jersey": "84",
+      "code": "24/4",
+      "isAcquired": false,
+      "isReserve": false,
+      "reserveStatus": null,
+      "pffGrade": 57.9,
+      "madden27Rating": 77,
+      "madden27Dev": "Normal",
+      "pffPositionRank": 49,
+      "pffPositionTotal": 68,
+      "pffPositionLabel": "TE",
+      "pffTied": false
     },
     {
       "position": "QB",
@@ -342,6 +342,18 @@
       "pffPositionTotal": null,
       "pffPositionLabel": "QB",
       "pffTied": false
+    },
+    {
+      "position": "QB",
+      "player": "Jake Haener",
+      "jersey": "13",
+      "code": "SF26",
+      "isAcquired": false,
+      "isReserve": false,
+      "reserveStatus": null,
+      "pffGrade": null,
+      "madden27Rating": null,
+      "madden27Dev": null
     },
     {
       "position": "RB",
@@ -513,7 +525,11 @@
       "reserveStatus": null,
       "pffGrade": null,
       "madden27Rating": null,
-      "madden27Dev": null
+      "madden27Dev": null,
+      "pffPositionRank": null,
+      "pffPositionTotal": null,
+      "pffPositionLabel": null,
+      "pffTied": null
     },
     {
       "position": "WLB",
@@ -676,22 +692,6 @@
       "pffTied": false
     },
     {
-      "position": "SS",
-      "player": "Jason Pinnock",
-      "jersey": "25",
-      "code": "U/SF",
-      "isAcquired": true,
-      "isReserve": false,
-      "reserveStatus": null,
-      "pffGrade": 49.2,
-      "madden27Rating": 75,
-      "madden27Dev": "Normal",
-      "pffPositionRank": 97,
-      "pffPositionTotal": 107,
-      "pffPositionLabel": "S",
-      "pffTied": false
-    },
-    {
       "position": "FS",
       "player": "Ar'Darius Washington",
       "jersey": "24",
@@ -722,22 +722,6 @@
       "pffPositionTotal": 107,
       "pffPositionLabel": "S",
       "pffTied": false
-    },
-    {
-      "position": "FS",
-      "player": "Tavierre Thomas",
-      "jersey": "37",
-      "code": "P/Min",
-      "isAcquired": true,
-      "isReserve": false,
-      "reserveStatus": null,
-      "pffGrade": null,
-      "madden27Rating": null,
-      "madden27Dev": null,
-      "pffPositionRank": null,
-      "pffPositionTotal": null,
-      "pffPositionLabel": null,
-      "pffTied": null
     },
     {
       "position": "RCB",
@@ -802,6 +786,22 @@
       "pffPositionTotal": null,
       "pffPositionLabel": "CB",
       "pffTied": false
+    },
+    {
+      "position": "NB",
+      "player": "Tavierre Thomas",
+      "jersey": "37",
+      "code": "P/Min",
+      "isAcquired": true,
+      "isReserve": false,
+      "reserveStatus": null,
+      "pffGrade": null,
+      "madden27Rating": null,
+      "madden27Dev": null,
+      "pffPositionRank": null,
+      "pffPositionTotal": null,
+      "pffPositionLabel": null,
+      "pffTied": null
     },
     {
       "position": "PT",

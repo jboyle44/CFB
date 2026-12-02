@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-11-27T21:52:27.629345+00:00",
-  "ourladsUpdatedAt": "2026-11-27T21:52:27.629345+00:00",
+  "generatedAt": "2026-12-02T11:29:22.847310+00:00",
+  "ourladsUpdatedAt": "2026-12-02T11:29:22.847310+00:00",
   "madden27UpdatedAt": "2026-11-04T20:35:31.253354+00:00",
   "pffUpdatedAt": "2026-09-03T03:39:31.345612+00:00",
   "team": "Detroit Lions",
@@ -537,6 +537,22 @@
     },
     {
       "position": "WLB",
+      "player": "Joe Bachie",
+      "jersey": "35",
+      "code": "U/Ten",
+      "isAcquired": true,
+      "isReserve": false,
+      "reserveStatus": null,
+      "pffGrade": null,
+      "madden27Rating": null,
+      "madden27Dev": null,
+      "pffPositionRank": null,
+      "pffPositionTotal": null,
+      "pffPositionLabel": null,
+      "pffTied": null
+    },
+    {
+      "position": "WLB",
       "player": "Amen Ogbongbemiga",
       "jersey": "57",
       "code": "CC/Chi",
@@ -569,19 +585,19 @@
     },
     {
       "position": "MLB",
-      "player": "Joe Bachie",
-      "jersey": "35",
-      "code": "U/Ten",
+      "player": "Devin White",
+      "jersey": "45",
+      "code": "U/LV",
       "isAcquired": true,
       "isReserve": false,
       "reserveStatus": null,
-      "pffGrade": null,
-      "madden27Rating": null,
-      "madden27Dev": null,
-      "pffPositionRank": null,
-      "pffPositionTotal": null,
-      "pffPositionLabel": null,
-      "pffTied": null
+      "pffGrade": 40.7,
+      "madden27Rating": 73,
+      "madden27Dev": "Normal",
+      "pffPositionRank": 88,
+      "pffPositionTotal": 94,
+      "pffPositionLabel": "LB",
+      "pffTied": false
     },
     {
       "position": "MLB",
@@ -968,7 +984,7 @@
       "pffTied": false
     },
     {
-      "position": "LB",
+      "position": null,
       "player": "Devin White",
       "jersey": "45",
       "code": "",
@@ -1158,6 +1174,18 @@
       "pffPositionTotal": null,
       "pffPositionLabel": null,
       "pffTied": null
+    },
+    {
+      "position": "DE",
+      "player": "Anthony Lucas",
+      "jersey": "61",
+      "code": "",
+      "isAcquired": false,
+      "isReserve": true,
+      "reserveStatus": "PS/IR",
+      "pffGrade": null,
+      "madden27Rating": null,
+      "madden27Dev": null
     },
     {
       "position": "OT",

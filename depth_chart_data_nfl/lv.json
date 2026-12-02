@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-11-27T21:52:45.846934+00:00",
-  "ourladsUpdatedAt": "2026-11-27T21:52:45.846934+00:00",
+  "generatedAt": "2026-12-02T11:29:40.528756+00:00",
+  "ourladsUpdatedAt": "2026-12-02T11:29:40.528756+00:00",
   "madden27UpdatedAt": "2026-11-04T20:35:31.262991+00:00",
   "pffUpdatedAt": "2026-09-03T03:39:31.345612+00:00",
   "team": "Las Vegas Raiders",
@@ -49,22 +49,6 @@
       "reserveStatus": null,
       "pffGrade": null,
       "madden27Rating": 78,
-      "madden27Dev": "Normal",
-      "pffPositionRank": null,
-      "pffPositionTotal": null,
-      "pffPositionLabel": null,
-      "pffTied": null
-    },
-    {
-      "position": "RWR",
-      "player": "Cody White",
-      "jersey": "82",
-      "code": "SF26",
-      "isAcquired": false,
-      "isReserve": false,
-      "reserveStatus": null,
-      "pffGrade": null,
-      "madden27Rating": 69,
       "madden27Dev": "Normal",
       "pffPositionRank": null,
       "pffPositionTotal": null,
@@ -200,22 +184,6 @@
       "pffTied": false
     },
     {
-      "position": "C",
-      "player": "Jackson Powers-Johnson",
-      "jersey": "58",
-      "code": "24/2",
-      "isAcquired": false,
-      "isReserve": false,
-      "reserveStatus": null,
-      "pffGrade": 63.8,
-      "madden27Rating": 78,
-      "madden27Dev": "Normal",
-      "pffPositionRank": 38,
-      "pffPositionTotal": 87,
-      "pffPositionLabel": "G",
-      "pffTied": false
-    },
-    {
       "position": "RG",
       "player": "Trey Zuhn III",
       "jersey": "66",
@@ -310,6 +278,18 @@
       "pffPositionTotal": 68,
       "pffPositionLabel": "TE",
       "pffTied": false
+    },
+    {
+      "position": "TE",
+      "player": "Carter Runyon",
+      "jersey": "84",
+      "code": "CF25",
+      "isAcquired": false,
+      "isReserve": false,
+      "reserveStatus": null,
+      "pffGrade": null,
+      "madden27Rating": null,
+      "madden27Dev": null
     },
     {
       "position": "QB",
@@ -473,19 +453,19 @@
     },
     {
       "position": "NT",
-      "player": "Tim Keenan III",
-      "jersey": "91",
-      "code": "SF26",
+      "player": "Jj Pegues",
+      "jersey": "92",
+      "code": "25/6",
       "isAcquired": false,
       "isReserve": false,
       "reserveStatus": null,
-      "pffGrade": null,
-      "madden27Rating": null,
-      "madden27Dev": null,
+      "pffGrade": 40.4,
+      "madden27Rating": 67,
+      "madden27Dev": "Normal",
       "pffPositionRank": null,
       "pffPositionTotal": null,
-      "pffPositionLabel": null,
-      "pffTied": null
+      "pffPositionLabel": "DI",
+      "pffTied": false
     },
     {
       "position": "DT",
@@ -521,19 +501,15 @@
     },
     {
       "position": "DT",
-      "player": "Jj Pegues",
-      "jersey": "92",
-      "code": "25/6",
+      "player": "Chris Williams",
+      "jersey": "72",
+      "code": "SF26",
       "isAcquired": false,
       "isReserve": false,
       "reserveStatus": null,
-      "pffGrade": 40.4,
-      "madden27Rating": 67,
-      "madden27Dev": "Normal",
-      "pffPositionRank": null,
-      "pffPositionTotal": null,
-      "pffPositionLabel": "DI",
-      "pffTied": false
+      "pffGrade": null,
+      "madden27Rating": null,
+      "madden27Dev": null
     },
     {
       "position": "RDE",
@@ -548,6 +524,22 @@
       "madden27Dev": "Normal",
       "pffPositionRank": 87,
       "pffPositionTotal": 129,
+      "pffPositionLabel": "ED",
+      "pffTied": false
+    },
+    {
+      "position": "RDE",
+      "player": "Patrick Johnson",
+      "jersey": "93",
+      "code": "SF26",
+      "isAcquired": false,
+      "isReserve": false,
+      "reserveStatus": null,
+      "pffGrade": 39.4,
+      "madden27Rating": 66,
+      "madden27Dev": "Normal",
+      "pffPositionRank": null,
+      "pffPositionTotal": null,
       "pffPositionLabel": "ED",
       "pffTied": false
     },
@@ -952,6 +944,38 @@
       "pffTied": false
     },
     {
+      "position": "DT",
+      "player": "Tim Keenan III",
+      "jersey": "91",
+      "code": "",
+      "isAcquired": false,
+      "isReserve": true,
+      "reserveStatus": "IR",
+      "pffGrade": null,
+      "madden27Rating": null,
+      "madden27Dev": null,
+      "pffPositionRank": null,
+      "pffPositionTotal": null,
+      "pffPositionLabel": null,
+      "pffTied": null
+    },
+    {
+      "position": "C",
+      "player": "Jackson Powers-Johnson",
+      "jersey": "58",
+      "code": "",
+      "isAcquired": false,
+      "isReserve": true,
+      "reserveStatus": "IR",
+      "pffGrade": 63.8,
+      "madden27Rating": 78,
+      "madden27Dev": "Normal",
+      "pffPositionRank": 38,
+      "pffPositionTotal": 87,
+      "pffPositionLabel": "G",
+      "pffTied": false
+    },
+    {
       "position": "OG",
       "player": "Justin Pickett",
       "jersey": "77",
@@ -1014,22 +1038,6 @@
       "pffPositionTotal": null,
       "pffPositionLabel": null,
       "pffTied": null
-    },
-    {
-      "position": "DE",
-      "player": "Patrick Johnson",
-      "jersey": "93",
-      "code": "",
-      "isAcquired": false,
-      "isReserve": true,
-      "reserveStatus": "DFR",
-      "pffGrade": 39.4,
-      "madden27Rating": 66,
-      "madden27Dev": "Normal",
-      "pffPositionRank": null,
-      "pffPositionTotal": null,
-      "pffPositionLabel": "ED",
-      "pffTied": false
     }
   ]
 }

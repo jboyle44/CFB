@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-11-27T21:52:33.729845+00:00",
-  "ourladsUpdatedAt": "2026-11-27T21:52:33.729845+00:00",
+  "generatedAt": "2026-12-02T11:29:28.783914+00:00",
+  "ourladsUpdatedAt": "2026-12-02T11:29:28.783914+00:00",
   "madden27UpdatedAt": "2026-11-04T20:35:31.256745+00:00",
   "pffUpdatedAt": "2026-09-03T03:39:31.345612+00:00",
   "team": "Houston Texans",
@@ -25,22 +25,6 @@
     },
     {
       "position": "LWR",
-      "player": "Marvin Harrison Jr.",
-      "jersey": "18",
-      "code": "T/Arz",
-      "isAcquired": true,
-      "isReserve": false,
-      "reserveStatus": null,
-      "pffGrade": null,
-      "madden27Rating": 76,
-      "madden27Dev": "Star",
-      "pffPositionRank": null,
-      "pffPositionTotal": null,
-      "pffPositionLabel": null,
-      "pffTied": null
-    },
-    {
-      "position": "RWR",
       "player": "Kayshon Boutte",
       "jersey": "14",
       "code": "T/NE",
@@ -54,6 +38,22 @@
       "pffPositionTotal": 143,
       "pffPositionLabel": "WR",
       "pffTied": false
+    },
+    {
+      "position": "RWR",
+      "player": "Marvin Harrison Jr.",
+      "jersey": "18",
+      "code": "T/Arz",
+      "isAcquired": true,
+      "isReserve": false,
+      "reserveStatus": null,
+      "pffGrade": null,
+      "madden27Rating": 76,
+      "madden27Dev": "Star",
+      "pffPositionRank": null,
+      "pffPositionTotal": null,
+      "pffPositionLabel": null,
+      "pffTied": null
     },
     {
       "position": "RWR",
@@ -680,22 +680,6 @@
       "pffTied": false
     },
     {
-      "position": "LCB",
-      "player": "Ja'Marcus Ingram",
-      "jersey": "20",
-      "code": "W/Buf",
-      "isAcquired": true,
-      "isReserve": false,
-      "reserveStatus": null,
-      "pffGrade": null,
-      "madden27Rating": 72,
-      "madden27Dev": "Normal",
-      "pffPositionRank": null,
-      "pffPositionTotal": null,
-      "pffPositionLabel": null,
-      "pffTied": null
-    },
-    {
       "position": "SS",
       "player": "Calen Bullock",
       "jersey": "2",
@@ -1206,6 +1190,18 @@
       "pffPositionTotal": null,
       "pffPositionLabel": null,
       "pffTied": null
+    },
+    {
+      "position": "OT",
+      "player": "James Neal III",
+      "jersey": "70",
+      "code": "",
+      "isAcquired": false,
+      "isReserve": true,
+      "reserveStatus": "PS/IR",
+      "pffGrade": null,
+      "madden27Rating": null,
+      "madden27Dev": null
     },
     {
       "position": "LB",

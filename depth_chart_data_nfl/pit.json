@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-11-27T21:52:23.537040+00:00",
-  "ourladsUpdatedAt": "2026-11-27T21:52:23.537040+00:00",
+  "generatedAt": "2026-12-02T11:29:18.865128+00:00",
+  "ourladsUpdatedAt": "2026-12-02T11:29:18.865128+00:00",
   "madden27UpdatedAt": "2026-11-04T20:35:31.278633+00:00",
   "pffUpdatedAt": "2026-09-03T03:39:31.345612+00:00",
   "team": "Pittsburgh Steelers",
@@ -65,7 +65,11 @@
       "reserveStatus": null,
       "pffGrade": null,
       "madden27Rating": null,
-      "madden27Dev": null
+      "madden27Dev": null,
+      "pffPositionRank": null,
+      "pffPositionTotal": null,
+      "pffPositionLabel": null,
+      "pffTied": null
     },
     {
       "position": "SWR",
@@ -130,18 +134,6 @@
       "pffPositionTotal": 87,
       "pffPositionLabel": "G",
       "pffTied": false
-    },
-    {
-      "position": "LG",
-      "player": "Doug Nester",
-      "jersey": "72",
-      "code": "SF24",
-      "isAcquired": false,
-      "isReserve": false,
-      "reserveStatus": null,
-      "pffGrade": null,
-      "madden27Rating": null,
-      "madden27Dev": null
     },
     {
       "position": "C",
@@ -417,19 +409,19 @@
     },
     {
       "position": "DE",
-      "player": "Derrick Harmon",
-      "jersey": "99",
-      "code": "25/1",
+      "player": "Keeanu Benton",
+      "jersey": "95",
+      "code": "23/2",
       "isAcquired": false,
       "isReserve": false,
       "reserveStatus": null,
-      "pffGrade": 53.3,
-      "madden27Rating": 78,
-      "madden27Dev": "Star",
-      "pffPositionRank": 88,
+      "pffGrade": 58.7,
+      "madden27Rating": 77,
+      "madden27Dev": "Normal",
+      "pffPositionRank": 63,
       "pffPositionTotal": 146,
       "pffPositionLabel": "DI",
-      "pffTied": false
+      "pffTied": true
     },
     {
       "position": "DE",
@@ -449,22 +441,6 @@
     },
     {
       "position": "NT",
-      "player": "Keeanu Benton",
-      "jersey": "95",
-      "code": "23/2",
-      "isAcquired": false,
-      "isReserve": false,
-      "reserveStatus": null,
-      "pffGrade": 58.7,
-      "madden27Rating": 77,
-      "madden27Dev": "Normal",
-      "pffPositionRank": 63,
-      "pffPositionTotal": 146,
-      "pffPositionLabel": "DI",
-      "pffTied": true
-    },
-    {
-      "position": "NT",
       "player": "Yahya Black",
       "jersey": "94",
       "code": "25/5",
@@ -478,6 +454,22 @@
       "pffPositionTotal": 146,
       "pffPositionLabel": "DI",
       "pffTied": true
+    },
+    {
+      "position": "NT",
+      "player": "Gabriel Rubio",
+      "jersey": "96",
+      "code": "26/6",
+      "isAcquired": false,
+      "isReserve": false,
+      "reserveStatus": null,
+      "pffGrade": null,
+      "madden27Rating": 67,
+      "madden27Dev": "Normal",
+      "pffPositionRank": null,
+      "pffPositionTotal": null,
+      "pffPositionLabel": null,
+      "pffTied": null
     },
     {
       "position": "DT",
@@ -497,19 +489,15 @@
     },
     {
       "position": "DT",
-      "player": "Gabriel Rubio",
-      "jersey": "96",
-      "code": "26/6",
-      "isAcquired": false,
+      "player": "Esezi Otomewo",
+      "jersey": "93",
+      "code": "U/Jax",
+      "isAcquired": true,
       "isReserve": false,
       "reserveStatus": null,
       "pffGrade": null,
-      "madden27Rating": 67,
-      "madden27Dev": "Normal",
-      "pffPositionRank": null,
-      "pffPositionTotal": null,
-      "pffPositionLabel": null,
-      "pffTied": null
+      "madden27Rating": null,
+      "madden27Dev": null
     },
     {
       "position": "LOLB",
@@ -654,18 +642,6 @@
       "pffPositionTotal": 129,
       "pffPositionLabel": "ED",
       "pffTied": true
-    },
-    {
-      "position": "ROLB",
-      "player": "Jacoby Windmon",
-      "jersey": "53",
-      "code": "SF26",
-      "isAcquired": false,
-      "isReserve": false,
-      "reserveStatus": null,
-      "pffGrade": null,
-      "madden27Rating": null,
-      "madden27Dev": null
     },
     {
       "position": "LCB",
@@ -917,7 +893,11 @@
       "reserveStatus": null,
       "pffGrade": null,
       "madden27Rating": null,
-      "madden27Dev": null
+      "madden27Dev": null,
+      "pffPositionRank": null,
+      "pffPositionTotal": null,
+      "pffPositionLabel": null,
+      "pffTied": null
     },
     {
       "position": "PR",
@@ -961,7 +941,11 @@
       "reserveStatus": null,
       "pffGrade": null,
       "madden27Rating": null,
-      "madden27Dev": null
+      "madden27Dev": null,
+      "pffPositionRank": null,
+      "pffPositionTotal": null,
+      "pffPositionLabel": null,
+      "pffTied": null
     },
     {
       "position": "KR",
@@ -1010,6 +994,22 @@
       "pffPositionTotal": null,
       "pffPositionLabel": null,
       "pffTied": null
+    },
+    {
+      "position": "DE",
+      "player": "Derrick Harmon",
+      "jersey": "99",
+      "code": "",
+      "isAcquired": false,
+      "isReserve": true,
+      "reserveStatus": "IR",
+      "pffGrade": 53.3,
+      "madden27Rating": 78,
+      "madden27Dev": "Star",
+      "pffPositionRank": 88,
+      "pffPositionTotal": 146,
+      "pffPositionLabel": "DI",
+      "pffTied": false
     },
     {
       "position": "WR",

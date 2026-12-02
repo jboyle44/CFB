@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-11-27T21:52:41.796020+00:00",
-  "ourladsUpdatedAt": "2026-11-27T21:52:41.796020+00:00",
+  "generatedAt": "2026-12-02T11:29:36.594151+00:00",
+  "ourladsUpdatedAt": "2026-12-02T11:29:36.594151+00:00",
   "madden27UpdatedAt": "2026-11-04T20:35:31.251801+00:00",
   "pffUpdatedAt": "2026-09-03T03:39:31.345612+00:00",
   "team": "Denver Broncos",
@@ -150,18 +150,6 @@
       "pffPositionTotal": 87,
       "pffPositionLabel": "G",
       "pffTied": false
-    },
-    {
-      "position": "LG",
-      "player": "Gavin Ortega",
-      "jersey": "68",
-      "code": "CF26",
-      "isAcquired": false,
-      "isReserve": false,
-      "reserveStatus": null,
-      "pffGrade": null,
-      "madden27Rating": null,
-      "madden27Dev": null
     },
     {
       "position": "C",
@@ -389,6 +377,22 @@
     },
     {
       "position": "RB",
+      "player": "J.K. Dobbins",
+      "jersey": "27",
+      "code": "U/LAC",
+      "isAcquired": true,
+      "isReserve": false,
+      "reserveStatus": null,
+      "pffGrade": 76.8,
+      "madden27Rating": 81,
+      "madden27Dev": "Normal",
+      "pffPositionRank": 19,
+      "pffPositionTotal": 73,
+      "pffPositionLabel": "HB",
+      "pffTied": false
+    },
+    {
+      "position": "RB",
       "player": "Tyler Badie",
       "jersey": "28",
       "code": "P/Bal",
@@ -402,18 +406,6 @@
       "pffPositionTotal": null,
       "pffPositionLabel": null,
       "pffTied": null
-    },
-    {
-      "position": "RB",
-      "player": "Cody Schrader",
-      "jersey": "25",
-      "code": "W/Hou",
-      "isAcquired": true,
-      "isReserve": false,
-      "reserveStatus": null,
-      "pffGrade": null,
-      "madden27Rating": null,
-      "madden27Dev": null
     },
     {
       "position": "FB",
@@ -1102,22 +1094,6 @@
       "pffPositionTotal": null,
       "pffPositionLabel": null,
       "pffTied": null
-    },
-    {
-      "position": "RB",
-      "player": "J.K. Dobbins",
-      "jersey": "27",
-      "code": "",
-      "isAcquired": false,
-      "isReserve": true,
-      "reserveStatus": "SUS",
-      "pffGrade": 76.8,
-      "madden27Rating": 81,
-      "madden27Dev": "Normal",
-      "pffPositionRank": 19,
-      "pffPositionTotal": 73,
-      "pffPositionLabel": "HB",
-      "pffTied": false
     },
     {
       "position": "TE",

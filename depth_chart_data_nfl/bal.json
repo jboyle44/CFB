@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-11-27T21:52:17.425365+00:00",
-  "ourladsUpdatedAt": "2026-11-27T21:52:17.425365+00:00",
+  "generatedAt": "2026-12-02T11:29:12.991904+00:00",
+  "ourladsUpdatedAt": "2026-12-02T11:29:12.991904+00:00",
   "madden27UpdatedAt": "2026-11-04T20:35:31.239139+00:00",
   "pffUpdatedAt": "2026-09-03T03:39:31.345612+00:00",
   "team": "Baltimore Ravens",
@@ -88,6 +88,18 @@
       "pffTied": false
     },
     {
+      "position": "SWR",
+      "player": "Gage Larvadain",
+      "jersey": "82",
+      "code": "SF26",
+      "isAcquired": false,
+      "isReserve": false,
+      "reserveStatus": null,
+      "pffGrade": null,
+      "madden27Rating": null,
+      "madden27Dev": null
+    },
+    {
       "position": "LT",
       "player": "Ronnie Stanley",
       "jersey": "79",
@@ -137,19 +149,19 @@
     },
     {
       "position": "LG",
-      "player": "Chuma Edoga",
-      "jersey": "62",
-      "code": "SF26",
+      "player": "Emery Jones Jr.",
+      "jersey": "51",
+      "code": "25/3",
       "isAcquired": false,
       "isReserve": false,
       "reserveStatus": null,
-      "pffGrade": null,
-      "madden27Rating": null,
-      "madden27Dev": null,
+      "pffGrade": 50.1,
+      "madden27Rating": 70,
+      "madden27Dev": "Normal",
       "pffPositionRank": null,
       "pffPositionTotal": null,
-      "pffPositionLabel": null,
-      "pffTied": null
+      "pffPositionLabel": "G",
+      "pffTied": false
     },
     {
       "position": "C",
@@ -201,19 +213,19 @@
     },
     {
       "position": "RG",
-      "player": "Emery Jones Jr.",
-      "jersey": "51",
-      "code": "25/3",
+      "player": "Chuma Edoga",
+      "jersey": "62",
+      "code": "SF26",
       "isAcquired": false,
       "isReserve": false,
       "reserveStatus": null,
-      "pffGrade": 50.1,
-      "madden27Rating": 70,
-      "madden27Dev": "Normal",
+      "pffGrade": null,
+      "madden27Rating": null,
+      "madden27Dev": null,
       "pffPositionRank": null,
       "pffPositionTotal": null,
-      "pffPositionLabel": "G",
-      "pffTied": false
+      "pffPositionLabel": null,
+      "pffTied": null
     },
     {
       "position": "RT",
@@ -278,6 +290,18 @@
       "pffPositionTotal": null,
       "pffPositionLabel": null,
       "pffTied": null
+    },
+    {
+      "position": "TE",
+      "player": "Nick Vannett",
+      "jersey": "87",
+      "code": "SF26",
+      "isAcquired": false,
+      "isReserve": false,
+      "reserveStatus": null,
+      "pffGrade": null,
+      "madden27Rating": null,
+      "madden27Dev": null
     },
     {
       "position": "QB",
@@ -857,19 +881,15 @@
     },
     {
       "position": "PR",
-      "player": "Devontez Walker",
-      "jersey": "81",
-      "code": "24/4",
+      "player": "Gage Larvadain",
+      "jersey": "82",
+      "code": "SF26",
       "isAcquired": false,
       "isReserve": false,
       "reserveStatus": null,
-      "pffGrade": 76.3,
-      "madden27Rating": 71,
-      "madden27Dev": "Normal",
-      "pffPositionRank": null,
-      "pffPositionTotal": null,
-      "pffPositionLabel": "WR",
-      "pffTied": false
+      "pffGrade": null,
+      "madden27Rating": null,
+      "madden27Dev": null
     },
     {
       "position": "PR",
@@ -918,6 +938,22 @@
       "pffPositionTotal": null,
       "pffPositionLabel": null,
       "pffTied": null
+    },
+    {
+      "position": "KR",
+      "player": "Justice Hill",
+      "jersey": "43",
+      "code": "19/4",
+      "isAcquired": false,
+      "isReserve": false,
+      "reserveStatus": null,
+      "pffGrade": 63.7,
+      "madden27Rating": 77,
+      "madden27Dev": "Normal",
+      "pffPositionRank": 61,
+      "pffPositionTotal": 73,
+      "pffPositionLabel": "HB",
+      "pffTied": false
     },
     {
       "position": "QB",

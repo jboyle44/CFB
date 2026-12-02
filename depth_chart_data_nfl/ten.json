@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-11-27T21:52:39.812284+00:00",
-  "ourladsUpdatedAt": "2026-11-27T21:52:39.812284+00:00",
+  "generatedAt": "2026-12-02T11:29:34.651922+00:00",
+  "ourladsUpdatedAt": "2026-12-02T11:29:34.651922+00:00",
   "madden27UpdatedAt": "2026-11-04T20:35:31.284895+00:00",
   "pffUpdatedAt": "2026-09-03T03:39:31.345612+00:00",
   "team": "Tennessee Titans",
@@ -473,22 +473,6 @@
     },
     {
       "position": "RDT",
-      "player": "Nazir Stackhouse",
-      "jersey": "93",
-      "code": "W/GB",
-      "isAcquired": true,
-      "isReserve": false,
-      "reserveStatus": null,
-      "pffGrade": 43.5,
-      "madden27Rating": 66,
-      "madden27Dev": "Normal",
-      "pffPositionRank": null,
-      "pffPositionTotal": null,
-      "pffPositionLabel": "DI",
-      "pffTied": false
-    },
-    {
-      "position": "RDT",
       "player": "Jonah Laulu",
       "jersey": "99",
       "code": "W/LV",
@@ -502,6 +486,22 @@
       "pffPositionTotal": null,
       "pffPositionLabel": null,
       "pffTied": null
+    },
+    {
+      "position": "RDT",
+      "player": "Nazir Stackhouse",
+      "jersey": "93",
+      "code": "W/GB",
+      "isAcquired": true,
+      "isReserve": false,
+      "reserveStatus": null,
+      "pffGrade": 43.5,
+      "madden27Rating": 66,
+      "madden27Dev": "Normal",
+      "pffPositionRank": null,
+      "pffPositionTotal": null,
+      "pffPositionLabel": "DI",
+      "pffTied": false
     },
     {
       "position": "RDE",
@@ -553,22 +553,6 @@
     },
     {
       "position": "WLB",
-      "player": "Cody Barton",
-      "jersey": "50",
-      "code": "U/Den",
-      "isAcquired": true,
-      "isReserve": false,
-      "reserveStatus": null,
-      "pffGrade": 52.5,
-      "madden27Rating": 78,
-      "madden27Dev": "Normal",
-      "pffPositionRank": 72,
-      "pffPositionTotal": 94,
-      "pffPositionLabel": "LB",
-      "pffTied": true
-    },
-    {
-      "position": "WLB",
       "player": "Cedric Gray",
       "jersey": "33",
       "code": "24/4",
@@ -585,19 +569,31 @@
     },
     {
       "position": "WLB",
-      "player": "Mohamoud Diabate",
-      "jersey": "44",
-      "code": "P/Car",
+      "player": "Cody Barton",
+      "jersey": "50",
+      "code": "U/Den",
+      "isAcquired": true,
+      "isReserve": false,
+      "reserveStatus": null,
+      "pffGrade": 52.5,
+      "madden27Rating": 78,
+      "madden27Dev": "Normal",
+      "pffPositionRank": 72,
+      "pffPositionTotal": 94,
+      "pffPositionLabel": "LB",
+      "pffTied": true
+    },
+    {
+      "position": "WLB",
+      "player": "Tatum Bethune",
+      "jersey": "58",
+      "code": "W/SF",
       "isAcquired": true,
       "isReserve": false,
       "reserveStatus": null,
       "pffGrade": null,
       "madden27Rating": null,
-      "madden27Dev": null,
-      "pffPositionRank": null,
-      "pffPositionTotal": null,
-      "pffPositionLabel": null,
-      "pffTied": null
+      "madden27Dev": null
     },
     {
       "position": "MLB",
@@ -673,7 +669,11 @@
       "reserveStatus": null,
       "pffGrade": null,
       "madden27Rating": null,
-      "madden27Dev": null
+      "madden27Dev": null,
+      "pffPositionRank": null,
+      "pffPositionTotal": null,
+      "pffPositionLabel": null,
+      "pffTied": null
     },
     {
       "position": "SS",

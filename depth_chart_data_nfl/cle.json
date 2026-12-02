@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-11-27T21:52:21.489008+00:00",
-  "ourladsUpdatedAt": "2026-11-27T21:52:21.489008+00:00",
+  "generatedAt": "2026-12-02T11:29:16.918759+00:00",
+  "ourladsUpdatedAt": "2026-12-02T11:29:16.918759+00:00",
   "madden27UpdatedAt": "2026-11-04T20:35:31.248653+00:00",
   "pffUpdatedAt": "2026-09-03T03:39:31.345612+00:00",
   "team": "Cleveland Browns",
@@ -38,6 +38,18 @@
       "pffPositionTotal": null,
       "pffPositionLabel": null,
       "pffTied": null
+    },
+    {
+      "position": "LWR",
+      "player": "Dillon Bell",
+      "jersey": "89",
+      "code": "P/Min",
+      "isAcquired": true,
+      "isReserve": false,
+      "reserveStatus": null,
+      "pffGrade": null,
+      "madden27Rating": null,
+      "madden27Dev": null
     },
     {
       "position": "RWR",
@@ -281,22 +293,6 @@
     },
     {
       "position": "QB",
-      "player": "Deshaun Watson",
-      "jersey": "4",
-      "code": "T/Hou",
-      "isAcquired": true,
-      "isReserve": false,
-      "reserveStatus": null,
-      "pffGrade": null,
-      "madden27Rating": 74,
-      "madden27Dev": "Normal",
-      "pffPositionRank": null,
-      "pffPositionTotal": null,
-      "pffPositionLabel": null,
-      "pffTied": null
-    },
-    {
-      "position": "QB",
       "player": "Shedeur Sanders",
       "jersey": "2",
       "code": "25/5",
@@ -377,19 +373,19 @@
     },
     {
       "position": "RB",
-      "player": "Jaleel McLaughlin",
-      "jersey": "38",
-      "code": "SF26",
-      "isAcquired": false,
+      "player": "Raheim Sanders",
+      "jersey": "23",
+      "code": "W/LAC",
+      "isAcquired": true,
       "isReserve": false,
       "reserveStatus": null,
-      "pffGrade": null,
-      "madden27Rating": 73,
+      "pffGrade": 73.6,
+      "madden27Rating": 69,
       "madden27Dev": "Normal",
       "pffPositionRank": null,
       "pffPositionTotal": null,
-      "pffPositionLabel": null,
-      "pffTied": null
+      "pffPositionLabel": "HB",
+      "pffTied": false
     },
     {
       "position": "LDE",
@@ -426,7 +422,7 @@
     {
       "position": "LDE",
       "player": "Jamree Kromah",
-      "jersey": "61",
+      "jersey": "53",
       "code": "W/Mia",
       "isAcquired": true,
       "isReserve": false,
@@ -1000,6 +996,22 @@
       "pffTied": false
     },
     {
+      "position": "QB",
+      "player": "Deshaun Watson",
+      "jersey": "4",
+      "code": "",
+      "isAcquired": false,
+      "isReserve": true,
+      "reserveStatus": "IR",
+      "pffGrade": null,
+      "madden27Rating": 74,
+      "madden27Dev": "Normal",
+      "pffPositionRank": null,
+      "pffPositionTotal": null,
+      "pffPositionLabel": null,
+      "pffTied": null
+    },
+    {
       "position": "DT",
       "player": "Kalia Davis",
       "jersey": "93",
@@ -1110,22 +1122,6 @@
       "pffPositionTotal": null,
       "pffPositionLabel": null,
       "pffTied": null
-    },
-    {
-      "position": "RB",
-      "player": "Raheim Sanders",
-      "jersey": "23",
-      "code": "",
-      "isAcquired": false,
-      "isReserve": true,
-      "reserveStatus": "DFR",
-      "pffGrade": 73.6,
-      "madden27Rating": 69,
-      "madden27Dev": "Normal",
-      "pffPositionRank": null,
-      "pffPositionTotal": null,
-      "pffPositionLabel": "HB",
-      "pffTied": false
     }
   ]
 }

@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-11-27T21:53:02.103108+00:00",
-  "ourladsUpdatedAt": "2026-11-27T21:53:02.103108+00:00",
+  "generatedAt": "2026-12-02T11:29:56.121702+00:00",
+  "ourladsUpdatedAt": "2026-12-02T11:29:56.121702+00:00",
   "madden27UpdatedAt": "2026-11-04T20:35:31.280226+00:00",
   "pffUpdatedAt": "2026-09-03T03:39:31.345612+00:00",
   "team": "San Francisco 49ers",
@@ -118,6 +118,22 @@
       "pffPositionTotal": 95,
       "pffPositionLabel": "T",
       "pffTied": false
+    },
+    {
+      "position": "LT",
+      "player": "Austen Pleasants",
+      "jersey": "62",
+      "code": "SF24",
+      "isAcquired": false,
+      "isReserve": false,
+      "reserveStatus": null,
+      "pffGrade": null,
+      "madden27Rating": 65,
+      "madden27Dev": "Normal",
+      "pffPositionRank": null,
+      "pffPositionTotal": null,
+      "pffPositionLabel": null,
+      "pffTied": null
     },
     {
       "position": "LG",
@@ -582,22 +598,6 @@
       "pffPositionTotal": null,
       "pffPositionLabel": null,
       "pffTied": null
-    },
-    {
-      "position": "WLB",
-      "player": "Tatum Bethune",
-      "jersey": "48",
-      "code": "24/7",
-      "isAcquired": false,
-      "isReserve": false,
-      "reserveStatus": null,
-      "pffGrade": 52.0,
-      "madden27Rating": 70,
-      "madden27Dev": "Normal",
-      "pffPositionRank": 76,
-      "pffPositionTotal": 94,
-      "pffPositionLabel": "LB",
-      "pffTied": false
     },
     {
       "position": "MLB",
@@ -1185,22 +1185,6 @@
       "reserveStatus": "PUP",
       "pffGrade": null,
       "madden27Rating": 72,
-      "madden27Dev": "Normal",
-      "pffPositionRank": null,
-      "pffPositionTotal": null,
-      "pffPositionLabel": null,
-      "pffTied": null
-    },
-    {
-      "position": "OT",
-      "player": "Austen Pleasants",
-      "jersey": "62",
-      "code": "",
-      "isAcquired": false,
-      "isReserve": true,
-      "reserveStatus": "DFR",
-      "pffGrade": null,
-      "madden27Rating": 65,
       "madden27Dev": "Normal",
       "pffPositionRank": null,
       "pffPositionTotal": null,

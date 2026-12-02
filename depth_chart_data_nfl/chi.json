@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-11-27T21:52:25.568402+00:00",
-  "ourladsUpdatedAt": "2026-11-27T21:52:25.568402+00:00",
+  "generatedAt": "2026-12-02T11:29:20.816638+00:00",
+  "ourladsUpdatedAt": "2026-12-02T11:29:20.816638+00:00",
   "madden27UpdatedAt": "2026-11-04T20:35:31.245523+00:00",
   "pffUpdatedAt": "2026-09-03T03:39:31.345612+00:00",
   "team": "Chicago Bears",
@@ -664,18 +664,6 @@
       "pffTied": null
     },
     {
-      "position": "LCB",
-      "player": "Isaac Yiadom",
-      "jersey": "16",
-      "code": "W/Was",
-      "isAcquired": true,
-      "isReserve": false,
-      "reserveStatus": null,
-      "pffGrade": null,
-      "madden27Rating": null,
-      "madden27Dev": null
-    },
-    {
       "position": "SS",
       "player": "Dillon Thieneman",
       "jersey": "31",
@@ -1029,22 +1017,6 @@
     },
     {
       "position": "TE",
-      "player": "Hayden Large",
-      "jersey": "43",
-      "code": "",
-      "isAcquired": false,
-      "isReserve": true,
-      "reserveStatus": "IR",
-      "pffGrade": null,
-      "madden27Rating": 57,
-      "madden27Dev": "Normal",
-      "pffPositionRank": null,
-      "pffPositionTotal": null,
-      "pffPositionLabel": null,
-      "pffTied": null
-    },
-    {
-      "position": "TE",
       "player": "Cole Kmet",
       "jersey": "85",
       "code": "",
@@ -1149,6 +1121,22 @@
       "reserveStatus": "IR",
       "pffGrade": null,
       "madden27Rating": 66,
+      "madden27Dev": "Normal",
+      "pffPositionRank": null,
+      "pffPositionTotal": null,
+      "pffPositionLabel": null,
+      "pffTied": null
+    },
+    {
+      "position": "TE",
+      "player": "Hayden Large",
+      "jersey": "43",
+      "code": "",
+      "isAcquired": false,
+      "isReserve": true,
+      "reserveStatus": "DFR",
+      "pffGrade": null,
+      "madden27Rating": 57,
       "madden27Dev": "Normal",
       "pffPositionRank": null,
       "pffPositionTotal": null,

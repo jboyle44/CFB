@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-11-27T21:52:05.140754+00:00",
-  "ourladsUpdatedAt": "2026-11-27T21:52:05.140754+00:00",
+  "generatedAt": "2026-12-02T11:29:01.155001+00:00",
+  "ourladsUpdatedAt": "2026-12-02T11:29:01.155001+00:00",
   "madden27UpdatedAt": "2026-11-04T20:35:31.277062+00:00",
   "pffUpdatedAt": "2026-09-03T03:39:31.345612+00:00",
   "team": "Philadelphia Eagles",
@@ -392,22 +392,6 @@
       "pffTied": null
     },
     {
-      "position": "RB",
-      "player": "Jaydon Blue",
-      "jersey": "30",
-      "code": "SF26",
-      "isAcquired": false,
-      "isReserve": false,
-      "reserveStatus": null,
-      "pffGrade": null,
-      "madden27Rating": null,
-      "madden27Dev": null,
-      "pffPositionRank": null,
-      "pffPositionTotal": null,
-      "pffPositionLabel": null,
-      "pffTied": null
-    },
-    {
       "position": "LDE",
       "player": "Jalen Carter",
       "jersey": "98",
@@ -433,7 +417,11 @@
       "reserveStatus": null,
       "pffGrade": null,
       "madden27Rating": null,
-      "madden27Dev": null
+      "madden27Dev": null,
+      "pffPositionRank": null,
+      "pffPositionTotal": null,
+      "pffPositionLabel": null,
+      "pffTied": null
     },
     {
       "position": "NT",
@@ -1074,6 +1062,18 @@
       "pffPositionTotal": null,
       "pffPositionLabel": null,
       "pffTied": null
+    },
+    {
+      "position": "OT",
+      "player": "Lane Johnson",
+      "jersey": "65",
+      "code": "",
+      "isAcquired": false,
+      "isReserve": true,
+      "reserveStatus": "RET",
+      "pffGrade": null,
+      "madden27Rating": null,
+      "madden27Dev": null
     }
   ]
 }
