@@ -1,82 +1,34 @@
 {
-  "generatedAt": "2026-11-26T20:38:44.405238+00:00",
+  "generatedAt": "2026-12-04T07:27:03.029416+00:00",
   "weather": {
-    "401856763": {
-      "temperatureF": 49.8,
+    "401858318": {
+      "temperatureF": 68.0,
       "precipitationProbability": 2,
+      "windSpeedMph": 4.3,
+      "weatherCode": 1
+    },
+    "401869546": {
+      "temperatureF": 70.2,
+      "precipitationProbability": 27,
       "windSpeedMph": 5.5,
       "weatherCode": 3
     },
-    "401856761": {
-      "temperatureF": 44.2,
-      "precipitationProbability": 0,
-      "windSpeedMph": 14.4,
+    "401874049": {
+      "temperatureF": 46.8,
+      "precipitationProbability": 5,
+      "windSpeedMph": 3.4,
       "weatherCode": 3
     },
-    "401856757": {
-      "temperatureF": 54.0,
-      "precipitationProbability": 0,
-      "windSpeedMph": 5.5,
-      "weatherCode": 0
-    },
-    "401856756": {
-      "temperatureF": 55.7,
-      "precipitationProbability": 0,
-      "windSpeedMph": 6.2,
-      "weatherCode": 0
-    },
-    "401858543": {
-      "temperatureF": 71.0,
-      "precipitationProbability": 0,
-      "windSpeedMph": 3.0,
+    "401869542": {
+      "temperatureF": 38.8,
+      "precipitationProbability": 13,
+      "windSpeedMph": 13.1,
       "weatherCode": 3
     },
-    "401858536": {
-      "temperatureF": 35.7,
-      "precipitationProbability": 0,
-      "windSpeedMph": 10.2,
-      "weatherCode": 2
-    },
-    "401858540": {
-      "temperatureF": 42.6,
-      "precipitationProbability": 0,
-      "windSpeedMph": 10.7,
-      "weatherCode": 2
-    },
-    "401856758": {
-      "temperatureF": 56.3,
-      "precipitationProbability": 0,
-      "windSpeedMph": 6.5,
-      "weatherCode": 3
-    },
-    "401856765": {
-      "temperatureF": 51.4,
-      "precipitationProbability": 0,
-      "windSpeedMph": 4.9,
-      "weatherCode": 3
-    },
-    "401858541": {
-      "temperatureF": 49.5,
-      "precipitationProbability": 12,
-      "windSpeedMph": 4.0,
-      "weatherCode": 3
-    },
-    "f36f518585aec40e8cb40e071c0844aa": {
-      "temperatureF": 35.4,
-      "precipitationProbability": 100,
-      "windSpeedMph": 18.5,
-      "weatherCode": 63
-    },
-    "d68dced0b26726890b9c79bd19a5ffe5": {
-      "temperatureF": 64.6,
-      "precipitationProbability": 69,
-      "windSpeedMph": 10.4,
-      "weatherCode": 3
-    },
-    "44a3bcf5bd002583ddef2207a92dd977": {
-      "temperatureF": 40.5,
-      "precipitationProbability": 52,
-      "windSpeedMph": 12.2,
+    "401869535": {
+      "temperatureF": 59.3,
+      "precipitationProbability": 27,
+      "windSpeedMph": 7.1,
       "weatherCode": 3
     }
   }
