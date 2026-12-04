@@ -4084,11 +4084,11 @@
    "pick_line": "Utah -3.5",
    "spread_home": -3.5,
    "book": "Draft Kings",
-   "edge": 0.94,
+   "edge": 1.21,
    "tier": "lean",
    "tempo_flag": false,
    "stake": 0,
-   "locked_at": "2026-12-04T12:38:28.176909Z",
+   "locked_at": "2026-12-04T12:45:40.468531Z",
    "recorded_at": "2026-11-14T14:33:29.062321+00:00",
    "first_spread_home": -3.5,
    "first_edge": 0.94,
@@ -24572,7 +24572,12 @@
      "spread_home": -6.5,
      "edge": 0.25
     }
-   ]
+   ],
+   "home_score": 90,
+   "away_score": 86,
+   "margin_vs_line": -2.5,
+   "result": "L",
+   "units": 0
   },
   "375411": {
    "gameId": 375411,
@@ -24605,7 +24610,12 @@
      "spread_home": -17.5,
      "edge": 0.91
     }
-   ]
+   ],
+   "home_score": 79,
+   "away_score": 52,
+   "margin_vs_line": 9.5,
+   "result": "W",
+   "units": 0.0
   },
   "375412": {
    "gameId": 375412,
@@ -24638,7 +24648,12 @@
      "spread_home": -14.5,
      "edge": 0.7
     }
-   ]
+   ],
+   "home_score": 78,
+   "away_score": 66,
+   "margin_vs_line": -2.5,
+   "result": "L",
+   "units": 0
   },
   "372964": {
    "gameId": 372964,
@@ -24671,7 +24686,12 @@
      "spread_home": -14.5,
      "edge": 1.06
     }
-   ]
+   ],
+   "home_score": 89,
+   "away_score": 87,
+   "margin_vs_line": 12.5,
+   "result": "W",
+   "units": 0.0
   },
   "375396": {
    "gameId": 375396,
@@ -24704,7 +24724,12 @@
      "spread_home": -6.5,
      "edge": 2.64
     }
-   ]
+   ],
+   "home_score": 74,
+   "away_score": 69,
+   "margin_vs_line": -1.5,
+   "result": "L",
+   "units": -2
   },
   "375394": {
    "gameId": 375394,
@@ -24737,7 +24762,12 @@
      "spread_home": -6.5,
      "edge": 1.74
     }
-   ]
+   ],
+   "home_score": 80,
+   "away_score": 85,
+   "margin_vs_line": -11.5,
+   "result": "L",
+   "units": -1
   },
   "372966": {
    "gameId": 372966,
@@ -24765,7 +24795,12 @@
      "spread_home": -4.5,
      "edge": 1.0
     }
-   ]
+   ],
+   "home_score": 73,
+   "away_score": 69,
+   "margin_vs_line": -0.5,
+   "result": "L",
+   "units": 0
   },
   "375403": {
    "gameId": 375403,
@@ -24798,7 +24833,12 @@
      "spread_home": 4.5,
      "edge": 2.36
     }
-   ]
+   ],
+   "home_score": 68,
+   "away_score": 79,
+   "margin_vs_line": 6.5,
+   "result": "W",
+   "units": 1.82
   },
   "375397": {
    "gameId": 375397,
@@ -24826,7 +24866,12 @@
      "spread_home": -17.5,
      "edge": 0.07
     }
-   ]
+   ],
+   "home_score": 92,
+   "away_score": 89,
+   "margin_vs_line": 14.5,
+   "result": "W",
+   "units": 0.0
   },
   "375408": {
    "gameId": 375408,
@@ -24859,7 +24904,12 @@
      "spread_home": -20.5,
      "edge": 0.15
     }
-   ]
+   ],
+   "home_score": 96,
+   "away_score": 72,
+   "margin_vs_line": -3.5,
+   "result": "L",
+   "units": 0
   },
   "375400": {
    "gameId": 375400,
@@ -24887,7 +24937,12 @@
      "spread_home": -2.5,
      "edge": 0.62
     }
-   ]
+   ],
+   "home_score": 76,
+   "away_score": 77,
+   "margin_vs_line": 3.5,
+   "result": "W",
+   "units": 0.0
   },
   "375414": {
    "gameId": 375414,
@@ -24920,7 +24975,12 @@
      "spread_home": -2.5,
      "edge": 0.35
     }
-   ]
+   ],
+   "home_score": 92,
+   "away_score": 87,
+   "margin_vs_line": -2.5,
+   "result": "L",
+   "units": 0
   },
   "378138": {
    "gameId": 378138,
@@ -24948,7 +25008,12 @@
      "spread_home": -6.5,
      "edge": 0.12
     }
-   ]
+   ],
+   "home_score": 71,
+   "away_score": 60,
+   "margin_vs_line": 4.5,
+   "result": "W",
+   "units": 0.0
   },
   "375421": {
    "gameId": 375421,
@@ -24981,7 +25046,12 @@
      "spread_home": -4.5,
      "edge": 2.28
     }
-   ]
+   ],
+   "home_score": 80,
+   "away_score": 62,
+   "margin_vs_line": 13.5,
+   "result": "W",
+   "units": 1.82
   },
   "372967": {
    "gameId": 372967,
@@ -25009,7 +25079,12 @@
      "spread_home": 3.5,
      "edge": 0.74
     }
-   ]
+   ],
+   "home_score": 60,
+   "away_score": 62,
+   "margin_vs_line": -1.5,
+   "result": "L",
+   "units": 0
   },
   "372965": {
    "gameId": 372965,
@@ -25042,7 +25117,12 @@
      "spread_home": 3.5,
      "edge": 0.33
     }
-   ]
+   ],
+   "home_score": 60,
+   "away_score": 63,
+   "margin_vs_line": 0.5,
+   "result": "W",
+   "units": 0.0
   },
   "375404": {
    "gameId": 375404,
@@ -25075,7 +25155,12 @@
      "spread_home": -20.5,
      "edge": 3.08
     }
-   ]
+   ],
+   "home_score": 75,
+   "away_score": 42,
+   "margin_vs_line": 12.5,
+   "result": "W",
+   "units": 1.82
   },
   "375393": {
    "gameId": 375393,
@@ -25103,7 +25188,12 @@
      "spread_home": -2.5,
      "edge": 1.25
     }
-   ]
+   ],
+   "home_score": 91,
+   "away_score": 83,
+   "margin_vs_line": -5.5,
+   "result": "L",
+   "units": 0
   },
   "375395": {
    "gameId": 375395,
@@ -25131,7 +25221,12 @@
      "spread_home": 10.5,
      "edge": 0.36
     }
-   ]
+   ],
+   "home_score": 68,
+   "away_score": 72,
+   "margin_vs_line": -6.5,
+   "result": "L",
+   "units": 0
   },
   "378142": {
    "gameId": 378142,
@@ -25159,7 +25254,12 @@
      "spread_home": -11.5,
      "edge": 0.14
     }
-   ]
+   ],
+   "home_score": 60,
+   "away_score": 57,
+   "margin_vs_line": -8.5,
+   "result": "L",
+   "units": 0
   },
   "378143": {
    "gameId": 378143,
@@ -25192,7 +25292,12 @@
      "spread_home": -3.5,
      "edge": 0.75
     }
-   ]
+   ],
+   "home_score": 74,
+   "away_score": 64,
+   "margin_vs_line": 6.5,
+   "result": "W",
+   "units": 0.0
   },
   "375426": {
    "gameId": 375426,
@@ -25225,7 +25330,12 @@
      "spread_home": -3.5,
      "edge": 1.3
     }
-   ]
+   ],
+   "home_score": 65,
+   "away_score": 54,
+   "margin_vs_line": 7.5,
+   "result": "W",
+   "units": 0.91
   },
   "372969": {
    "gameId": 372969,
@@ -25253,7 +25363,12 @@
      "spread_home": -2.5,
      "edge": 1.82
     }
-   ]
+   ],
+   "home_score": 83,
+   "away_score": 72,
+   "margin_vs_line": -8.5,
+   "result": "L",
+   "units": -1
   },
   "378144": {
    "gameId": 378144,
@@ -25286,7 +25401,12 @@
      "spread_home": -5.5,
      "edge": 0.28
     }
-   ]
+   ],
+   "home_score": 83,
+   "away_score": 80,
+   "margin_vs_line": 2.5,
+   "result": "W",
+   "units": 0.0
   },
   "375389": {
    "gameId": 375389,
@@ -25319,7 +25439,12 @@
      "spread_home": -2.5,
      "edge": 1.85
     }
-   ]
+   ],
+   "home_score": 54,
+   "away_score": 65,
+   "margin_vs_line": 13.5,
+   "result": "W",
+   "units": 0.91
   },
   "378136": {
    "gameId": 378136,
@@ -25347,7 +25472,12 @@
      "spread_home": -4.5,
      "edge": 0.55
     }
-   ]
+   ],
+   "home_score": 84,
+   "away_score": 71,
+   "margin_vs_line": 8.5,
+   "result": "W",
+   "units": 0.0
   },
   "375430": {
    "gameId": 375430,
@@ -25380,7 +25510,12 @@
      "spread_home": -5.5,
      "edge": 1.31
     }
-   ]
+   ],
+   "home_score": 66,
+   "away_score": 81,
+   "margin_vs_line": 20.5,
+   "result": "W",
+   "units": 0.91
   },
   "375429": {
    "gameId": 375429,
@@ -25408,7 +25543,12 @@
      "spread_home": 4.5,
      "edge": 0.71
     }
-   ]
+   ],
+   "home_score": 60,
+   "away_score": 70,
+   "margin_vs_line": 5.5,
+   "result": "W",
+   "units": 0.0
   },
   "375383": {
    "gameId": 375383,
@@ -25446,7 +25586,12 @@
      "spread_home": 6.5,
      "edge": 0.19
     }
-   ]
+   ],
+   "home_score": 70,
+   "away_score": 95,
+   "margin_vs_line": 18.5,
+   "result": "W",
+   "units": 0.0
   },
   "378147": {
    "gameId": 378147,
@@ -25479,7 +25624,12 @@
      "spread_home": 4.5,
      "edge": 0.74
     }
-   ]
+   ],
+   "home_score": 70,
+   "away_score": 82,
+   "margin_vs_line": 7.5,
+   "result": "W",
+   "units": 0.0
   },
   "375432": {
    "gameId": 375432,
@@ -25517,7 +25667,12 @@
      "spread_home": -10.5,
      "edge": 0.29
     }
-   ]
+   ],
+   "home_score": 102,
+   "away_score": 92,
+   "margin_vs_line": 0.5,
+   "result": "W",
+   "units": 0.0
   },
   "375433": {
    "gameId": 375433,
@@ -25550,7 +25705,12 @@
      "spread_home": -6.5,
      "edge": 2.14
     }
-   ]
+   ],
+   "home_score": 61,
+   "away_score": 67,
+   "margin_vs_line": -12.5,
+   "result": "L",
+   "units": -2
   },
   "375413": {
    "gameId": 375413,
@@ -25583,7 +25743,12 @@
      "spread_home": -5.5,
      "edge": 0.65
     }
-   ]
+   ],
+   "home_score": 80,
+   "away_score": 83,
+   "margin_vs_line": -8.5,
+   "result": "L",
+   "units": 0
   },
   "378149": {
    "gameId": 378149,
@@ -25611,7 +25776,12 @@
      "spread_home": -1.5,
      "edge": 0.65
     }
-   ]
+   ],
+   "home_score": 72,
+   "away_score": 82,
+   "margin_vs_line": 11.5,
+   "result": "W",
+   "units": 0.0
   },
   "372960": {
    "gameId": 372960,
@@ -25649,7 +25819,12 @@
      "spread_home": -6.5,
      "edge": 0.43
     }
-   ]
+   ],
+   "home_score": 54,
+   "away_score": 66,
+   "margin_vs_line": 18.5,
+   "result": "W",
+   "units": 0.0
   },
   "375436": {
    "gameId": 375436,
@@ -25682,7 +25857,12 @@
      "spread_home": -1.5,
      "edge": 0.25
     }
-   ]
+   ],
+   "home_score": 84,
+   "away_score": 77,
+   "margin_vs_line": 5.5,
+   "result": "W",
+   "units": 0.0
   },
   "375415": {
    "gameId": 375415,
@@ -25710,7 +25890,12 @@
      "spread_home": -2.5,
      "edge": 0.59
     }
-   ]
+   ],
+   "home_score": 63,
+   "away_score": 58,
+   "margin_vs_line": 2.5,
+   "result": "W",
+   "units": 0.0
   },
   "375391": {
    "gameId": 375391,
@@ -25738,7 +25923,12 @@
      "spread_home": -1.5,
      "edge": 1.16
     }
-   ]
+   ],
+   "home_score": 74,
+   "away_score": 54,
+   "margin_vs_line": -18.5,
+   "result": "L",
+   "units": 0
   },
   "372962": {
    "gameId": 372962,
@@ -25766,7 +25956,12 @@
      "spread_home": -1.5,
      "edge": 0.72
     }
-   ]
+   ],
+   "home_score": 82,
+   "away_score": 69,
+   "margin_vs_line": 11.5,
+   "result": "W",
+   "units": 0.0
   },
   "375402": {
    "gameId": 375402,
@@ -25794,7 +25989,12 @@
      "spread_home": -27.5,
      "edge": 0.8
     }
-   ]
+   ],
+   "home_score": 97,
+   "away_score": 77,
+   "margin_vs_line": -7.5,
+   "result": "L",
+   "units": 0
   },
   "372968": {
    "gameId": 372968,
@@ -25827,7 +26027,12 @@
      "spread_home": -6.5,
      "edge": 1.04
     }
-   ]
+   ],
+   "home_score": 65,
+   "away_score": 64,
+   "margin_vs_line": -5.5,
+   "result": "L",
+   "units": 0
   },
   "378140": {
    "gameId": 378140,
@@ -25855,7 +26060,12 @@
      "spread_home": -10.5,
      "edge": 0.75
     }
-   ]
+   ],
+   "home_score": 88,
+   "away_score": 82,
+   "margin_vs_line": -4.5,
+   "result": "L",
+   "units": 0
   },
   "375407": {
    "gameId": 375407,
@@ -25883,7 +26093,12 @@
      "spread_home": -15.5,
      "edge": 0.45
     }
-   ]
+   ],
+   "home_score": 49,
+   "away_score": 57,
+   "margin_vs_line": -23.5,
+   "result": "L",
+   "units": 0
   },
   "375399": {
    "gameId": 375399,
@@ -25911,7 +26126,12 @@
      "spread_home": -8.5,
      "edge": 1.11
     }
-   ]
+   ],
+   "home_score": 88,
+   "away_score": 59,
+   "margin_vs_line": -20.5,
+   "result": "L",
+   "units": 0
   },
   "375416": {
    "gameId": 375416,
@@ -25939,7 +26159,12 @@
      "spread_home": -2.5,
      "edge": 0.59
     }
-   ]
+   ],
+   "home_score": 60,
+   "away_score": 86,
+   "margin_vs_line": -28.5,
+   "result": "L",
+   "units": 0
   },
   "375390": {
    "gameId": 375390,
@@ -25967,7 +26192,12 @@
      "spread_home": -14.5,
      "edge": 0.15
     }
-   ]
+   ],
+   "home_score": 89,
+   "away_score": 93,
+   "margin_vs_line": 18.5,
+   "result": "W",
+   "units": 0.0
   },
   "375418": {
    "gameId": 375418,
@@ -25995,7 +26225,12 @@
      "spread_home": 1.5,
      "edge": 1.1
     }
-   ]
+   ],
+   "home_score": 50,
+   "away_score": 49,
+   "margin_vs_line": 2.5,
+   "result": "W",
+   "units": 0.0
   },
   "375419": {
    "gameId": 375419,
@@ -26023,7 +26258,12 @@
      "spread_home": -10.5,
      "edge": 0.45
     }
-   ]
+   ],
+   "home_score": 72,
+   "away_score": 61,
+   "margin_vs_line": 0.5,
+   "result": "W",
+   "units": 0.0
   },
   "375420": {
    "gameId": 375420,
@@ -26051,7 +26291,12 @@
      "spread_home": 1.5,
      "edge": 1.7
     }
-   ]
+   ],
+   "home_score": 91,
+   "away_score": 84,
+   "margin_vs_line": -8.5,
+   "result": "L",
+   "units": -1
   },
   "375422": {
    "gameId": 375422,
@@ -26079,7 +26324,12 @@
      "spread_home": -26.5,
      "edge": 0.42
     }
-   ]
+   ],
+   "home_score": 95,
+   "away_score": 89,
+   "margin_vs_line": -20.5,
+   "result": "L",
+   "units": 0
   },
   "375423": {
    "gameId": 375423,
@@ -26107,7 +26357,12 @@
      "spread_home": -1.5,
      "edge": 0.58
     }
-   ]
+   ],
+   "home_score": 74,
+   "away_score": 72,
+   "margin_vs_line": 0.5,
+   "result": "W",
+   "units": 0.0
   },
   "375406": {
    "gameId": 375406,
@@ -26135,7 +26390,12 @@
      "spread_home": -1.5,
      "edge": 0.41
     }
-   ]
+   ],
+   "home_score": 83,
+   "away_score": 75,
+   "margin_vs_line": 6.5,
+   "result": "W",
+   "units": 0.0
   },
   "375401": {
    "gameId": 375401,
@@ -26163,7 +26423,12 @@
      "spread_home": -33.5,
      "edge": 0.65
     }
-   ]
+   ],
+   "home_score": 88,
+   "away_score": 47,
+   "margin_vs_line": 7.5,
+   "result": "W",
+   "units": 0.0
   },
   "375388": {
    "gameId": 375388,
@@ -26191,7 +26456,12 @@
      "spread_home": -10.5,
      "edge": 0.28
     }
-   ]
+   ],
+   "home_score": 99,
+   "away_score": 76,
+   "margin_vs_line": 12.5,
+   "result": "W",
+   "units": 0.0
   },
   "375427": {
    "gameId": 375427,
@@ -26219,7 +26489,12 @@
      "spread_home": 7.5,
      "edge": 1.05
     }
-   ]
+   ],
+   "home_score": 49,
+   "away_score": 54,
+   "margin_vs_line": -2.5,
+   "result": "L",
+   "units": 0
   },
   "372970": {
    "gameId": 372970,
@@ -26252,7 +26527,12 @@
      "spread_home": -3.5,
      "edge": 1.1
     }
-   ]
+   ],
+   "home_score": 60,
+   "away_score": 63,
+   "margin_vs_line": 6.5,
+   "result": "W",
+   "units": 0.0
   },
   "375431": {
    "gameId": 375431,
@@ -26280,7 +26560,12 @@
      "spread_home": -6.5,
      "edge": 0.19
     }
-   ]
+   ],
+   "home_score": 73,
+   "away_score": 82,
+   "margin_vs_line": 15.5,
+   "result": "W",
+   "units": 0.0
   },
   "375434": {
    "gameId": 375434,
@@ -26313,7 +26598,12 @@
      "spread_home": -14.5,
      "edge": 1.05
     }
-   ]
+   ],
+   "home_score": 83,
+   "away_score": 68,
+   "margin_vs_line": -0.5,
+   "result": "L",
+   "units": 0
   },
   "378737": {
    "gameId": 378737,
@@ -26346,7 +26636,12 @@
      "spread_home": -6.5,
      "edge": 0.76
     }
-   ]
+   ],
+   "home_score": 96,
+   "away_score": 69,
+   "margin_vs_line": 20.5,
+   "result": "W",
+   "units": 0.0
   },
   "372963": {
    "gameId": 372963,
@@ -26374,7 +26669,12 @@
      "spread_home": -2.5,
      "edge": 0.54
     }
-   ]
+   ],
+   "home_score": 88,
+   "away_score": 86,
+   "margin_vs_line": -0.5,
+   "result": "L",
+   "units": 0
   },
   "375392": {
    "gameId": 375392,
@@ -26402,7 +26702,12 @@
      "spread_home": -9.5,
      "edge": 1.62
     }
-   ]
+   ],
+   "home_score": 75,
+   "away_score": 74,
+   "margin_vs_line": -8.5,
+   "result": "L",
+   "units": -1
   },
   "375386": {
    "gameId": 375386,
@@ -26430,7 +26735,12 @@
      "spread_home": -17.5,
      "edge": 0.76
     }
-   ]
+   ],
+   "home_score": 79,
+   "away_score": 53,
+   "margin_vs_line": 8.5,
+   "result": "W",
+   "units": 0.0
   },
   "375405": {
    "gameId": 375405,
@@ -26458,7 +26768,12 @@
      "spread_home": -29.5,
      "edge": 0.54
     }
-   ]
+   ],
+   "home_score": 70,
+   "away_score": 51,
+   "margin_vs_line": 10.5,
+   "result": "W",
+   "units": 0.0
   },
   "375385": {
    "gameId": 375385,
@@ -26486,7 +26801,12 @@
      "spread_home": 0.0,
      "edge": 0.3
     }
-   ]
+   ],
+   "home_score": 62,
+   "away_score": 47,
+   "margin_vs_line": -15.0,
+   "result": "L",
+   "units": 0
   },
   "375449": {
    "gameId": 375449,
@@ -26519,7 +26839,12 @@
      "spread_home": -12.5,
      "edge": 1.66
     }
-   ]
+   ],
+   "home_score": 81,
+   "away_score": 77,
+   "margin_vs_line": -8.5,
+   "result": "L",
+   "units": -1
   },
   "375445": {
    "gameId": 375445,
@@ -26552,7 +26877,12 @@
      "spread_home": -36.5,
      "edge": 0.37
     }
-   ]
+   ],
+   "home_score": 95,
+   "away_score": 60,
+   "margin_vs_line": -1.5,
+   "result": "L",
+   "units": 0
   },
   "375437": {
    "gameId": 375437,
@@ -26585,7 +26915,12 @@
      "spread_home": 1.5,
      "edge": 0.05
     }
-   ]
+   ],
+   "home_score": 81,
+   "away_score": 65,
+   "margin_vs_line": -17.5,
+   "result": "L",
+   "units": 0
   },
   "375457": {
    "gameId": 375457,
@@ -26618,7 +26953,12 @@
      "spread_home": -2.5,
      "edge": 0.59
     }
-   ]
+   ],
+   "home_score": 80,
+   "away_score": 89,
+   "margin_vs_line": 11.5,
+   "result": "W",
+   "units": 0.0
   },
   "375450": {
    "gameId": 375450,
@@ -26651,7 +26991,12 @@
      "spread_home": -1.5,
      "edge": 0.19
     }
-   ]
+   ],
+   "home_score": 61,
+   "away_score": 54,
+   "margin_vs_line": 5.5,
+   "result": "W",
+   "units": 0.0
   },
   "375452": {
    "gameId": 375452,
@@ -26684,7 +27029,12 @@
      "spread_home": -8.5,
      "edge": 1.2
     }
-   ]
+   ],
+   "home_score": 85,
+   "away_score": 84,
+   "margin_vs_line": 7.5,
+   "result": "W",
+   "units": 0.0
   },
   "372973": {
    "gameId": 372973,
@@ -26712,7 +27062,12 @@
      "spread_home": -6.5,
      "edge": 1.11
     }
-   ]
+   ],
+   "home_score": 70,
+   "away_score": 78,
+   "margin_vs_line": 14.5,
+   "result": "W",
+   "units": 0.0
   },
   "378153": {
    "gameId": 378153,
@@ -26740,7 +27095,12 @@
      "spread_home": 1.5,
      "edge": 0.3
     }
-   ]
+   ],
+   "home_score": 66,
+   "away_score": 62,
+   "margin_vs_line": 5.5,
+   "result": "W",
+   "units": 0.0
   },
   "375458": {
    "gameId": 375458,
@@ -26773,7 +27133,12 @@
      "spread_home": -1.5,
      "edge": 0.28
     }
-   ]
+   ],
+   "home_score": 69,
+   "away_score": 76,
+   "margin_vs_line": -8.5,
+   "result": "L",
+   "units": 0
   },
   "375459": {
    "gameId": 375459,
@@ -26801,7 +27166,12 @@
      "spread_home": -22.5,
      "edge": 2.13
     }
-   ]
+   ],
+   "home_score": 83,
+   "away_score": 66,
+   "margin_vs_line": -5.5,
+   "result": "L",
+   "units": -2
   },
   "375448": {
    "gameId": 375448,
@@ -26834,7 +27204,12 @@
      "spread_home": -6.5,
      "edge": 0.98
     }
-   ]
+   ],
+   "home_score": 118,
+   "away_score": 115,
+   "margin_vs_line": -3.5,
+   "result": "L",
+   "units": 0
   },
   "375447": {
    "gameId": 375447,
@@ -26867,7 +27242,12 @@
      "spread_home": 4.5,
      "edge": 0.43
     }
-   ]
+   ],
+   "home_score": 64,
+   "away_score": 70,
+   "margin_vs_line": 1.5,
+   "result": "W",
+   "units": 0.0
   },
   "378155": {
    "gameId": 378155,
@@ -26900,7 +27280,12 @@
      "spread_home": -9.5,
      "edge": 0.72
     }
-   ]
+   ],
+   "home_score": 67,
+   "away_score": 75,
+   "margin_vs_line": -17.5,
+   "result": "L",
+   "units": 0
   },
   "375461": {
    "gameId": 375461,
@@ -26928,7 +27313,12 @@
      "spread_home": -9.5,
      "edge": 0.27
     }
-   ]
+   ],
+   "home_score": 63,
+   "away_score": 56,
+   "margin_vs_line": 2.5,
+   "result": "W",
+   "units": 0.0
   },
   "375443": {
    "gameId": 375443,
@@ -26961,7 +27351,12 @@
      "spread_home": 1.5,
      "edge": 2.08
     }
-   ]
+   ],
+   "home_score": 77,
+   "away_score": 71,
+   "margin_vs_line": 7.5,
+   "result": "W",
+   "units": 1.82
   },
   "375464": {
    "gameId": 375464,
@@ -26989,7 +27384,12 @@
      "spread_home": -10.5,
      "edge": 0.76
     }
-   ]
+   ],
+   "home_score": 88,
+   "away_score": 68,
+   "margin_vs_line": 9.5,
+   "result": "W",
+   "units": 0.0
   },
   "375462": {
    "gameId": 375462,
@@ -27022,7 +27422,12 @@
      "spread_home": 1.5,
      "edge": 0.23
     }
-   ]
+   ],
+   "home_score": 72,
+   "away_score": 78,
+   "margin_vs_line": 4.5,
+   "result": "W",
+   "units": 0.0
   },
   "378151": {
    "gameId": 378151,
@@ -27050,7 +27455,12 @@
      "spread_home": -18.5,
      "edge": 0.91
     }
-   ]
+   ],
+   "home_score": 85,
+   "away_score": 76,
+   "margin_vs_line": -9.5,
+   "result": "L",
+   "units": 0
   },
   "375451": {
    "gameId": 375451,
@@ -27083,7 +27493,12 @@
      "spread_home": -12.5,
      "edge": 1.2
     }
-   ]
+   ],
+   "home_score": 88,
+   "away_score": 45,
+   "margin_vs_line": 30.5,
+   "result": "W",
+   "units": 0.0
   },
   "375454": {
    "gameId": 375454,
@@ -27116,7 +27531,12 @@
      "spread_home": -23.5,
      "edge": 0.32
     }
-   ]
+   ],
+   "home_score": 85,
+   "away_score": 71,
+   "margin_vs_line": 9.5,
+   "result": "W",
+   "units": 0.0
   },
   "375441": {
    "gameId": 375441,
@@ -27149,7 +27569,12 @@
      "spread_home": -11.5,
      "edge": 0.64
     }
-   ]
+   ],
+   "home_score": 84,
+   "away_score": 77,
+   "margin_vs_line": 4.5,
+   "result": "W",
+   "units": 0.0
   },
   "372972": {
    "gameId": 372972,
@@ -27182,7 +27607,12 @@
      "spread_home": -5.5,
      "edge": 0.3
     }
-   ]
+   ],
+   "home_score": 84,
+   "away_score": 87,
+   "margin_vs_line": 8.5,
+   "result": "W",
+   "units": 0.0
   },
   "375440": {
    "gameId": 375440,
@@ -27220,7 +27650,12 @@
      "spread_home": -13.5,
      "edge": 0.84
     }
-   ]
+   ],
+   "home_score": 97,
+   "away_score": 73,
+   "margin_vs_line": 10.5,
+   "result": "W",
+   "units": 0.0
   },
   "375455": {
    "gameId": 375455,
@@ -27258,7 +27693,12 @@
      "spread_home": -5.5,
      "edge": 0.32
     }
-   ]
+   ],
+   "home_score": 90,
+   "away_score": 86,
+   "margin_vs_line": 1.5,
+   "result": "W",
+   "units": 0.0
   },
   "375469": {
    "gameId": 375469,
@@ -27291,7 +27731,12 @@
      "spread_home": -17.5,
      "edge": 2.6
     }
-   ]
+   ],
+   "home_score": 81,
+   "away_score": 60,
+   "margin_vs_line": 3.5,
+   "result": "W",
+   "units": 1.82
   },
   "378159": {
    "gameId": 378159,
@@ -27329,7 +27774,12 @@
      "spread_home": -1.5,
      "edge": 0.14
     }
-   ]
+   ],
+   "home_score": 81,
+   "away_score": 79,
+   "margin_vs_line": 0.5,
+   "result": "W",
+   "units": 0.0
   },
   "378139": {
    "gameId": 378139,
@@ -27357,7 +27807,12 @@
      "spread_home": -8.5,
      "edge": 0.69
     }
-   ]
+   ],
+   "home_score": 86,
+   "away_score": 78,
+   "margin_vs_line": 0.5,
+   "result": "W",
+   "units": 0.0
   },
   "375463": {
    "gameId": 375463,
@@ -27385,7 +27840,12 @@
      "spread_home": -7.5,
      "edge": 0.24
     }
-   ]
+   ],
+   "home_score": 108,
+   "away_score": 103,
+   "margin_vs_line": -2.5,
+   "result": "L",
+   "units": 0
   },
   "375456": {
    "gameId": 375456,
@@ -27413,7 +27873,12 @@
      "spread_home": -1.5,
      "edge": 0.62
     }
-   ]
+   ],
+   "home_score": 82,
+   "away_score": 72,
+   "margin_vs_line": 8.5,
+   "result": "W",
+   "units": 0.0
   },
   "375460": {
    "gameId": 375460,
@@ -27441,7 +27906,12 @@
      "spread_home": -8.5,
      "edge": 0.57
     }
-   ]
+   ],
+   "home_score": 71,
+   "away_score": 46,
+   "margin_vs_line": 16.5,
+   "result": "W",
+   "units": 0.0
   },
   "375439": {
    "gameId": 375439,
@@ -27469,7 +27939,12 @@
      "spread_home": -13.5,
      "edge": 0.03
     }
-   ]
+   ],
+   "home_score": 93,
+   "away_score": 62,
+   "margin_vs_line": -17.5,
+   "result": "L",
+   "units": 0
   },
   "375465": {
    "gameId": 375465,
@@ -27497,7 +27972,12 @@
      "spread_home": -1.5,
      "edge": 1.38
     }
-   ]
+   ],
+   "home_score": 82,
+   "away_score": 64,
+   "margin_vs_line": -16.5,
+   "result": "L",
+   "units": -1
   },
   "375453": {
    "gameId": 375453,
@@ -27525,7 +28005,12 @@
      "spread_home": -6.5,
      "edge": 1.16
     }
-   ]
+   ],
+   "home_score": 75,
+   "away_score": 64,
+   "margin_vs_line": -4.5,
+   "result": "L",
+   "units": 0
   },
   "375444": {
    "gameId": 375444,
@@ -27553,7 +28038,12 @@
      "spread_home": -27.5,
      "edge": 1.93
     }
-   ]
+   ],
+   "home_score": 93,
+   "away_score": 72,
+   "margin_vs_line": -6.5,
+   "result": "L",
+   "units": -1
   },
   "375466": {
    "gameId": 375466,
@@ -27581,7 +28071,12 @@
      "spread_home": -14.5,
      "edge": 0.59
     }
-   ]
+   ],
+   "home_score": 86,
+   "away_score": 68,
+   "margin_vs_line": 3.5,
+   "result": "W",
+   "units": 0.0
   },
   "378157": {
    "gameId": 378157,
@@ -27614,7 +28109,12 @@
      "spread_home": -6.5,
      "edge": 0.24
     }
-   ]
+   ],
+   "home_score": 59,
+   "away_score": 70,
+   "margin_vs_line": 17.5,
+   "result": "W",
+   "units": 0.0
   },
   "372974": {
    "gameId": 372974,
@@ -27647,7 +28147,12 @@
      "spread_home": -7.5,
      "edge": 2.62
     }
-   ]
+   ],
+   "home_score": 78,
+   "away_score": 61,
+   "margin_vs_line": -9.5,
+   "result": "L",
+   "units": -2
   },
   "378150": {
    "gameId": 378150,
@@ -27680,7 +28185,12 @@
      "spread_home": 3.5,
      "edge": 1.02
     }
-   ]
+   ],
+   "home_score": 55,
+   "away_score": 76,
+   "margin_vs_line": 17.5,
+   "result": "W",
+   "units": 0.0
   },
   "375468": {
    "gameId": 375468,
@@ -27708,7 +28218,12 @@
      "spread_home": -1.5,
      "edge": 0.34
     }
-   ]
+   ],
+   "home_score": 83,
+   "away_score": 72,
+   "margin_vs_line": -9.5,
+   "result": "L",
+   "units": 0
   },
   "372971": {
    "gameId": 372971,
@@ -27736,7 +28251,12 @@
      "spread_home": -24.5,
      "edge": 2.02
     }
-   ]
+   ],
+   "home_score": 93,
+   "away_score": 71,
+   "margin_vs_line": -2.5,
+   "result": "L",
+   "units": -2
   },
   "375438": {
    "gameId": 375438,
@@ -27769,7 +28289,12 @@
      "spread_home": -22.5,
      "edge": 1.24
     }
-   ]
+   ],
+   "home_score": 68,
+   "away_score": 59,
+   "margin_vs_line": 13.5,
+   "result": "W",
+   "units": 0.0
   },
   "372975": {
    "gameId": 372975,
@@ -27802,7 +28327,12 @@
      "spread_home": -30.5,
      "edge": 0.35
     }
-   ]
+   ],
+   "home_score": 91,
+   "away_score": 71,
+   "margin_vs_line": -10.5,
+   "result": "L",
+   "units": 0
   },
   "375474": {
    "gameId": 375474,
@@ -27835,7 +28365,12 @@
      "spread_home": -45.5,
      "edge": 1.07
     }
-   ]
+   ],
+   "home_score": 103,
+   "away_score": 49,
+   "margin_vs_line": 8.5,
+   "result": "W",
+   "units": 0.0
   },
   "375476": {
    "gameId": 375476,
@@ -27868,7 +28403,12 @@
      "spread_home": -19.5,
      "edge": 1.2
     }
-   ]
+   ],
+   "home_score": 97,
+   "away_score": 70,
+   "margin_vs_line": -7.5,
+   "result": "L",
+   "units": 0
   },
   "378160": {
    "gameId": 378160,
@@ -27896,7 +28436,12 @@
      "spread_home": -10.5,
      "edge": 0.16
     }
-   ]
+   ],
+   "home_score": 76,
+   "away_score": 72,
+   "margin_vs_line": 6.5,
+   "result": "W",
+   "units": 0.0
   },
   "378163": {
    "gameId": 378163,
@@ -27929,7 +28474,12 @@
      "spread_home": -7.5,
      "edge": 0.26
     }
-   ]
+   ],
+   "home_score": 61,
+   "away_score": 84,
+   "margin_vs_line": -30.5,
+   "result": "L",
+   "units": 0
   },
   "375470": {
    "gameId": 375470,
@@ -27957,7 +28507,12 @@
      "spread_home": 4.5,
      "edge": 1.73
     }
-   ]
+   ],
+   "home_score": 72,
+   "away_score": 84,
+   "margin_vs_line": -7.5,
+   "result": "L",
+   "units": -1
   },
   "375471": {
    "gameId": 375471,
@@ -27990,7 +28545,12 @@
      "spread_home": -23.5,
      "edge": 1.28
     }
-   ]
+   ],
+   "home_score": 72,
+   "away_score": 57,
+   "margin_vs_line": -8.5,
+   "result": "L",
+   "units": -1
   },
   "372976": {
    "gameId": 372976,
@@ -28018,7 +28578,12 @@
      "spread_home": -3.5,
      "edge": 0.11
     }
-   ]
+   ],
+   "home_score": 76,
+   "away_score": 70,
+   "margin_vs_line": -2.5,
+   "result": "L",
+   "units": 0
   },
   "378161": {
    "gameId": 378161,
@@ -28046,7 +28611,12 @@
      "spread_home": -26.5,
      "edge": 1.84
     }
-   ]
+   ],
+   "home_score": 70,
+   "away_score": 54,
+   "margin_vs_line": -10.5,
+   "result": "L",
+   "units": -1
   },
   "375479": {
    "gameId": 375479,
@@ -28074,7 +28644,12 @@
      "spread_home": -13.5,
      "edge": 0.91
     }
-   ]
+   ],
+   "home_score": 80,
+   "away_score": 65,
+   "margin_vs_line": 1.5,
+   "result": "W",
+   "units": 0.0
   },
   "375475": {
    "gameId": 375475,
@@ -28102,7 +28677,12 @@
      "spread_home": -8.5,
      "edge": 0.2
     }
-   ]
+   ],
+   "home_score": 85,
+   "away_score": 81,
+   "margin_vs_line": -4.5,
+   "result": "L",
+   "units": 0
   },
   "375503": {
    "gameId": 375503,
@@ -28130,7 +28710,12 @@
      "spread_home": -2.5,
      "edge": 0.73
     }
-   ]
+   ],
+   "home_score": 84,
+   "away_score": 68,
+   "margin_vs_line": 13.5,
+   "result": "W",
+   "units": 0.0
   },
   "372996": {
    "gameId": 372996,
@@ -28158,7 +28743,12 @@
      "spread_home": -8.5,
      "edge": 1.61
     }
-   ]
+   ],
+   "home_score": 68,
+   "away_score": 61,
+   "margin_vs_line": 1.5,
+   "result": "W",
+   "units": 0.91
   },
   "372978": {
    "gameId": 372978,
@@ -28191,7 +28781,12 @@
      "spread_home": -2.5,
      "edge": 0.08
     }
-   ]
+   ],
+   "home_score": 83,
+   "away_score": 80,
+   "margin_vs_line": 0.5,
+   "result": "W",
+   "units": 0.0
   },
   "375494": {
    "gameId": 375494,
@@ -28224,7 +28819,12 @@
      "spread_home": -27.5,
      "edge": 0.51
     }
-   ]
+   ],
+   "home_score": 92,
+   "away_score": 57,
+   "margin_vs_line": 7.5,
+   "result": "W",
+   "units": 0.0
   },
   "375491": {
    "gameId": 375491,
@@ -28252,7 +28852,12 @@
      "spread_home": 8.5,
      "edge": 0.93
     }
-   ]
+   ],
+   "home_score": 76,
+   "away_score": 82,
+   "margin_vs_line": 2.5,
+   "result": "W",
+   "units": 0.0
   },
   "372989": {
    "gameId": 372989,
@@ -28285,7 +28890,12 @@
      "spread_home": -31.5,
      "edge": 0.51
     }
-   ]
+   ],
+   "home_score": 61,
+   "away_score": 52,
+   "margin_vs_line": -22.5,
+   "result": "L",
+   "units": 0
   },
   "378169": {
    "gameId": 378169,
@@ -28313,7 +28923,12 @@
      "spread_home": -5.5,
      "edge": 0.2
     }
-   ]
+   ],
+   "home_score": 65,
+   "away_score": 55,
+   "margin_vs_line": -4.5,
+   "result": "L",
+   "units": 0
   },
   "378164": {
    "gameId": 378164,
@@ -28346,7 +28961,12 @@
      "spread_home": -2.5,
      "edge": 0.65
     }
-   ]
+   ],
+   "home_score": 86,
+   "away_score": 87,
+   "margin_vs_line": 3.5,
+   "result": "W",
+   "units": 0.0
   },
   "372994": {
    "gameId": 372994,
@@ -28374,7 +28994,12 @@
      "spread_home": -5.5,
      "edge": 2.91
     }
-   ]
+   ],
+   "home_score": 87,
+   "away_score": 75,
+   "margin_vs_line": -6.5,
+   "result": "L",
+   "units": -2
   },
   "372981": {
    "gameId": 372981,
@@ -28402,7 +29027,12 @@
      "spread_home": 2.5,
      "edge": 0.75
     }
-   ]
+   ],
+   "home_score": 79,
+   "away_score": 87,
+   "margin_vs_line": -5.5,
+   "result": "L",
+   "units": 0
   },
   "372980": {
    "gameId": 372980,
@@ -28435,7 +29065,12 @@
      "spread_home": -11.5,
      "edge": 1.29
     }
-   ]
+   ],
+   "home_score": 78,
+   "away_score": 63,
+   "margin_vs_line": -3.5,
+   "result": "L",
+   "units": -1
   },
   "372998": {
    "gameId": 372998,
@@ -28468,7 +29103,12 @@
      "spread_home": -4.5,
      "edge": 0.42
     }
-   ]
+   ],
+   "home_score": 83,
+   "away_score": 75,
+   "margin_vs_line": -3.5,
+   "result": "L",
+   "units": 0
   },
   "375502": {
    "gameId": 375502,
@@ -28496,7 +29136,12 @@
      "spread_home": -20.5,
      "edge": 1.69
     }
-   ]
+   ],
+   "home_score": 97,
+   "away_score": 64,
+   "margin_vs_line": -12.5,
+   "result": "L",
+   "units": -1
   },
   "375509": {
    "gameId": 375509,
@@ -28524,7 +29169,12 @@
      "spread_home": 3.5,
      "edge": 0.17
     }
-   ]
+   ],
+   "home_score": 51,
+   "away_score": 76,
+   "margin_vs_line": 21.5,
+   "result": "W",
+   "units": 0.0
   },
   "375489": {
    "gameId": 375489,
@@ -28552,7 +29202,12 @@
      "spread_home": -1.5,
      "edge": 1.27
     }
-   ]
+   ],
+   "home_score": 66,
+   "away_score": 67,
+   "margin_vs_line": -2.5,
+   "result": "L",
+   "units": -1
   },
   "375483": {
    "gameId": 375483,
@@ -28580,7 +29235,12 @@
      "spread_home": -5.5,
      "edge": 1.26
     }
-   ]
+   ],
+   "home_score": 93,
+   "away_score": 86,
+   "margin_vs_line": 1.5,
+   "result": "W",
+   "units": 0.91
   },
   "375481": {
    "gameId": 375481,
@@ -28608,7 +29268,12 @@
      "spread_home": 3.5,
      "edge": 1.32
     }
-   ]
+   ],
+   "home_score": 76,
+   "away_score": 70,
+   "margin_vs_line": -9.5,
+   "result": "L",
+   "units": -1
   },
   "378170": {
    "gameId": 378170,
@@ -28641,7 +29306,12 @@
      "spread_home": -3.5,
      "edge": 1.11
     }
-   ]
+   ],
+   "home_score": 73,
+   "away_score": 59,
+   "margin_vs_line": -10.5,
+   "result": "L",
+   "units": 0
   },
   "372988": {
    "gameId": 372988,
@@ -28669,7 +29339,12 @@
      "spread_home": -7.5,
      "edge": 0.23
     }
-   ]
+   ],
+   "home_score": 61,
+   "away_score": 74,
+   "margin_vs_line": -20.5,
+   "result": "L",
+   "units": 0
   },
   "375507": {
    "gameId": 375507,
@@ -28702,7 +29377,12 @@
      "spread_home": -11.5,
      "edge": 2.23
     }
-   ]
+   ],
+   "home_score": 74,
+   "away_score": 85,
+   "margin_vs_line": -22.5,
+   "result": "L",
+   "units": -2
   },
   "375492": {
    "gameId": 375492,
@@ -28730,7 +29410,12 @@
      "spread_home": -20.5,
      "edge": 0.31
     }
-   ]
+   ],
+   "home_score": 97,
+   "away_score": 72,
+   "margin_vs_line": -4.5,
+   "result": "L",
+   "units": 0
   },
   "375495": {
    "gameId": 375495,
@@ -28763,7 +29448,12 @@
      "spread_home": -30.5,
      "edge": 0.58
     }
-   ]
+   ],
+   "home_score": 87,
+   "away_score": 46,
+   "margin_vs_line": -10.5,
+   "result": "L",
+   "units": 0
   },
   "375508": {
    "gameId": 375508,
@@ -28791,7 +29481,12 @@
      "spread_home": -8.5,
      "edge": 0.43
     }
-   ]
+   ],
+   "home_score": 68,
+   "away_score": 72,
+   "margin_vs_line": 12.5,
+   "result": "W",
+   "units": 0.0
   },
   "372983": {
    "gameId": 372983,
@@ -28824,7 +29519,12 @@
      "spread_home": -9.5,
      "edge": 0.72
     }
-   ]
+   ],
+   "home_score": 65,
+   "away_score": 55,
+   "margin_vs_line": -0.5,
+   "result": "L",
+   "units": 0
   },
   "372990": {
    "gameId": 372990,
@@ -28857,7 +29557,12 @@
      "spread_home": -36.5,
      "edge": 3.25
     }
-   ]
+   ],
+   "home_score": 73,
+   "away_score": 47,
+   "margin_vs_line": -10.5,
+   "result": "L",
+   "units": -2
   },
   "372977": {
    "gameId": 372977,
@@ -28885,7 +29590,12 @@
      "spread_home": 1.5,
      "edge": 1.63
     }
-   ]
+   ],
+   "home_score": 82,
+   "away_score": 83,
+   "margin_vs_line": -0.5,
+   "result": "L",
+   "units": -1
   },
   "375493": {
    "gameId": 375493,
@@ -28918,7 +29628,12 @@
      "spread_home": -7.5,
      "edge": 0.07
     }
-   ]
+   ],
+   "home_score": 74,
+   "away_score": 62,
+   "margin_vs_line": 4.5,
+   "result": "W",
+   "units": 0.0
   },
   "375480": {
    "gameId": 375480,
@@ -28946,7 +29661,12 @@
      "spread_home": 2.5,
      "edge": 1.0
     }
-   ]
+   ],
+   "home_score": 73,
+   "away_score": 81,
+   "margin_vs_line": 5.5,
+   "result": "W",
+   "units": 0.0
   },
   "378166": {
    "gameId": 378166,
@@ -28974,7 +29694,12 @@
      "spread_home": -1.5,
      "edge": 0.97
     }
-   ]
+   ],
+   "home_score": 72,
+   "away_score": 68,
+   "margin_vs_line": -2.5,
+   "result": "L",
+   "units": 0
   },
   "375484": {
    "gameId": 375484,
@@ -29007,7 +29732,12 @@
      "spread_home": -41.5,
      "edge": 2.2
     }
-   ]
+   ],
+   "home_score": 90,
+   "away_score": 67,
+   "margin_vs_line": -18.5,
+   "result": "L",
+   "units": -2
   },
   "375490": {
    "gameId": 375490,
@@ -29035,7 +29765,12 @@
      "spread_home": -11.5,
      "edge": 1.41
     }
-   ]
+   ],
+   "home_score": 77,
+   "away_score": 61,
+   "margin_vs_line": 4.5,
+   "result": "W",
+   "units": 0.91
   },
   "375485": {
    "gameId": 375485,
@@ -29068,7 +29803,12 @@
      "spread_home": -42.5,
      "edge": 1.54
     }
-   ]
+   ],
+   "home_score": 96,
+   "away_score": 50,
+   "margin_vs_line": 3.5,
+   "result": "W",
+   "units": 0.91
   },
   "372984": {
    "gameId": 372984,
@@ -29101,7 +29841,12 @@
      "spread_home": -30.5,
      "edge": 0.47
     }
-   ]
+   ],
+   "home_score": 80,
+   "away_score": 57,
+   "margin_vs_line": -7.5,
+   "result": "L",
+   "units": 0
   },
   "375496": {
    "gameId": 375496,
@@ -29134,7 +29879,12 @@
      "spread_home": -12.5,
      "edge": 0.07
     }
-   ]
+   ],
+   "home_score": 98,
+   "away_score": 92,
+   "margin_vs_line": 6.5,
+   "result": "W",
+   "units": 0.0
   },
   "375498": {
    "gameId": 375498,
@@ -29162,7 +29912,12 @@
      "spread_home": 4.5,
      "edge": 0.46
     }
-   ]
+   ],
+   "home_score": 71,
+   "away_score": 62,
+   "margin_vs_line": 13.5,
+   "result": "W",
+   "units": 0.0
   },
   "372991": {
    "gameId": 372991,
@@ -29190,7 +29945,12 @@
      "spread_home": -23.5,
      "edge": 0.52
     }
-   ]
+   ],
+   "home_score": 102,
+   "away_score": 75,
+   "margin_vs_line": 3.5,
+   "result": "W",
+   "units": 0.0
   },
   "372985": {
    "gameId": 372985,
@@ -29223,7 +29983,12 @@
      "spread_home": -8.5,
      "edge": 0.88
     }
-   ]
+   ],
+   "home_score": 88,
+   "away_score": 56,
+   "margin_vs_line": -23.5,
+   "result": "L",
+   "units": 0
   },
   "372999": {
    "gameId": 372999,
@@ -29251,7 +30016,12 @@
      "spread_home": -2.5,
      "edge": 1.88
     }
-   ]
+   ],
+   "home_score": 75,
+   "away_score": 87,
+   "margin_vs_line": -14.5,
+   "result": "L",
+   "units": -1
   },
   "372987": {
    "gameId": 372987,
@@ -29279,7 +30049,12 @@
      "spread_home": -10.5,
      "edge": 0.72
     }
-   ]
+   ],
+   "home_score": 84,
+   "away_score": 80,
+   "margin_vs_line": 6.5,
+   "result": "W",
+   "units": 0.0
   },
   "378165": {
    "gameId": 378165,
@@ -29307,7 +30082,12 @@
      "spread_home": -13.5,
      "edge": 0.06
     }
-   ]
+   ],
+   "home_score": 95,
+   "away_score": 74,
+   "margin_vs_line": -7.5,
+   "result": "L",
+   "units": 0
   },
   "375487": {
    "gameId": 375487,
@@ -29335,7 +30115,12 @@
      "spread_home": 6.5,
      "edge": 1.96
     }
-   ]
+   ],
+   "home_score": 73,
+   "away_score": 82,
+   "margin_vs_line": 2.5,
+   "result": "W",
+   "units": 0.91
   },
   "372993": {
    "gameId": 372993,
@@ -29363,7 +30148,12 @@
      "spread_home": -4.5,
      "edge": 0.68
     }
-   ]
+   ],
+   "home_score": 64,
+   "away_score": 77,
+   "margin_vs_line": 17.5,
+   "result": "W",
+   "units": 0.0
   },
   "372986": {
    "gameId": 372986,
@@ -29391,7 +30181,12 @@
      "spread_home": -36.5,
      "edge": 0.27
     }
-   ]
+   ],
+   "home_score": 97,
+   "away_score": 63,
+   "margin_vs_line": -2.5,
+   "result": "L",
+   "units": 0
   },
   "375510": {
    "gameId": 375510,
@@ -29419,7 +30214,12 @@
      "spread_home": -1.5,
      "edge": 0.17
     }
-   ]
+   ],
+   "home_score": 66,
+   "away_score": 72,
+   "margin_vs_line": 7.5,
+   "result": "W",
+   "units": 0.0
   },
   "372979": {
    "gameId": 372979,
@@ -29447,7 +30247,12 @@
      "spread_home": -3.5,
      "edge": 2.31
     }
-   ]
+   ],
+   "home_score": 60,
+   "away_score": 66,
+   "margin_vs_line": -9.5,
+   "result": "L",
+   "units": -2
   },
   "372995": {
    "gameId": 372995,
@@ -29475,7 +30280,12 @@
      "spread_home": -5.5,
      "edge": 0.49
     }
-   ]
+   ],
+   "home_score": 62,
+   "away_score": 66,
+   "margin_vs_line": -9.5,
+   "result": "L",
+   "units": 0
   },
   "372997": {
    "gameId": 372997,
@@ -29503,7 +30313,12 @@
      "spread_home": -3.5,
      "edge": 0.89
     }
-   ]
+   ],
+   "home_score": 63,
+   "away_score": 74,
+   "margin_vs_line": -14.5,
+   "result": "L",
+   "units": 0
   },
   "375499": {
    "gameId": 375499,
@@ -29536,7 +30351,12 @@
      "spread_home": -5.5,
      "edge": 1.02
     }
-   ]
+   ],
+   "home_score": 69,
+   "away_score": 68,
+   "margin_vs_line": 4.5,
+   "result": "W",
+   "units": 0.0
   },
   "375500": {
    "gameId": 375500,
@@ -29564,7 +30384,12 @@
      "spread_home": -23.5,
      "edge": 0.56
     }
-   ]
+   ],
+   "home_score": 81,
+   "away_score": 71,
+   "margin_vs_line": -13.5,
+   "result": "L",
+   "units": 0
   },
   "375488": {
    "gameId": 375488,
@@ -29597,7 +30422,12 @@
      "spread_home": -11.5,
      "edge": 1.1
     }
-   ]
+   ],
+   "home_score": 88,
+   "away_score": 73,
+   "margin_vs_line": 3.5,
+   "result": "W",
+   "units": 0.0
   },
   "375501": {
    "gameId": 375501,
@@ -29630,7 +30460,12 @@
      "spread_home": -20.5,
      "edge": 0.04
     }
-   ]
+   ],
+   "home_score": 89,
+   "away_score": 38,
+   "margin_vs_line": -30.5,
+   "result": "L",
+   "units": 0
   },
   "372982": {
    "gameId": 372982,
@@ -29658,7 +30493,12 @@
      "spread_home": -20.5,
      "edge": 0.13
     }
-   ]
+   ],
+   "home_score": 78,
+   "away_score": 61,
+   "margin_vs_line": 3.5,
+   "result": "W",
+   "units": 0.0
   },
   "373017": {
    "gameId": 373017,
@@ -29686,7 +30526,12 @@
      "spread_home": -2.5,
      "edge": 0.83
     }
-   ]
+   ],
+   "home_score": 58,
+   "away_score": 72,
+   "margin_vs_line": -16.5,
+   "result": "L",
+   "units": 0
   },
   "375536": {
    "gameId": 375536,
@@ -29714,7 +30559,12 @@
      "spread_home": -27.5,
      "edge": 0.55
     }
-   ]
+   ],
+   "home_score": 83,
+   "away_score": 57,
+   "margin_vs_line": -1.5,
+   "result": "L",
+   "units": 0
   },
   "375542": {
    "gameId": 375542,
@@ -29747,7 +30597,12 @@
      "spread_home": 3.5,
      "edge": 0.53
     }
-   ]
+   ],
+   "home_score": 55,
+   "away_score": 48,
+   "margin_vs_line": -10.5,
+   "result": "L",
+   "units": 0
   },
   "373006": {
    "gameId": 373006,
@@ -29775,7 +30630,12 @@
      "spread_home": -2.5,
      "edge": 1.21
     }
-   ]
+   ],
+   "home_score": 68,
+   "away_score": 64,
+   "margin_vs_line": 1.5,
+   "result": "W",
+   "units": 0.0
   },
   "375521": {
    "gameId": 375521,
@@ -29803,7 +30663,12 @@
      "spread_home": -8.5,
      "edge": 0.48
     }
-   ]
+   ],
+   "home_score": 81,
+   "away_score": 67,
+   "margin_vs_line": 5.5,
+   "result": "W",
+   "units": 0.0
   },
   "375514": {
    "gameId": 375514,
@@ -29836,7 +30701,12 @@
      "spread_home": -18.5,
      "edge": 1.31
     }
-   ]
+   ],
+   "home_score": 62,
+   "away_score": 47,
+   "margin_vs_line": -3.5,
+   "result": "L",
+   "units": -1
   },
   "373013": {
    "gameId": 373013,
@@ -29864,7 +30734,12 @@
      "spread_home": -19.5,
      "edge": 0.29
     }
-   ]
+   ],
+   "home_score": 93,
+   "away_score": 82,
+   "margin_vs_line": -8.5,
+   "result": "L",
+   "units": 0
   },
   "375543": {
    "gameId": 375543,
@@ -29892,7 +30767,12 @@
      "spread_home": -3.5,
      "edge": 0.96
     }
-   ]
+   ],
+   "home_score": 70,
+   "away_score": 67,
+   "margin_vs_line": -0.5,
+   "result": "L",
+   "units": 0
   },
   "375544": {
    "gameId": 375544,
@@ -29920,7 +30800,12 @@
      "spread_home": -4.5,
      "edge": 0.76
     }
-   ]
+   ],
+   "home_score": 69,
+   "away_score": 55,
+   "margin_vs_line": 9.5,
+   "result": "W",
+   "units": 0.0
   },
   "373000": {
    "gameId": 373000,
@@ -29948,7 +30833,12 @@
      "spread_home": -18.5,
      "edge": 2.58
     }
-   ]
+   ],
+   "home_score": 89,
+   "away_score": 81,
+   "margin_vs_line": -10.5,
+   "result": "L",
+   "units": -2
   },
   "373007": {
    "gameId": 373007,
@@ -29976,7 +30866,12 @@
      "spread_home": -7.5,
      "edge": 0.12
     }
-   ]
+   ],
+   "home_score": 75,
+   "away_score": 64,
+   "margin_vs_line": 3.5,
+   "result": "W",
+   "units": 0.0
   },
   "375531": {
    "gameId": 375531,
@@ -30004,7 +30899,12 @@
      "spread_home": -12.5,
      "edge": 0.66
     }
-   ]
+   ],
+   "home_score": 58,
+   "away_score": 65,
+   "margin_vs_line": -19.5,
+   "result": "L",
+   "units": 0
   },
   "375532": {
    "gameId": 375532,
@@ -30032,7 +30932,12 @@
      "spread_home": -6.5,
      "edge": 0.1
     }
-   ]
+   ],
+   "home_score": 75,
+   "away_score": 84,
+   "margin_vs_line": 15.5,
+   "result": "W",
+   "units": 0.0
   },
   "373009": {
    "gameId": 373009,
@@ -30060,7 +30965,12 @@
      "spread_home": -13.5,
      "edge": 0.56
     }
-   ]
+   ],
+   "home_score": 93,
+   "away_score": 83,
+   "margin_vs_line": -3.5,
+   "result": "L",
+   "units": 0
   },
   "375535": {
    "gameId": 375535,
@@ -30088,7 +30998,12 @@
      "spread_home": -19.5,
      "edge": 0.36
     }
-   ]
+   ],
+   "home_score": 94,
+   "away_score": 60,
+   "margin_vs_line": -14.5,
+   "result": "L",
+   "units": 0
   },
   "373005": {
    "gameId": 373005,
@@ -30116,7 +31031,12 @@
      "spread_home": -3.5,
      "edge": 0.52
     }
-   ]
+   ],
+   "home_score": 82,
+   "away_score": 85,
+   "margin_vs_line": -6.5,
+   "result": "L",
+   "units": 0
   },
   "375538": {
    "gameId": 375538,
@@ -30144,7 +31064,12 @@
      "spread_home": -15.5,
      "edge": 0.79
     }
-   ]
+   ],
+   "home_score": 95,
+   "away_score": 78,
+   "margin_vs_line": 1.5,
+   "result": "W",
+   "units": 0.0
   },
   "375516": {
    "gameId": 375516,
@@ -30172,7 +31097,12 @@
      "spread_home": 1.5,
      "edge": 1.53
     }
-   ]
+   ],
+   "home_score": 80,
+   "away_score": 81,
+   "margin_vs_line": 0.5,
+   "result": "W",
+   "units": 0.91
   },
   "375545": {
    "gameId": 375545,
@@ -30200,7 +31130,12 @@
      "spread_home": -4.5,
      "edge": 0.65
     }
-   ]
+   ],
+   "home_score": 72,
+   "away_score": 79,
+   "margin_vs_line": 11.5,
+   "result": "W",
+   "units": 0.0
   },
   "375517": {
    "gameId": 375517,
@@ -30228,7 +31163,12 @@
      "spread_home": -1.5,
      "edge": 0.13
     }
-   ]
+   ],
+   "home_score": 83,
+   "away_score": 97,
+   "margin_vs_line": -15.5,
+   "result": "L",
+   "units": 0
   },
   "375547": {
    "gameId": 375547,
@@ -30261,7 +31201,12 @@
      "spread_home": -4.5,
      "edge": 0.15
     }
-   ]
+   ],
+   "home_score": 86,
+   "away_score": 62,
+   "margin_vs_line": 19.5,
+   "result": "W",
+   "units": 0.0
   },
   "375522": {
    "gameId": 375522,
@@ -30289,7 +31234,12 @@
      "spread_home": -24.5,
      "edge": 1.71
     }
-   ]
+   ],
+   "home_score": 75,
+   "away_score": 53,
+   "margin_vs_line": -2.5,
+   "result": "L",
+   "units": -1
   },
   "375523": {
    "gameId": 375523,
@@ -30317,7 +31267,12 @@
      "spread_home": -23.5,
      "edge": 0.68
     }
-   ]
+   ],
+   "home_score": 87,
+   "away_score": 43,
+   "margin_vs_line": 20.5,
+   "result": "W",
+   "units": 0.0
   },
   "375525": {
    "gameId": 375525,
@@ -30345,7 +31300,12 @@
      "spread_home": 4.5,
      "edge": 0.63
     }
-   ]
+   ],
+   "home_score": 88,
+   "away_score": 81,
+   "margin_vs_line": 11.5,
+   "result": "W",
+   "units": 0.0
   },
   "375552": {
    "gameId": 375552,
@@ -30373,7 +31333,12 @@
      "spread_home": -4.5,
      "edge": 2.12
     }
-   ]
+   ],
+   "home_score": 72,
+   "away_score": 49,
+   "margin_vs_line": -18.5,
+   "result": "L",
+   "units": -2
   },
   "375529": {
    "gameId": 375529,
@@ -30401,7 +31366,12 @@
      "spread_home": 2.5,
      "edge": 1.08
     }
-   ]
+   ],
+   "home_score": 81,
+   "away_score": 92,
+   "margin_vs_line": -8.5,
+   "result": "L",
+   "units": 0
   },
   "375553": {
    "gameId": 375553,
@@ -30429,7 +31399,12 @@
      "spread_home": -1.5,
      "edge": 0.15
     }
-   ]
+   ],
+   "home_score": 77,
+   "away_score": 87,
+   "margin_vs_line": -11.5,
+   "result": "L",
+   "units": 0
   },
   "373008": {
    "gameId": 373008,
@@ -30457,7 +31432,12 @@
      "spread_home": -3.5,
      "edge": 0.29
     }
-   ]
+   ],
+   "home_score": 82,
+   "away_score": 74,
+   "margin_vs_line": 4.5,
+   "result": "W",
+   "units": 0.0
   },
   "373010": {
    "gameId": 373010,
@@ -30485,7 +31465,12 @@
      "spread_home": -12.5,
      "edge": 0.5
     }
-   ]
+   ],
+   "home_score": 71,
+   "away_score": 53,
+   "margin_vs_line": 5.5,
+   "result": "W",
+   "units": 0.0
   },
   "373012": {
    "gameId": 373012,
@@ -30513,7 +31498,12 @@
      "spread_home": -36.5,
      "edge": 1.74
     }
-   ]
+   ],
+   "home_score": 96,
+   "away_score": 68,
+   "margin_vs_line": -8.5,
+   "result": "L",
+   "units": -1
   },
   "373016": {
    "gameId": 373016,
@@ -30546,7 +31536,12 @@
      "spread_home": -19.5,
      "edge": 0.4
     }
-   ]
+   ],
+   "home_score": 74,
+   "away_score": 70,
+   "margin_vs_line": -15.5,
+   "result": "L",
+   "units": 0
   },
   "375518": {
    "gameId": 375518,
@@ -30574,7 +31569,12 @@
      "spread_home": -4.5,
      "edge": 0.1
     }
-   ]
+   ],
+   "home_score": 79,
+   "away_score": 70,
+   "margin_vs_line": 4.5,
+   "result": "W",
+   "units": 0.0
   },
   "375548": {
    "gameId": 375548,
@@ -30602,7 +31602,12 @@
      "spread_home": -6.5,
      "edge": 2.91
     }
-   ]
+   ],
+   "home_score": 79,
+   "away_score": 54,
+   "margin_vs_line": -18.5,
+   "result": "L",
+   "units": -2
   },
   "375549": {
    "gameId": 375549,
@@ -30630,7 +31635,12 @@
      "spread_home": 1.5,
      "edge": 0.19
     }
-   ]
+   ],
+   "home_score": 74,
+   "away_score": 58,
+   "margin_vs_line": -17.5,
+   "result": "L",
+   "units": 0
   },
   "375527": {
    "gameId": 375527,
@@ -30658,7 +31668,12 @@
      "spread_home": 3.5,
      "edge": 1.51
     }
-   ]
+   ],
+   "home_score": 75,
+   "away_score": 86,
+   "margin_vs_line": 7.5,
+   "result": "W",
+   "units": 0.91
   },
   "375528": {
    "gameId": 375528,
@@ -30686,7 +31701,12 @@
      "spread_home": -15.5,
      "edge": 0.16
     }
-   ]
+   ],
+   "home_score": 89,
+   "away_score": 54,
+   "margin_vs_line": -19.5,
+   "result": "L",
+   "units": 0
   },
   "375550": {
    "gameId": 375550,
@@ -30714,7 +31734,12 @@
      "spread_home": 1.5,
      "edge": 0.4
     }
-   ]
+   ],
+   "home_score": 79,
+   "away_score": 76,
+   "margin_vs_line": 4.5,
+   "result": "W",
+   "units": 0.0
   },
   "375551": {
    "gameId": 375551,
@@ -30742,7 +31767,12 @@
      "spread_home": -14.5,
      "edge": 1.22
     }
-   ]
+   ],
+   "home_score": 74,
+   "away_score": 59,
+   "margin_vs_line": -0.5,
+   "result": "L",
+   "units": 0
   },
   "378180": {
    "gameId": 378180,
@@ -30770,7 +31800,12 @@
      "spread_home": 3.5,
      "edge": 0.98
     }
-   ]
+   ],
+   "home_score": 67,
+   "away_score": 72,
+   "margin_vs_line": 1.5,
+   "result": "W",
+   "units": 0.0
   },
   "375555": {
    "gameId": 375555,
@@ -30798,7 +31833,12 @@
      "spread_home": -13.5,
      "edge": 1.04
     }
-   ]
+   ],
+   "home_score": 73,
+   "away_score": 76,
+   "margin_vs_line": -16.5,
+   "result": "L",
+   "units": 0
   },
   "375554": {
    "gameId": 375554,
@@ -30826,7 +31866,12 @@
      "spread_home": 6.5,
      "edge": 0.74
     }
-   ]
+   ],
+   "home_score": 67,
+   "away_score": 82,
+   "margin_vs_line": 8.5,
+   "result": "W",
+   "units": 0.0
   },
   "375533": {
    "gameId": 375533,
@@ -30854,7 +31899,12 @@
      "spread_home": -5.5,
      "edge": 0.99
     }
-   ]
+   ],
+   "home_score": 83,
+   "away_score": 85,
+   "margin_vs_line": 7.5,
+   "result": "W",
+   "units": 0.0
   },
   "375526": {
    "gameId": 375526,
@@ -30882,7 +31932,12 @@
      "spread_home": 1.5,
      "edge": 0.35
     }
-   ]
+   ],
+   "home_score": 51,
+   "away_score": 58,
+   "margin_vs_line": 5.5,
+   "result": "W",
+   "units": 0.0
   },
   "375557": {
    "gameId": 375557,
@@ -30910,7 +31965,12 @@
      "spread_home": -1.5,
      "edge": 0.37
     }
-   ]
+   ],
+   "home_score": 63,
+   "away_score": 68,
+   "margin_vs_line": -6.5,
+   "result": "L",
+   "units": 0
   },
   "375556": {
    "gameId": 375556,
@@ -30938,7 +31998,12 @@
      "spread_home": 18.5,
      "edge": 0.44
     }
-   ]
+   ],
+   "home_score": 57,
+   "away_score": 74,
+   "margin_vs_line": -1.5,
+   "result": "L",
+   "units": 0
   },
   "373004": {
    "gameId": 373004,
@@ -30966,7 +32031,12 @@
      "spread_home": -41.5,
      "edge": 0.54
     }
-   ]
+   ],
+   "home_score": 110,
+   "away_score": 65,
+   "margin_vs_line": 3.5,
+   "result": "W",
+   "units": 0.0
   },
   "375515": {
    "gameId": 375515,
@@ -30994,7 +32064,12 @@
      "spread_home": -4.5,
      "edge": 0.32
     }
-   ]
+   ],
+   "home_score": 75,
+   "away_score": 65,
+   "margin_vs_line": 5.5,
+   "result": "W",
+   "units": 0.0
   },
   "378177": {
    "gameId": 378177,
@@ -31022,7 +32097,12 @@
      "spread_home": -11.5,
      "edge": 1.76
     }
-   ]
+   ],
+   "home_score": 82,
+   "away_score": 54,
+   "margin_vs_line": -16.5,
+   "result": "L",
+   "units": -1
   },
   "375558": {
    "gameId": 375558,
@@ -31050,7 +32130,12 @@
      "spread_home": -6.5,
      "edge": 0.75
     }
-   ]
+   ],
+   "home_score": 60,
+   "away_score": 75,
+   "margin_vs_line": -21.5,
+   "result": "L",
+   "units": 0
   },
   "375540": {
    "gameId": 375540,
@@ -31078,7 +32163,12 @@
      "spread_home": -32.5,
      "edge": 1.29
     }
-   ]
+   ],
+   "home_score": 77,
+   "away_score": 38,
+   "margin_vs_line": 6.5,
+   "result": "W",
+   "units": 0.91
   },
   "375530": {
    "gameId": 375530,
@@ -31106,7 +32196,12 @@
      "spread_home": -26.5,
      "edge": 0.69
     }
-   ]
+   ],
+   "home_score": 89,
+   "away_score": 53,
+   "margin_vs_line": 9.5,
+   "result": "W",
+   "units": 0.0
   },
   "373002": {
    "gameId": 373002,
@@ -31134,7 +32229,12 @@
      "spread_home": -5.5,
      "edge": 0.25
     }
-   ]
+   ],
+   "home_score": 77,
+   "away_score": 58,
+   "margin_vs_line": 13.5,
+   "result": "W",
+   "units": 0.0
   },
   "375534": {
    "gameId": 375534,
@@ -31162,7 +32262,12 @@
      "spread_home": -2.5,
      "edge": 0.27
     }
-   ]
+   ],
+   "home_score": 84,
+   "away_score": 94,
+   "margin_vs_line": -12.5,
+   "result": "L",
+   "units": 0
   },
   "375520": {
    "gameId": 375520,
@@ -31190,7 +32295,12 @@
      "spread_home": -7.5,
      "edge": 2.21
     }
-   ]
+   ],
+   "home_score": 75,
+   "away_score": 85,
+   "margin_vs_line": 17.5,
+   "result": "W",
+   "units": 1.82
   },
   "375537": {
    "gameId": 375537,
@@ -31218,7 +32328,12 @@
      "spread_home": -1.5,
      "edge": 1.2
     }
-   ]
+   ],
+   "home_score": 74,
+   "away_score": 78,
+   "margin_vs_line": -5.5,
+   "result": "L",
+   "units": 0
   },
   "375539": {
    "gameId": 375539,
@@ -31246,7 +32361,12 @@
      "spread_home": -13.5,
      "edge": 0.67
     }
-   ]
+   ],
+   "home_score": 93,
+   "away_score": 67,
+   "margin_vs_line": 12.5,
+   "result": "W",
+   "units": 0.0
   },
   "373014": {
    "gameId": 373014,
@@ -31274,7 +32394,12 @@
      "spread_home": -13.5,
      "edge": 0.23
     }
-   ]
+   ],
+   "home_score": 90,
+   "away_score": 80,
+   "margin_vs_line": -3.5,
+   "result": "L",
+   "units": 0
   },
   "375559": {
    "gameId": 375559,
@@ -31302,7 +32427,12 @@
      "spread_home": -11.5,
      "edge": 1.6
     }
-   ]
+   ],
+   "home_score": 75,
+   "away_score": 72,
+   "margin_vs_line": 8.5,
+   "result": "W",
+   "units": 0.91
   },
   "373015": {
    "gameId": 373015,
@@ -31335,7 +32465,12 @@
      "spread_home": -5.5,
      "edge": 0.5
     }
-   ]
+   ],
+   "home_score": 101,
+   "away_score": 68,
+   "margin_vs_line": 27.5,
+   "result": "W",
+   "units": 0.0
   },
   "375524": {
    "gameId": 375524,
@@ -31363,7 +32498,12 @@
      "spread_home": -1.5,
      "edge": 1.06
     }
-   ]
+   ],
+   "home_score": 58,
+   "away_score": 75,
+   "margin_vs_line": -18.5,
+   "result": "L",
+   "units": 0
   },
   "373001": {
    "gameId": 373001,
@@ -31391,7 +32531,12 @@
      "spread_home": -11.5,
      "edge": 0.24
     }
-   ]
+   ],
+   "home_score": 79,
+   "away_score": 64,
+   "margin_vs_line": 3.5,
+   "result": "W",
+   "units": 0.0
   },
   "375541": {
    "gameId": 375541,
@@ -31419,7 +32564,12 @@
      "spread_home": -12.5,
      "edge": 0.01
     }
-   ]
+   ],
+   "home_score": 101,
+   "away_score": 76,
+   "margin_vs_line": -12.5,
+   "result": "L",
+   "units": 0
   },
   "375519": {
    "gameId": 375519,
@@ -31447,7 +32597,12 @@
      "spread_home": -14.5,
      "edge": 0.67
     }
-   ]
+   ],
+   "home_score": 77,
+   "away_score": 72,
+   "margin_vs_line": 9.5,
+   "result": "W",
+   "units": 0.0
   },
   "375568": {
    "gameId": 375568,
@@ -31475,7 +32630,12 @@
      "spread_home": 1.5,
      "edge": 0.33
     }
-   ]
+   ],
+   "home_score": 73,
+   "away_score": 78,
+   "margin_vs_line": 3.5,
+   "result": "W",
+   "units": 0.0
   },
   "373018": {
    "gameId": 373018,
@@ -31503,7 +32663,12 @@
      "spread_home": -37.5,
      "edge": 0.95
     }
-   ]
+   ],
+   "home_score": 88,
+   "away_score": 57,
+   "margin_vs_line": -6.5,
+   "result": "L",
+   "units": 0
   },
   "375563": {
    "gameId": 375563,
@@ -31531,7 +32696,12 @@
      "spread_home": -1.5,
      "edge": 1.38
     }
-   ]
+   ],
+   "home_score": 67,
+   "away_score": 78,
+   "margin_vs_line": 12.5,
+   "result": "W",
+   "units": 0.91
   },
   "375569": {
    "gameId": 375569,
@@ -31564,7 +32734,12 @@
      "spread_home": -30.5,
      "edge": 2.62
     }
-   ]
+   ],
+   "home_score": 93,
+   "away_score": 55,
+   "margin_vs_line": 7.5,
+   "result": "W",
+   "units": 1.82
   },
   "375565": {
    "gameId": 375565,
@@ -31592,7 +32767,12 @@
      "spread_home": 2.5,
      "edge": 0.32
     }
-   ]
+   ],
+   "home_score": 78,
+   "away_score": 70,
+   "margin_vs_line": 10.5,
+   "result": "W",
+   "units": 0.0
   },
   "373025": {
    "gameId": 373025,
@@ -31620,7 +32800,12 @@
      "spread_home": -1.5,
      "edge": 0.01
     }
-   ]
+   ],
+   "home_score": 59,
+   "away_score": 60,
+   "margin_vs_line": 2.5,
+   "result": "W",
+   "units": 0.0
   },
   "375570": {
    "gameId": 375570,
@@ -31648,7 +32833,12 @@
      "spread_home": -1.5,
      "edge": 0.17
     }
-   ]
+   ],
+   "home_score": 71,
+   "away_score": 74,
+   "margin_vs_line": -4.5,
+   "result": "L",
+   "units": 0
   },
   "375566": {
    "gameId": 375566,
@@ -31676,7 +32866,12 @@
      "spread_home": 3.5,
      "edge": 1.34
     }
-   ]
+   ],
+   "home_score": 67,
+   "away_score": 86,
+   "margin_vs_line": 15.5,
+   "result": "W",
+   "units": 0.91
   },
   "375571": {
    "gameId": 375571,
@@ -31704,7 +32899,12 @@
      "spread_home": 1.5,
      "edge": 0.61
     }
-   ]
+   ],
+   "home_score": 84,
+   "away_score": 69,
+   "margin_vs_line": 16.5,
+   "result": "W",
+   "units": 0.0
   },
   "373020": {
    "gameId": 373020,
@@ -31737,7 +32937,12 @@
      "spread_home": -1.5,
      "edge": 0.26
     }
-   ]
+   ],
+   "home_score": 62,
+   "away_score": 80,
+   "margin_vs_line": -19.5,
+   "result": "L",
+   "units": 0
   },
   "373022": {
    "gameId": 373022,
@@ -31765,7 +32970,12 @@
      "spread_home": 1.5,
      "edge": 0.06
     }
-   ]
+   ],
+   "home_score": 76,
+   "away_score": 74,
+   "margin_vs_line": -3.5,
+   "result": "L",
+   "units": 0
   },
   "378183": {
    "gameId": 378183,
@@ -31793,7 +33003,12 @@
      "spread_home": -9.5,
      "edge": 0.29
     }
-   ]
+   ],
+   "home_score": 81,
+   "away_score": 71,
+   "margin_vs_line": 0.5,
+   "result": "W",
+   "units": 0.0
   },
   "375562": {
    "gameId": 375562,
@@ -31826,7 +33041,12 @@
      "spread_home": 2.5,
      "edge": 0.13
     }
-   ]
+   ],
+   "home_score": 72,
+   "away_score": 77,
+   "margin_vs_line": -2.5,
+   "result": "L",
+   "units": 0
   },
   "373024": {
    "gameId": 373024,
@@ -31854,7 +33074,12 @@
      "spread_home": -4.5,
      "edge": 0.27
     }
-   ]
+   ],
+   "home_score": 95,
+   "away_score": 98,
+   "margin_vs_line": 7.5,
+   "result": "W",
+   "units": 0.0
   },
   "378182": {
    "gameId": 378182,
@@ -31882,7 +33107,12 @@
      "spread_home": -10.5,
      "edge": 0.28
     }
-   ]
+   ],
+   "home_score": 89,
+   "away_score": 69,
+   "margin_vs_line": 9.5,
+   "result": "W",
+   "units": 0.0
   },
   "373021": {
    "gameId": 373021,
@@ -31910,7 +33140,12 @@
      "spread_home": -2.5,
      "edge": 0.38
     }
-   ]
+   ],
+   "home_score": 70,
+   "away_score": 86,
+   "margin_vs_line": 18.5,
+   "result": "W",
+   "units": 0.0
   },
   "373019": {
    "gameId": 373019,
@@ -31938,7 +33173,12 @@
      "spread_home": -5.5,
      "edge": 1.51
     }
-   ]
+   ],
+   "home_score": 82,
+   "away_score": 77,
+   "margin_vs_line": 0.5,
+   "result": "W",
+   "units": 0.91
   },
   "375573": {
    "gameId": 375573,
@@ -31971,7 +33211,12 @@
      "spread_home": 8.5,
      "edge": 0.12
     }
-   ]
+   ],
+   "home_score": 72,
+   "away_score": 67,
+   "margin_vs_line": 13.5,
+   "result": "W",
+   "units": 0.0
   },
   "375567": {
    "gameId": 375567,
@@ -32004,7 +33249,12 @@
      "spread_home": -9.5,
      "edge": 0.24
     }
-   ]
+   ],
+   "home_score": 87,
+   "away_score": 78,
+   "margin_vs_line": -0.5,
+   "result": "L",
+   "units": 0
   },
   "373023": {
    "gameId": 373023,
@@ -32032,7 +33282,12 @@
      "spread_home": -5.5,
      "edge": 0.04
     }
-   ]
+   ],
+   "home_score": 86,
+   "away_score": 71,
+   "margin_vs_line": 9.5,
+   "result": "W",
+   "units": 0.0
   },
   "375576": {
    "gameId": 375576,
@@ -32060,7 +33315,12 @@
      "spread_home": -6.5,
      "edge": 0.09
     }
-   ]
+   ],
+   "home_score": 94,
+   "away_score": 84,
+   "margin_vs_line": -3.5,
+   "result": "L",
+   "units": 0
   },
   "375575": {
    "gameId": 375575,
@@ -32088,7 +33348,12 @@
      "spread_home": 6.5,
      "edge": 0.15
     }
-   ]
+   ],
+   "home_score": 80,
+   "away_score": 68,
+   "margin_vs_line": 18.5,
+   "result": "W",
+   "units": 0.0
   },
   "375574": {
    "gameId": 375574,
@@ -32121,7 +33386,12 @@
      "spread_home": -5.5,
      "edge": 0.94
     }
-   ]
+   ],
+   "home_score": 96,
+   "away_score": 92,
+   "margin_vs_line": -1.5,
+   "result": "L",
+   "units": 0
   },
   "375577": {
    "gameId": 375577,
@@ -32149,7 +33419,12 @@
      "spread_home": -12.5,
      "edge": 0.56
     }
-   ]
+   ],
+   "home_score": 77,
+   "away_score": 83,
+   "margin_vs_line": -18.5,
+   "result": "L",
+   "units": 0
   },
   "375583": {
    "gameId": 375583,
@@ -32161,11 +33436,11 @@
    "pick_line": "New Haven +8.5",
    "spread_home": 8.5,
    "book": "Draft Kings",
-   "edge": 0.48,
+   "edge": 0.35,
    "tier": "lean",
    "tempo_flag": true,
    "stake": 0,
-   "locked_at": "2026-12-04T12:38:28.176909Z",
+   "locked_at": "2026-12-04T12:45:40.468531Z",
    "recorded_at": "2026-12-04T12:39:08.775790+00:00",
    "first_spread_home": 8.5,
    "first_edge": 0.48,
@@ -32186,14 +33461,14 @@
    "away": "Brown",
    "neutral": false,
    "pick": "Brown",
-   "pick_line": "Brown +2.5",
-   "spread_home": -2.5,
+   "pick_line": "Brown +1.5",
+   "spread_home": -1.5,
    "book": "Draft Kings",
-   "edge": 1.32,
-   "tier": "play",
+   "edge": 0.93,
+   "tier": "lean",
    "tempo_flag": false,
-   "stake": 1,
-   "locked_at": "2026-12-04T12:38:28.176909Z",
+   "stake": 0,
+   "locked_at": "2026-12-04T12:45:40.468531Z",
    "recorded_at": "2026-12-04T12:39:08.775790+00:00",
    "first_spread_home": -2.5,
    "first_edge": 1.32,
@@ -32204,6 +33479,11 @@
      "at": "2026-12-04T12:38:28.176909Z",
      "spread_home": -2.5,
      "edge": 1.32
+    },
+    {
+     "at": "2026-12-04T12:45:40.468531Z",
+     "spread_home": -1.5,
+     "edge": 0.93
     }
    ]
   },
@@ -32217,11 +33497,11 @@
    "pick_line": "Tennessee State -7.5",
    "spread_home": -7.5,
    "book": "Draft Kings",
-   "edge": 0.54,
+   "edge": 0.8,
    "tier": "lean",
    "tempo_flag": false,
    "stake": 0,
-   "locked_at": "2026-12-04T12:38:28.176909Z",
+   "locked_at": "2026-12-04T12:45:40.468531Z",
    "recorded_at": "2026-12-04T12:39:08.775790+00:00",
    "first_spread_home": -7.5,
    "first_edge": 0.54,
@@ -32241,25 +33521,25 @@
    "home": "Niagara",
    "away": "Mount St. Mary's",
    "neutral": false,
-   "pick": "Niagara",
-   "pick_line": "Niagara -2.5",
+   "pick": "Mount St. Mary's",
+   "pick_line": "Mount St. Mary's +2.5",
    "spread_home": -2.5,
    "book": "Draft Kings",
-   "edge": 0.0,
+   "edge": 0.05,
    "tier": "lean",
    "tempo_flag": false,
    "stake": 0,
-   "locked_at": "2026-12-04T12:38:28.176909Z",
+   "locked_at": "2026-12-04T12:45:40.468531Z",
    "recorded_at": "2026-12-04T12:39:08.775790+00:00",
    "first_spread_home": -2.5,
-   "first_edge": 0.0,
-   "first_at": "2026-12-04T12:38:28.176909Z",
-   "first_pick_line": "Niagara -2.5",
+   "first_edge": 0.05,
+   "first_at": "2026-12-04T12:45:40.468531Z",
+   "first_pick_line": "Mount St. Mary's +2.5",
    "line_history": [
     {
-     "at": "2026-12-04T12:38:28.176909Z",
+     "at": "2026-12-04T12:45:40.468531Z",
      "spread_home": -2.5,
-     "edge": 0.0
+     "edge": 0.05
     }
    ]
   },
@@ -32273,11 +33553,11 @@
    "pick_line": "High Point -27.5",
    "spread_home": -27.5,
    "book": "Draft Kings",
-   "edge": 1.85,
+   "edge": 1.46,
    "tier": "play",
    "tempo_flag": true,
    "stake": 1,
-   "locked_at": "2026-12-04T12:38:28.176909Z",
+   "locked_at": "2026-12-04T12:45:40.468531Z",
    "recorded_at": "2026-12-04T12:39:08.775790+00:00",
    "first_spread_home": -27.5,
    "first_edge": 1.85,
@@ -32301,11 +33581,11 @@
    "pick_line": "Rider +3.5",
    "spread_home": -3.5,
    "book": "Draft Kings",
-   "edge": 1.47,
-   "tier": "play",
+   "edge": 1.01,
+   "tier": "lean",
    "tempo_flag": false,
-   "stake": 1,
-   "locked_at": "2026-12-04T12:38:28.176909Z",
+   "stake": 0,
+   "locked_at": "2026-12-04T12:45:40.468531Z",
    "recorded_at": "2026-12-04T12:39:08.775790+00:00",
    "first_spread_home": -3.5,
    "first_edge": 1.47,
@@ -32329,11 +33609,11 @@
    "pick_line": "Iona -3.5",
    "spread_home": -3.5,
    "book": "Draft Kings",
-   "edge": 0.46,
+   "edge": 0.45,
    "tier": "lean",
    "tempo_flag": false,
    "stake": 0,
-   "locked_at": "2026-12-04T12:38:28.176909Z",
+   "locked_at": "2026-12-04T12:45:40.468531Z",
    "recorded_at": "2026-12-04T12:39:08.775790+00:00",
    "first_spread_home": -3.5,
    "first_edge": 0.46,
@@ -32357,11 +33637,11 @@
    "pick_line": "UConn +5.5",
    "spread_home": 5.5,
    "book": "Draft Kings",
-   "edge": 2.15,
+   "edge": 2.6,
    "tier": "strong",
    "tempo_flag": false,
    "stake": 2,
-   "locked_at": "2026-12-04T12:38:28.176909Z",
+   "locked_at": "2026-12-04T12:45:40.468531Z",
    "recorded_at": "2026-12-04T12:39:08.775790+00:00",
    "first_spread_home": 5.5,
    "first_edge": 2.15,
@@ -32385,11 +33665,11 @@
    "pick_line": "Fairleigh Dickinson +1.5",
    "spread_home": 1.5,
    "book": "Draft Kings",
-   "edge": 1.0,
+   "edge": 0.47,
    "tier": "lean",
    "tempo_flag": false,
    "stake": 0,
-   "locked_at": "2026-12-04T12:38:28.176909Z",
+   "locked_at": "2026-12-04T12:45:40.468531Z",
    "recorded_at": "2026-12-04T12:39:08.775790+00:00",
    "first_spread_home": 1.5,
    "first_edge": 1.0,
@@ -32409,25 +33689,25 @@
    "home": "Duke",
    "away": "Harvard",
    "neutral": false,
-   "pick": "Duke",
-   "pick_line": "Duke -32.5",
+   "pick": "Harvard",
+   "pick_line": "Harvard +32.5",
    "spread_home": -32.5,
    "book": "Draft Kings",
-   "edge": 0.14,
+   "edge": 0.35,
    "tier": "lean",
    "tempo_flag": true,
    "stake": 0,
-   "locked_at": "2026-12-04T12:38:28.176909Z",
+   "locked_at": "2026-12-04T12:45:40.468531Z",
    "recorded_at": "2026-12-04T12:39:08.775790+00:00",
    "first_spread_home": -32.5,
-   "first_edge": 0.14,
-   "first_at": "2026-12-04T12:38:28.176909Z",
-   "first_pick_line": "Duke -32.5",
+   "first_edge": 0.35,
+   "first_at": "2026-12-04T12:45:40.468531Z",
+   "first_pick_line": "Harvard +32.5",
    "line_history": [
     {
-     "at": "2026-12-04T12:38:28.176909Z",
+     "at": "2026-12-04T12:45:40.468531Z",
      "spread_home": -32.5,
-     "edge": 0.14
+     "edge": 0.35
     }
    ]
   },
@@ -32441,11 +33721,11 @@
    "pick_line": "Sacred Heart +3.5",
    "spread_home": -3.5,
    "book": "Draft Kings",
-   "edge": 1.61,
-   "tier": "play",
+   "edge": 1.05,
+   "tier": "lean",
    "tempo_flag": false,
-   "stake": 1,
-   "locked_at": "2026-12-04T12:38:28.176909Z",
+   "stake": 0,
+   "locked_at": "2026-12-04T12:45:40.468531Z",
    "recorded_at": "2026-12-04T12:39:08.775790+00:00",
    "first_spread_home": -3.5,
    "first_edge": 1.61,
@@ -32469,11 +33749,11 @@
    "pick_line": "Kansas State +8.5",
    "spread_home": -8.5,
    "book": "Draft Kings",
-   "edge": 0.59,
+   "edge": 0.66,
    "tier": "lean",
    "tempo_flag": false,
    "stake": 0,
-   "locked_at": "2026-12-04T12:38:28.176909Z",
+   "locked_at": "2026-12-04T12:45:40.468531Z",
    "recorded_at": "2026-12-04T12:39:08.775790+00:00",
    "first_spread_home": -8.5,
    "first_edge": 0.59,
@@ -32497,11 +33777,11 @@
    "pick_line": "Fairfield -7.5",
    "spread_home": -7.5,
    "book": "Draft Kings",
-   "edge": 0.55,
+   "edge": 0.42,
    "tier": "lean",
    "tempo_flag": false,
    "stake": 0,
-   "locked_at": "2026-12-04T12:38:28.176909Z",
+   "locked_at": "2026-12-04T12:45:40.468531Z",
    "recorded_at": "2026-12-04T12:39:08.775790+00:00",
    "first_spread_home": -7.5,
    "first_edge": 0.55,
@@ -32525,11 +33805,11 @@
    "pick_line": "Merrimack +4.5",
    "spread_home": -4.5,
    "book": "Draft Kings",
-   "edge": 0.99,
+   "edge": 0.9,
    "tier": "lean",
    "tempo_flag": false,
    "stake": 0,
-   "locked_at": "2026-12-04T12:38:28.176909Z",
+   "locked_at": "2026-12-04T12:45:40.468531Z",
    "recorded_at": "2026-12-04T12:39:08.775790+00:00",
    "first_spread_home": -4.5,
    "first_edge": 0.99,
@@ -32549,25 +33829,25 @@
    "home": "Rice",
    "away": "Sam Houston",
    "neutral": false,
-   "pick": "Rice",
-   "pick_line": "Rice +1.5",
+   "pick": "Sam Houston",
+   "pick_line": "Sam Houston -1.5",
    "spread_home": 1.5,
    "book": "Draft Kings",
-   "edge": 0.4,
+   "edge": 0.12,
    "tier": "lean",
    "tempo_flag": false,
    "stake": 0,
-   "locked_at": "2026-12-04T12:38:28.176909Z",
+   "locked_at": "2026-12-04T12:45:40.468531Z",
    "recorded_at": "2026-12-04T12:39:08.775790+00:00",
    "first_spread_home": 1.5,
-   "first_edge": 0.4,
-   "first_at": "2026-12-04T12:38:28.176909Z",
-   "first_pick_line": "Rice +1.5",
+   "first_edge": 0.12,
+   "first_at": "2026-12-04T12:45:40.468531Z",
+   "first_pick_line": "Sam Houston -1.5",
    "line_history": [
     {
-     "at": "2026-12-04T12:38:28.176909Z",
+     "at": "2026-12-04T12:45:40.468531Z",
      "spread_home": 1.5,
-     "edge": 0.4
+     "edge": 0.12
     }
    ]
   },
@@ -32577,25 +33857,25 @@
    "home": "North Texas",
    "away": "Bradley",
    "neutral": false,
-   "pick": "North Texas",
-   "pick_line": "North Texas -8.5",
+   "pick": "Bradley",
+   "pick_line": "Bradley +8.5",
    "spread_home": -8.5,
    "book": "Draft Kings",
-   "edge": 0.1,
+   "edge": 0.85,
    "tier": "lean",
    "tempo_flag": false,
    "stake": 0,
-   "locked_at": "2026-12-04T12:38:28.176909Z",
+   "locked_at": "2026-12-04T12:45:40.468531Z",
    "recorded_at": "2026-12-04T12:39:08.775790+00:00",
    "first_spread_home": -8.5,
-   "first_edge": 0.1,
-   "first_at": "2026-12-04T12:38:28.176909Z",
-   "first_pick_line": "North Texas -8.5",
+   "first_edge": 0.85,
+   "first_at": "2026-12-04T12:45:40.468531Z",
+   "first_pick_line": "Bradley +8.5",
    "line_history": [
     {
-     "at": "2026-12-04T12:38:28.176909Z",
+     "at": "2026-12-04T12:45:40.468531Z",
      "spread_home": -8.5,
-     "edge": 0.1
+     "edge": 0.85
     }
    ]
   },
@@ -32609,11 +33889,11 @@
    "pick_line": "Norfolk State -6.5",
    "spread_home": 6.5,
    "book": "Draft Kings",
-   "edge": 3.08,
+   "edge": 2.64,
    "tier": "strong",
    "tempo_flag": false,
    "stake": 2,
-   "locked_at": "2026-12-04T12:38:28.176909Z",
+   "locked_at": "2026-12-04T12:45:40.468531Z",
    "recorded_at": "2026-12-04T12:39:08.775790+00:00",
    "first_spread_home": 6.5,
    "first_edge": 3.08,
@@ -32633,25 +33913,25 @@
    "home": "Loyola Marymount",
    "away": "Hawai'i",
    "neutral": false,
-   "pick": "Hawai'i",
-   "pick_line": "Hawai'i +4.5",
+   "pick": "Loyola Marymount",
+   "pick_line": "Loyola Marymount -4.5",
    "spread_home": -4.5,
    "book": "Draft Kings",
-   "edge": 0.83,
+   "edge": 0.0,
    "tier": "lean",
    "tempo_flag": false,
    "stake": 0,
-   "locked_at": "2026-12-04T12:38:28.176909Z",
+   "locked_at": "2026-12-04T12:45:40.468531Z",
    "recorded_at": "2026-12-04T12:39:08.775790+00:00",
    "first_spread_home": -4.5,
-   "first_edge": 0.83,
-   "first_at": "2026-12-04T12:38:28.176909Z",
-   "first_pick_line": "Hawai'i +4.5",
+   "first_edge": 0.0,
+   "first_at": "2026-12-04T12:45:40.468531Z",
+   "first_pick_line": "Loyola Marymount -4.5",
    "line_history": [
     {
-     "at": "2026-12-04T12:38:28.176909Z",
+     "at": "2026-12-04T12:45:40.468531Z",
      "spread_home": -4.5,
-     "edge": 0.83
+     "edge": 0.0
     }
    ]
   },
@@ -32665,11 +33945,11 @@
    "pick_line": "St. John's -3.5",
    "spread_home": -3.5,
    "book": "Draft Kings",
-   "edge": 0.92,
+   "edge": 1.08,
    "tier": "lean",
    "tempo_flag": false,
    "stake": 0,
-   "locked_at": "2026-12-04T12:38:28.176909Z",
+   "locked_at": "2026-12-04T12:45:40.468531Z",
    "recorded_at": "2026-12-04T12:39:08.775790+00:00",
    "first_spread_home": -3.5,
    "first_edge": 0.92,
@@ -32693,11 +33973,11 @@
    "pick_line": "Michigan +3.5",
    "spread_home": -3.5,
    "book": "Draft Kings",
-   "edge": 0.96,
-   "tier": "lean",
+   "edge": 1.4,
+   "tier": "play",
    "tempo_flag": false,
-   "stake": 0,
-   "locked_at": "2026-12-04T12:38:28.176909Z",
+   "stake": 1,
+   "locked_at": "2026-12-04T12:45:40.468531Z",
    "recorded_at": "2026-12-04T12:39:08.775790+00:00",
    "first_spread_home": -3.5,
    "first_edge": 0.96,
@@ -32721,11 +34001,11 @@
    "pick_line": "Creighton +1.5",
    "spread_home": 1.5,
    "book": "Draft Kings",
-   "edge": 0.75,
+   "edge": 0.52,
    "tier": "lean",
    "tempo_flag": false,
    "stake": 0,
-   "locked_at": "2026-12-04T12:38:28.176909Z",
+   "locked_at": "2026-12-04T12:45:40.468531Z",
    "recorded_at": "2026-12-04T12:39:08.775790+00:00",
    "first_spread_home": 1.5,
    "first_edge": 0.75,
@@ -32749,11 +34029,11 @@
    "pick_line": "Iowa State -6.5",
    "spread_home": -6.5,
    "book": "Draft Kings",
-   "edge": 0.09,
+   "edge": 0.06,
    "tier": "lean",
    "tempo_flag": false,
    "stake": 0,
-   "locked_at": "2026-12-04T12:38:28.176909Z",
+   "locked_at": "2026-12-04T12:45:40.468531Z",
    "recorded_at": "2026-12-04T12:39:08.775790+00:00",
    "first_spread_home": -6.5,
    "first_edge": 0.09,
@@ -32777,11 +34057,11 @@
    "pick_line": "UCLA -1.5",
    "spread_home": -1.5,
    "book": "Draft Kings",
-   "edge": 1.07,
-   "tier": "lean",
+   "edge": 1.4,
+   "tier": "play",
    "tempo_flag": false,
-   "stake": 0,
-   "locked_at": "2026-12-04T12:38:28.176909Z",
+   "stake": 1,
+   "locked_at": "2026-12-04T12:45:40.468531Z",
    "recorded_at": "2026-12-04T12:39:08.775790+00:00",
    "first_spread_home": -1.5,
    "first_edge": 1.07,
@@ -32796,5 +34076,5 @@
    ]
   }
  },
- "updated": "2026-12-04T12:39:08.778678+00:00"
+ "updated": "2026-12-04T12:46:21.513798+00:00"
 }
