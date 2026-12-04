@@ -42,9 +42,12 @@ for g in src["games"]:
     games.append(g)
 
 results = []
+LEAN_KEYS = ("gameId", "home", "away", "neutral", "pick_line", "edge", "tier", "result", "home_score", "away_score", "margin_vs_line")
 for e in ledger["entries"].values():
     if e["tier"] == "lean":
-        continue
+        if not e.get("result"):
+            continue
+        e = {k: e[k] for k in LEAN_KEYS if k in e} | {"date": e["date"]}   # slim: leans only show inside the day drill-down
     t = et(e["date"])
     e["day"], e["dayLabel"], e["ts"] = t.strftime("%Y-%m-%d"), t.strftime("%a %b %-d"), t.timestamp()
     results.append(e)
@@ -104,6 +107,15 @@ tr.total td{font-weight:700;border-bottom:0}
 .chartwrap{position:relative}
 .tip{position:absolute;pointer-events:none;background:var(--ink);color:var(--bg);font-size:12px;padding:5px 8px;border-radius:6px;white-space:nowrap;display:none}
 .empty{color:var(--mute);text-align:center;padding:30px}
+.dayl{padding:4px 14px}.dayl details{border-bottom:1px solid var(--line)}.dayl details:last-child{border-bottom:0}
+.dayl summary{display:flex;align-items:center;gap:10px;padding:11px 0;cursor:pointer;list-style:none;font-weight:600}
+.dayl summary::-webkit-details-marker{display:none}
+.dayl summary::before{content:"\203a";display:inline-block;width:10px;color:var(--mute);font-size:18px;line-height:1;transition:transform .15s}
+.dayl details[open] summary::before{transform:rotate(90deg)}
+.dayl .dl{flex:1}.dayl .dr{font:600 13.5px 'JetBrains Mono',monospace}.dayl .du{min-width:58px;text-align:right}
+.dsub{margin:-4px 0 6px 20px}
+.gr{display:flex;gap:10px;padding:8px 0 8px 20px;border-top:1px solid var(--line)}.gr .wl{align-self:flex-start;margin-top:2px}
+.gr .tier{font-size:9.5px;padding:2px 6px;vertical-align:1px}.gr.lean{opacity:.72}
 </style></head><body><div class="wrap">
 <h1>CBB Style Model</h1>
 <div class="sub">Picks vs the spread. Data as of <span id="gen"></span>.</div>
@@ -192,18 +204,23 @@ function rec(list){const w=list.filter(e=>e.result==="W").length,l=list.filter(e
  const u=list.reduce((a,e)=>a+(e.result==="W"?stakeOf(e)*100/110:e.result==="L"?-stakeOf(e):0),0),r=list.reduce((a,e)=>a+(e.result==="P"?0:stakeOf(e)),0);
  return {w,l,p,n:w+l,pct:w+l?100*w/(w+l):null,u,r}}
 function vResults(){
- const done=D.results.filter(e=>e.result),pend=D.results.filter(e=>!e.result);
+ const leans=D.results.filter(e=>e.tier==="lean"&&e.result),R=D.results.filter(e=>e.tier!=="lean");
+ const done=R.filter(e=>e.result),pend=R.filter(e=>!e.result);
  const plays=done,strong=done.filter(e=>e.tier==="strong"),mid=done.filter(e=>e.tier==="play");
  const tile=(r,lab)=>`<div class="stat"><b>${r.w}-${r.l}${r.p?"-"+r.p:""}</b><span>${lab}<br>${r.pct==null?"—":r.pct.toFixed(1)+"%"} · ${sgn1(r.u)} units</span></div>`;
  let h=`<div class="stats">${tile(rec(plays),"All picks (staked)")}${tile(rec(strong),"Strong (2+ pts, 2u)")}${tile(rec(mid),"Play (1.25 to 2, 1u)")}</div>`;
  h+=`<p class="note">Picks are graded at the last posted line on the board before tip-off, Play picks risk 1 unit and Strong picks 2 units, at −110. Projected-line picks are never graded. ${pend.length} picks locked and awaiting results.${done.some(e=>e.backfilled)?" Thu Nov 12 picks were made from the 7:13 PM pre-tip snapshot but recorded into the tracker after those games ended; they predate the hybrid model and today's line-data fix.":""}</p>`;
  const byDay=[...new Set(done.map(e=>e.day))].sort().reverse();
- if(byDay.length){h+=`<h2>By day</h2><div class="box"><table><thead><tr><th>Day</th><th>Plays</th><th>Strong</th><th>Units</th></tr></thead><tbody>`+
-  byDay.map(d=>{const L=done.filter(e=>e.day===d);const p=rec(L),s=rec(L.filter(e=>e.tier==="strong"));
-   return `<tr><td>${L[0].dayLabel}</td><td>${p.w}-${p.l}${p.p?"-"+p.p:""}</td><td>${s.w}-${s.l}</td><td class="mono ${cls(p.u)}">${sgn1(p.u)}</td></tr>`}).join("")+`</tbody></table></div>`}
- const recent=done.slice().sort((a,b)=>b.ts-a.ts||b.edge-a.edge);
- h+=`<h2>Graded picks</h2><div class="box">`+
-  (recent.length?recent.map(e=>`<div style="display:flex;gap:10px;padding:8px 0;border-bottom:1px solid var(--line)"><span class="wl ${e.result}" style="align-self:flex-start;margin-top:2px">${e.result}</span><div style="flex:1"><div><b class="mono">${esc(e.pick_line)}</b> <span class="mut">· edge ${e.edge.toFixed(1)} · ${e.tier} · ${stakeOf(e)}u</span></div><div class="note">${esc(e.away)} ${e.away_score}, ${esc(e.home)} ${e.home_score} · ${e.dayLabel} · ${e.result==="P"?"push":(e.result==="W"?"covered by ":"missed by ")+Math.abs(e.margin_vs_line).toFixed(1)}</div></div></div>`).join(""):`<div class="empty">No graded picks yet.</div>`)+`</div>`;
+ const res=e=>e.result==="P"?"push":(e.result==="W"?"covered by ":"missed by ")+Math.abs(e.margin_vs_line).toFixed(1);
+ const unitsOf=e=>e.result==="W"?stakeOf(e)*100/110:e.result==="L"?-stakeOf(e):0;
+ const gameRow=(e,lean)=>`<div class="gr${lean?" lean":""}"><span class="wl ${e.result}">${e.result}</span><div style="flex:1;min-width:0"><div><b class="mono">${esc(e.pick_line)}</b> <span class="mut">· edge ${e.edge.toFixed(1)}${lean?"":" · "+stakeOf(e)+"u"}</span>${lean?"":` <span class="tier ${e.tier}">${e.tier}</span>`}</div><div class="note">${esc(e.away)} ${e.away_score}${e.neutral?" vs ":" @ "}${esc(e.home)} ${e.home_score} · ${res(e)}</div></div>${lean?"":`<span class="mono ${cls(unitsOf(e))}" style="align-self:center">${sgn1(unitsOf(e))}u</span>`}</div>`;
+ if(byDay.length){h+=`<h2>By day</h2><p class="note">Tap a day to see every graded game and pick from it.</p><div class="box dayl">`+
+  byDay.map((d,i)=>{const L=done.filter(e=>e.day===d).sort((a,b)=>(a.tier==="strong"?0:1)-(b.tier==="strong"?0:1)||b.edge-a.edge);
+   const LN=leans.filter(e=>e.day===d).sort((a,b)=>b.edge-a.edge);const p=rec(L),s=rec(L.filter(e=>e.tier==="strong")),q=rec(L.filter(e=>e.tier==="play")),lr=rec(LN);
+   return `<details${i===0?" open":""}><summary><span class="dl">${L[0].dayLabel}</span><span class="dr">${p.w}-${p.l}${p.p?"-"+p.p:""}</span><span class="mono ${cls(p.u)} du">${sgn1(p.u)}u</span></summary>
+    <div class="dsub note">Strong ${s.w}-${s.l}${s.p?"-"+s.p:""} · Play ${q.w}-${q.l}${q.p?"-"+q.p:""}${LN.length?` · Leans ${lr.w}-${lr.l}${lr.p?"-"+lr.p:""} (not staked)`:""}</div>
+    ${L.map(e=>gameRow(e,false)).join("")}${LN.length?`<h3>Leans, not staked (${LN.length})</h3>`+LN.map(e=>gameRow(e,true)).join(""):""}</details>`}).join("")+`</div>`}
+ else h+=`<div class="box"><div class="empty">No graded picks yet.</div></div>`;
  const pp=pend.slice().sort((a,b)=>a.ts-b.ts||b.edge-a.edge);
  if(pp.length)h+=`<h2>Locked, awaiting results</h2><div class="box"><table><thead><tr><th>Pick</th><th>Tier</th><th>Edge</th><th>Tip</th></tr></thead><tbody>`+
   pp.map(e=>`<tr><td>${esc(e.pick_line)}</td><td>${e.tier}</td><td class="mono">${e.edge.toFixed(1)}</td><td>${e.dayLabel}</td></tr>`).join("")+`</tbody></table></div>`;
