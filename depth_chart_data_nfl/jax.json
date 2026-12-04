@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-02T11:29:32.699738+00:00",
-  "ourladsUpdatedAt": "2026-12-02T11:29:32.699738+00:00",
+  "generatedAt": "2026-12-04T21:26:13.665704+00:00",
+  "ourladsUpdatedAt": "2026-12-04T21:26:13.665704+00:00",
   "madden27UpdatedAt": "2026-12-02T16:09:51.010987+00:00",
   "pffUpdatedAt": "2026-09-03T03:39:31.345612+00:00",
   "team": "Jacksonville Jaguars",
@@ -968,22 +968,6 @@
       "pffTied": null
     },
     {
-      "position": "S",
-      "player": "Caleb Ransaw",
-      "jersey": "27",
-      "code": "",
-      "isAcquired": false,
-      "isReserve": true,
-      "reserveStatus": "IR",
-      "pffGrade": null,
-      "madden27Rating": 73,
-      "madden27Dev": "Star",
-      "pffPositionRank": null,
-      "pffPositionTotal": null,
-      "pffPositionLabel": null,
-      "pffTied": null
-    },
-    {
       "position": "DE",
       "player": "Zach Durfee",
       "jersey": "58",
@@ -998,6 +982,22 @@
       "pffPositionTotal": null,
       "pffPositionLabel": null,
       "pffTied": null
+    },
+    {
+      "position": "DE",
+      "player": "B.J. Green II",
+      "jersey": "95",
+      "code": "",
+      "isAcquired": false,
+      "isReserve": true,
+      "reserveStatus": "IR",
+      "pffGrade": 59.0,
+      "madden27Rating": 64,
+      "madden27Dev": "Normal",
+      "pffPositionRank": null,
+      "pffPositionTotal": null,
+      "pffPositionLabel": "ED",
+      "pffTied": false
     },
     {
       "position": "S",
@@ -1112,22 +1112,6 @@
       "pffTied": null
     },
     {
-      "position": "DE",
-      "player": "B.J. Green II",
-      "jersey": "95",
-      "code": "",
-      "isAcquired": false,
-      "isReserve": true,
-      "reserveStatus": "DFR",
-      "pffGrade": 59.0,
-      "madden27Rating": 64,
-      "madden27Dev": "Normal",
-      "pffPositionRank": null,
-      "pffPositionTotal": null,
-      "pffPositionLabel": "ED",
-      "pffTied": false
-    },
-    {
       "position": "OG",
       "player": "Patrick Mekari",
       "jersey": "65",
@@ -1138,6 +1122,22 @@
       "pffGrade": null,
       "madden27Rating": 73,
       "madden27Dev": "Normal",
+      "pffPositionRank": null,
+      "pffPositionTotal": null,
+      "pffPositionLabel": null,
+      "pffTied": null
+    },
+    {
+      "position": "S",
+      "player": "Caleb Ransaw",
+      "jersey": "27",
+      "code": "",
+      "isAcquired": false,
+      "isReserve": true,
+      "reserveStatus": "DFR",
+      "pffGrade": null,
+      "madden27Rating": 73,
+      "madden27Dev": "Star",
       "pffPositionRank": null,
       "pffPositionTotal": null,
       "pffPositionLabel": null,

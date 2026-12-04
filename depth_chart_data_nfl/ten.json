@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-02T11:29:34.651922+00:00",
-  "ourladsUpdatedAt": "2026-12-02T11:29:34.651922+00:00",
+  "generatedAt": "2026-12-04T21:26:15.769563+00:00",
+  "ourladsUpdatedAt": "2026-12-04T21:26:15.769563+00:00",
   "madden27UpdatedAt": "2026-12-02T16:09:51.031938+00:00",
   "pffUpdatedAt": "2026-09-03T03:39:31.345612+00:00",
   "team": "Tennessee Titans",
@@ -593,7 +593,11 @@
       "reserveStatus": null,
       "pffGrade": null,
       "madden27Rating": 70,
-      "madden27Dev": "Normal"
+      "madden27Dev": "Normal",
+      "pffPositionRank": null,
+      "pffPositionTotal": null,
+      "pffPositionLabel": null,
+      "pffTied": null
     },
     {
       "position": "MLB",
@@ -1012,22 +1016,6 @@
       "pffTied": false
     },
     {
-      "position": "OG",
-      "player": "Jackson Slater",
-      "jersey": "64",
-      "code": "",
-      "isAcquired": false,
-      "isReserve": true,
-      "reserveStatus": "IR",
-      "pffGrade": 63.5,
-      "madden27Rating": 68,
-      "madden27Dev": "Normal",
-      "pffPositionRank": null,
-      "pffPositionTotal": null,
-      "pffPositionLabel": "G",
-      "pffTied": false
-    },
-    {
       "position": "WR",
       "player": "Wan'Dale Robinson",
       "jersey": "4",
@@ -1106,6 +1094,22 @@
       "pffPositionTotal": null,
       "pffPositionLabel": null,
       "pffTied": null
+    },
+    {
+      "position": "OG",
+      "player": "Jackson Slater",
+      "jersey": "64",
+      "code": "",
+      "isAcquired": false,
+      "isReserve": true,
+      "reserveStatus": "DFR",
+      "pffGrade": 63.5,
+      "madden27Rating": 68,
+      "madden27Dev": "Normal",
+      "pffPositionRank": null,
+      "pffPositionTotal": null,
+      "pffPositionLabel": "G",
+      "pffTied": false
     }
   ]
 }

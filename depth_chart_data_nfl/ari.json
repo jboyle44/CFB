@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-02T11:29:52.226911+00:00",
-  "ourladsUpdatedAt": "2026-12-02T11:29:52.226911+00:00",
+  "generatedAt": "2026-12-04T21:26:35.067350+00:00",
+  "ourladsUpdatedAt": "2026-12-04T21:26:35.067350+00:00",
   "madden27UpdatedAt": "2026-12-02T16:09:50.991324+00:00",
   "pffUpdatedAt": "2026-09-03T03:39:31.345612+00:00",
   "team": "Arizona Cardinals",
@@ -65,7 +65,11 @@
       "reserveStatus": null,
       "pffGrade": null,
       "madden27Rating": null,
-      "madden27Dev": null
+      "madden27Dev": null,
+      "pffPositionRank": null,
+      "pffPositionTotal": null,
+      "pffPositionLabel": null,
+      "pffTied": null
     },
     {
       "position": "LT",
@@ -309,22 +313,6 @@
     },
     {
       "position": "QB",
-      "player": "Josh Johnson",
-      "jersey": "9",
-      "code": "P/Cin",
-      "isAcquired": true,
-      "isReserve": false,
-      "reserveStatus": null,
-      "pffGrade": null,
-      "madden27Rating": 62,
-      "madden27Dev": "Normal",
-      "pffPositionRank": null,
-      "pffPositionTotal": null,
-      "pffPositionLabel": null,
-      "pffTied": null
-    },
-    {
-      "position": "QB",
       "player": "Kedon Slovis",
       "jersey": "15",
       "code": "W/Bal",
@@ -333,6 +321,22 @@
       "reserveStatus": null,
       "pffGrade": null,
       "madden27Rating": 58,
+      "madden27Dev": "Normal",
+      "pffPositionRank": null,
+      "pffPositionTotal": null,
+      "pffPositionLabel": null,
+      "pffTied": null
+    },
+    {
+      "position": "QB",
+      "player": "Josh Johnson",
+      "jersey": "9",
+      "code": "P/Cin",
+      "isAcquired": true,
+      "isReserve": false,
+      "reserveStatus": null,
+      "pffGrade": null,
+      "madden27Rating": 62,
       "madden27Dev": "Normal",
       "pffPositionRank": null,
       "pffPositionTotal": null,
@@ -496,6 +500,22 @@
       "madden27Dev": "Normal",
       "pffPositionRank": 146,
       "pffPositionTotal": 146,
+      "pffPositionLabel": "DI",
+      "pffTied": false
+    },
+    {
+      "position": "RDE",
+      "player": "Zach Carter",
+      "jersey": "90",
+      "code": "SF25",
+      "isAcquired": false,
+      "isReserve": false,
+      "reserveStatus": null,
+      "pffGrade": 73.5,
+      "madden27Rating": 66,
+      "madden27Dev": "Normal",
+      "pffPositionRank": null,
+      "pffPositionTotal": null,
       "pffPositionLabel": "DI",
       "pffTied": false
     },
@@ -877,7 +897,11 @@
       "reserveStatus": null,
       "pffGrade": null,
       "madden27Rating": null,
-      "madden27Dev": null
+      "madden27Dev": null,
+      "pffPositionRank": null,
+      "pffPositionTotal": null,
+      "pffPositionLabel": null,
+      "pffTied": null
     },
     {
       "position": "PR",
@@ -937,7 +961,11 @@
       "reserveStatus": null,
       "pffGrade": null,
       "madden27Rating": null,
-      "madden27Dev": null
+      "madden27Dev": null,
+      "pffPositionRank": null,
+      "pffPositionTotal": null,
+      "pffPositionLabel": null,
+      "pffTied": null
     },
     {
       "position": "S",
@@ -954,22 +982,6 @@
       "pffPositionTotal": 107,
       "pffPositionLabel": "S",
       "pffTied": false
-    },
-    {
-      "position": "RB",
-      "player": "Jeremiyah Love",
-      "jersey": "4",
-      "code": "",
-      "isAcquired": false,
-      "isReserve": true,
-      "reserveStatus": "IR",
-      "pffGrade": null,
-      "madden27Rating": 81,
-      "madden27Dev": "Superstar",
-      "pffPositionRank": null,
-      "pffPositionTotal": null,
-      "pffPositionLabel": null,
-      "pffTied": null
     },
     {
       "position": "CB",
@@ -1180,20 +1192,20 @@
       "pffTied": false
     },
     {
-      "position": "DE",
-      "player": "Zach Carter",
-      "jersey": "90",
+      "position": "RB",
+      "player": "Jeremiyah Love",
+      "jersey": "4",
       "code": "",
       "isAcquired": false,
       "isReserve": true,
       "reserveStatus": "DFR",
-      "pffGrade": 73.5,
-      "madden27Rating": 66,
-      "madden27Dev": "Normal",
+      "pffGrade": null,
+      "madden27Rating": 81,
+      "madden27Dev": "Superstar",
       "pffPositionRank": null,
       "pffPositionTotal": null,
-      "pffPositionLabel": "DI",
-      "pffTied": false
+      "pffPositionLabel": null,
+      "pffTied": null
     }
   ]
 }

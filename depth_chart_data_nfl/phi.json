@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-02T11:29:01.155001+00:00",
-  "ourladsUpdatedAt": "2026-12-02T11:29:01.155001+00:00",
+  "generatedAt": "2026-12-04T21:25:39.418993+00:00",
+  "ourladsUpdatedAt": "2026-12-04T21:25:39.418993+00:00",
   "madden27UpdatedAt": "2026-12-02T16:09:51.025347+00:00",
   "pffUpdatedAt": "2026-09-03T03:39:31.345612+00:00",
   "team": "Philadelphia Eagles",
@@ -680,6 +680,18 @@
       "pffTied": null
     },
     {
+      "position": "SS",
+      "player": "Cole Wisniewski",
+      "jersey": "38",
+      "code": "26/7",
+      "isAcquired": false,
+      "isReserve": false,
+      "reserveStatus": null,
+      "pffGrade": null,
+      "madden27Rating": null,
+      "madden27Dev": null
+    },
+    {
       "position": "FS",
       "player": "Andrew Mukuba",
       "jersey": "24",
@@ -968,22 +980,6 @@
       "pffTied": true
     },
     {
-      "position": "RB",
-      "player": "Tank Bigsby",
-      "jersey": "8",
-      "code": "",
-      "isAcquired": false,
-      "isReserve": true,
-      "reserveStatus": "IR",
-      "pffGrade": null,
-      "madden27Rating": 77,
-      "madden27Dev": "Normal",
-      "pffPositionRank": null,
-      "pffPositionTotal": null,
-      "pffPositionLabel": null,
-      "pffTied": null
-    },
-    {
       "position": "QB",
       "player": "Jalen Hurts",
       "jersey": "1",
@@ -1073,7 +1069,27 @@
       "reserveStatus": "RET",
       "pffGrade": null,
       "madden27Rating": null,
-      "madden27Dev": null
+      "madden27Dev": null,
+      "pffPositionRank": null,
+      "pffPositionTotal": null,
+      "pffPositionLabel": null,
+      "pffTied": null
+    },
+    {
+      "position": "RB",
+      "player": "Tank Bigsby",
+      "jersey": "8",
+      "code": "",
+      "isAcquired": false,
+      "isReserve": true,
+      "reserveStatus": "DFR",
+      "pffGrade": null,
+      "madden27Rating": 77,
+      "madden27Dev": "Normal",
+      "pffPositionRank": null,
+      "pffPositionTotal": null,
+      "pffPositionLabel": null,
+      "pffTied": null
     }
   ]
 }

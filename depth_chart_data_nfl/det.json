@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-02T11:29:22.847310+00:00",
-  "ourladsUpdatedAt": "2026-12-02T11:29:22.847310+00:00",
+  "generatedAt": "2026-12-04T21:26:03.023571+00:00",
+  "ourladsUpdatedAt": "2026-12-04T21:26:03.023571+00:00",
   "madden27UpdatedAt": "2026-12-02T16:09:51.005301+00:00",
   "pffUpdatedAt": "2026-09-03T03:39:31.345612+00:00",
   "team": "Detroit Lions",
@@ -1032,22 +1032,6 @@
       "pffTied": false
     },
     {
-      "position": "RB",
-      "player": "Isiah Pacheco",
-      "jersey": "10",
-      "code": "",
-      "isAcquired": false,
-      "isReserve": true,
-      "reserveStatus": "IR",
-      "pffGrade": 58.6,
-      "madden27Rating": 75,
-      "madden27Dev": "Normal",
-      "pffPositionRank": 67,
-      "pffPositionTotal": 73,
-      "pffPositionLabel": "HB",
-      "pffTied": false
-    },
-    {
       "position": "DT",
       "player": "Skyler Gill-Howard",
       "jersey": "50",
@@ -1185,7 +1169,11 @@
       "reserveStatus": "PS/IR",
       "pffGrade": null,
       "madden27Rating": null,
-      "madden27Dev": null
+      "madden27Dev": null,
+      "pffPositionRank": null,
+      "pffPositionTotal": null,
+      "pffPositionLabel": null,
+      "pffTied": null
     },
     {
       "position": "OT",
@@ -1202,6 +1190,22 @@
       "pffPositionTotal": null,
       "pffPositionLabel": null,
       "pffTied": null
+    },
+    {
+      "position": "RB",
+      "player": "Isiah Pacheco",
+      "jersey": "10",
+      "code": "",
+      "isAcquired": false,
+      "isReserve": true,
+      "reserveStatus": "DFR",
+      "pffGrade": 58.6,
+      "madden27Rating": 75,
+      "madden27Dev": "Normal",
+      "pffPositionRank": 67,
+      "pffPositionTotal": 73,
+      "pffPositionLabel": "HB",
+      "pffTied": false
     }
   ]
 }

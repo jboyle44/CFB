@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-02T11:29:20.816638+00:00",
-  "ourladsUpdatedAt": "2026-12-02T11:29:20.816638+00:00",
+  "generatedAt": "2026-12-04T21:26:00.846376+00:00",
+  "ourladsUpdatedAt": "2026-12-04T21:26:00.846376+00:00",
   "madden27UpdatedAt": "2026-12-02T16:09:50.998389+00:00",
   "pffUpdatedAt": "2026-09-03T03:39:31.345612+00:00",
   "team": "Chicago Bears",
@@ -374,6 +374,18 @@
       "pffPositionTotal": null,
       "pffPositionLabel": "HB",
       "pffTied": false
+    },
+    {
+      "position": "RB",
+      "player": "Salvon Ahmed",
+      "jersey": "36",
+      "code": "U/Ind",
+      "isAcquired": true,
+      "isReserve": false,
+      "reserveStatus": null,
+      "pffGrade": null,
+      "madden27Rating": null,
+      "madden27Dev": null
     },
     {
       "position": "LDE",
@@ -1126,6 +1138,18 @@
       "pffPositionTotal": null,
       "pffPositionLabel": null,
       "pffTied": null
+    },
+    {
+      "position": "OG",
+      "player": "Caden Barnett",
+      "jersey": "76",
+      "code": "",
+      "isAcquired": false,
+      "isReserve": true,
+      "reserveStatus": "PS/IR",
+      "pffGrade": null,
+      "madden27Rating": null,
+      "madden27Dev": null
     },
     {
       "position": "TE",

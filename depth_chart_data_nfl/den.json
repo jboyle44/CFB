@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-02T11:29:36.594151+00:00",
-  "ourladsUpdatedAt": "2026-12-02T11:29:36.594151+00:00",
+  "generatedAt": "2026-12-04T21:26:17.982867+00:00",
+  "ourladsUpdatedAt": "2026-12-04T21:26:17.982867+00:00",
   "madden27UpdatedAt": "2026-12-02T16:09:51.003857+00:00",
   "pffUpdatedAt": "2026-09-03T03:39:31.345612+00:00",
   "team": "Denver Broncos",
@@ -374,22 +374,6 @@
       "pffPositionTotal": null,
       "pffPositionLabel": null,
       "pffTied": null
-    },
-    {
-      "position": "RB",
-      "player": "J.K. Dobbins",
-      "jersey": "27",
-      "code": "U/LAC",
-      "isAcquired": true,
-      "isReserve": false,
-      "reserveStatus": null,
-      "pffGrade": 76.8,
-      "madden27Rating": 77,
-      "madden27Dev": "Normal",
-      "pffPositionRank": 19,
-      "pffPositionTotal": 73,
-      "pffPositionLabel": "HB",
-      "pffTied": false
     },
     {
       "position": "RB",
@@ -984,22 +968,6 @@
       "pffTied": true
     },
     {
-      "position": "RB",
-      "player": "Rj Harvey",
-      "jersey": "12",
-      "code": "",
-      "isAcquired": false,
-      "isReserve": true,
-      "reserveStatus": "IR",
-      "pffGrade": null,
-      "madden27Rating": 79,
-      "madden27Dev": "Star",
-      "pffPositionRank": null,
-      "pffPositionTotal": null,
-      "pffPositionLabel": null,
-      "pffTied": null
-    },
-    {
       "position": "OLB",
       "player": "Jonah Elliss",
       "jersey": "52",
@@ -1106,6 +1074,22 @@
       "pffGrade": null,
       "madden27Rating": 60,
       "madden27Dev": "Normal",
+      "pffPositionRank": null,
+      "pffPositionTotal": null,
+      "pffPositionLabel": null,
+      "pffTied": null
+    },
+    {
+      "position": "RB",
+      "player": "Rj Harvey",
+      "jersey": "12",
+      "code": "",
+      "isAcquired": false,
+      "isReserve": true,
+      "reserveStatus": "DFR",
+      "pffGrade": null,
+      "madden27Rating": 79,
+      "madden27Dev": "Star",
       "pffPositionRank": null,
       "pffPositionTotal": null,
       "pffPositionLabel": null,

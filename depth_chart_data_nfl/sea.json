@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-02T11:29:58.063558+00:00",
-  "ourladsUpdatedAt": "2026-12-02T11:29:58.063558+00:00",
+  "generatedAt": "2026-12-04T21:26:41.432842+00:00",
+  "ourladsUpdatedAt": "2026-12-04T21:26:41.432842+00:00",
   "madden27UpdatedAt": "2026-12-02T16:09:51.029452+00:00",
   "pffUpdatedAt": "2026-09-03T03:39:31.345612+00:00",
   "team": "Seattle Seahawks",
@@ -329,22 +329,6 @@
     },
     {
       "position": "QB",
-      "player": "Drew Lock",
-      "jersey": "2",
-      "code": "U/NYG",
-      "isAcquired": true,
-      "isReserve": false,
-      "reserveStatus": null,
-      "pffGrade": 43.5,
-      "madden27Rating": 70,
-      "madden27Dev": "Normal",
-      "pffPositionRank": null,
-      "pffPositionTotal": null,
-      "pffPositionLabel": "QB",
-      "pffTied": false
-    },
-    {
-      "position": "QB",
       "player": "Jalen Milroe",
       "jersey": "6",
       "code": "25/3",
@@ -358,6 +342,18 @@
       "pffPositionTotal": null,
       "pffPositionLabel": null,
       "pffTied": null
+    },
+    {
+      "position": "QB",
+      "player": "Nick Mullens",
+      "jersey": "17",
+      "code": "P/Jax",
+      "isAcquired": true,
+      "isReserve": false,
+      "reserveStatus": null,
+      "pffGrade": null,
+      "madden27Rating": null,
+      "madden27Dev": null
     },
     {
       "position": "RB",
@@ -390,6 +386,18 @@
       "pffPositionTotal": null,
       "pffPositionLabel": null,
       "pffTied": null
+    },
+    {
+      "position": "RB",
+      "player": "Velus Jones Jr.",
+      "jersey": "33",
+      "code": "SF25",
+      "isAcquired": false,
+      "isReserve": false,
+      "reserveStatus": null,
+      "pffGrade": null,
+      "madden27Rating": null,
+      "madden27Dev": null
     },
     {
       "position": "RB",
@@ -840,22 +848,6 @@
       "pffTied": false
     },
     {
-      "position": "LS",
-      "player": "Chris Stoll",
-      "jersey": "41",
-      "code": "CF23",
-      "isAcquired": false,
-      "isReserve": false,
-      "reserveStatus": null,
-      "pffGrade": null,
-      "madden27Rating": 62,
-      "madden27Dev": "Normal",
-      "pffPositionRank": null,
-      "pffPositionTotal": null,
-      "pffPositionLabel": null,
-      "pffTied": null
-    },
-    {
       "position": "H",
       "player": "Michael Dickson",
       "jersey": "4",
@@ -966,6 +958,38 @@
       "pffPositionTotal": null,
       "pffPositionLabel": null,
       "pffTied": null
+    },
+    {
+      "position": "LS",
+      "player": "Chris Stoll",
+      "jersey": "41",
+      "code": "",
+      "isAcquired": false,
+      "isReserve": true,
+      "reserveStatus": "IR",
+      "pffGrade": null,
+      "madden27Rating": 62,
+      "madden27Dev": "Normal",
+      "pffPositionRank": null,
+      "pffPositionTotal": null,
+      "pffPositionLabel": null,
+      "pffTied": null
+    },
+    {
+      "position": "QB",
+      "player": "Drew Lock",
+      "jersey": "2",
+      "code": "",
+      "isAcquired": false,
+      "isReserve": true,
+      "reserveStatus": "IR",
+      "pffGrade": 43.5,
+      "madden27Rating": 70,
+      "madden27Dev": "Normal",
+      "pffPositionRank": null,
+      "pffPositionTotal": null,
+      "pffPositionLabel": "QB",
+      "pffTied": false
     },
     {
       "position": "RB",

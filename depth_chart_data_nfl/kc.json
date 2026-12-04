@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-02T11:29:38.534412+00:00",
-  "ourladsUpdatedAt": "2026-12-02T11:29:38.534412+00:00",
+  "generatedAt": "2026-12-04T21:26:20.150221+00:00",
+  "ourladsUpdatedAt": "2026-12-04T21:26:20.150221+00:00",
   "madden27UpdatedAt": "2026-12-02T16:09:51.012352+00:00",
   "pffUpdatedAt": "2026-09-03T03:39:31.345612+00:00",
   "team": "Kansas City Chiefs",
@@ -20,22 +20,6 @@
       "madden27Dev": "Star",
       "pffPositionRank": 64,
       "pffPositionTotal": 143,
-      "pffPositionLabel": "WR",
-      "pffTied": false
-    },
-    {
-      "position": "LWR",
-      "player": "Jalen Royals",
-      "jersey": "11",
-      "code": "25/4",
-      "isAcquired": false,
-      "isReserve": false,
-      "reserveStatus": null,
-      "pffGrade": 49.9,
-      "madden27Rating": 71,
-      "madden27Dev": "Normal",
-      "pffPositionRank": null,
-      "pffPositionTotal": null,
       "pffPositionLabel": "WR",
       "pffTied": false
     },
@@ -150,6 +134,18 @@
       "pffPositionTotal": 87,
       "pffPositionLabel": "G",
       "pffTied": false
+    },
+    {
+      "position": "LG",
+      "player": "Pete Nygra",
+      "jersey": "50",
+      "code": "CF26",
+      "isAcquired": false,
+      "isReserve": false,
+      "reserveStatus": null,
+      "pffGrade": null,
+      "madden27Rating": null,
+      "madden27Dev": null
     },
     {
       "position": "C",
@@ -310,6 +306,18 @@
       "pffPositionTotal": null,
       "pffPositionLabel": null,
       "pffTied": null
+    },
+    {
+      "position": "TE",
+      "player": "John FitzPatrick",
+      "jersey": "82",
+      "code": "SF26",
+      "isAcquired": false,
+      "isReserve": false,
+      "reserveStatus": null,
+      "pffGrade": null,
+      "madden27Rating": null,
+      "madden27Dev": null
     },
     {
       "position": "QB",
@@ -825,6 +833,18 @@
     },
     {
       "position": "PK",
+      "player": "Justin Tucker",
+      "jersey": "25",
+      "code": "SF26",
+      "isAcquired": false,
+      "isReserve": false,
+      "reserveStatus": null,
+      "pffGrade": null,
+      "madden27Rating": null,
+      "madden27Dev": null
+    },
+    {
+      "position": "PK",
       "player": "Harrison Butker",
       "jersey": "7",
       "code": "P/Car",
@@ -870,6 +890,18 @@
       "pffPositionTotal": 36,
       "pffPositionLabel": "P",
       "pffTied": true
+    },
+    {
+      "position": "KO",
+      "player": "Justin Tucker",
+      "jersey": "25",
+      "code": "SF26",
+      "isAcquired": false,
+      "isReserve": false,
+      "reserveStatus": null,
+      "pffGrade": null,
+      "madden27Rating": null,
+      "madden27Dev": null
     },
     {
       "position": "KO",
@@ -952,13 +984,13 @@
       "pffTied": null
     },
     {
-      "position": "KR",
+      "position": "WR",
       "player": "Jalen Royals",
       "jersey": "11",
-      "code": "25/4",
+      "code": "",
       "isAcquired": false,
-      "isReserve": false,
-      "reserveStatus": null,
+      "isReserve": true,
+      "reserveStatus": "IR",
       "pffGrade": 49.9,
       "madden27Rating": 71,
       "madden27Dev": "Normal",

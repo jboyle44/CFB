@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-02T11:29:50.272057+00:00",
-  "ourladsUpdatedAt": "2026-12-02T11:29:50.272057+00:00",
+  "generatedAt": "2026-12-04T21:26:32.909802+00:00",
+  "ourladsUpdatedAt": "2026-12-04T21:26:32.909802+00:00",
   "madden27UpdatedAt": "2026-12-02T16:09:51.030701+00:00",
   "pffUpdatedAt": "2026-09-03T03:39:31.345612+00:00",
   "team": "Tampa Bay Buccaneers",
@@ -377,22 +377,6 @@
     },
     {
       "position": "RB",
-      "player": "Kenny Gainwell",
-      "jersey": "1",
-      "code": "U/Pit",
-      "isAcquired": true,
-      "isReserve": false,
-      "reserveStatus": null,
-      "pffGrade": null,
-      "madden27Rating": 79,
-      "madden27Dev": "Normal",
-      "pffPositionRank": null,
-      "pffPositionTotal": null,
-      "pffPositionLabel": null,
-      "pffTied": null
-    },
-    {
-      "position": "RB",
       "player": "Sean Tucker",
       "jersey": "44",
       "code": "CF23",
@@ -760,6 +744,18 @@
       "pffTied": null
     },
     {
+      "position": "FS",
+      "player": "Jj Roberts",
+      "jersey": "36",
+      "code": "CF25",
+      "isAcquired": false,
+      "isReserve": false,
+      "reserveStatus": null,
+      "pffGrade": null,
+      "madden27Rating": null,
+      "madden27Dev": null
+    },
+    {
       "position": "RCB",
       "player": "Jacob Parrish",
       "jersey": "25",
@@ -936,13 +932,13 @@
       "pffTied": null
     },
     {
-      "position": "KR",
+      "position": "RB",
       "player": "Kenny Gainwell",
       "jersey": "1",
-      "code": "U/Pit",
-      "isAcquired": true,
-      "isReserve": false,
-      "reserveStatus": null,
+      "code": "",
+      "isAcquired": false,
+      "isReserve": true,
+      "reserveStatus": "IR",
       "pffGrade": null,
       "madden27Rating": 79,
       "madden27Dev": "Normal",

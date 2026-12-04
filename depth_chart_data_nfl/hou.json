@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-02T11:29:28.783914+00:00",
-  "ourladsUpdatedAt": "2026-12-02T11:29:28.783914+00:00",
+  "generatedAt": "2026-12-04T21:26:09.481942+00:00",
+  "ourladsUpdatedAt": "2026-12-04T21:26:09.481942+00:00",
   "madden27UpdatedAt": "2026-12-02T16:09:51.008159+00:00",
   "pffUpdatedAt": "2026-09-03T03:39:31.345612+00:00",
   "team": "Houston Texans",
@@ -648,6 +648,18 @@
       "pffTied": false
     },
     {
+      "position": "MLB",
+      "player": "Kenneth Murray",
+      "jersey": "50",
+      "code": "U/Dal",
+      "isAcquired": true,
+      "isReserve": false,
+      "reserveStatus": null,
+      "pffGrade": null,
+      "madden27Rating": null,
+      "madden27Dev": null
+    },
+    {
       "position": "LCB",
       "player": "Derek Stingley Jr.",
       "jersey": "24",
@@ -1201,7 +1213,11 @@
       "reserveStatus": "PS/IR",
       "pffGrade": null,
       "madden27Rating": null,
-      "madden27Dev": null
+      "madden27Dev": null,
+      "pffPositionRank": null,
+      "pffPositionTotal": null,
+      "pffPositionLabel": null,
+      "pffTied": null
     },
     {
       "position": "LB",

@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-02T11:29:42.479406+00:00",
-  "ourladsUpdatedAt": "2026-12-02T11:29:42.479406+00:00",
+  "generatedAt": "2026-12-04T21:26:24.374561+00:00",
+  "ourladsUpdatedAt": "2026-12-04T21:26:24.374561+00:00",
   "madden27UpdatedAt": "2026-12-02T16:09:51.014894+00:00",
   "pffUpdatedAt": "2026-09-03T03:39:31.345612+00:00",
   "team": "Los Angeles Chargers",
@@ -394,14 +394,18 @@
     {
       "position": "RB",
       "player": "Jaleel McLaughlin",
-      "jersey": "",
+      "jersey": "42",
       "code": "W/Cle",
       "isAcquired": true,
       "isReserve": false,
       "reserveStatus": null,
       "pffGrade": null,
       "madden27Rating": 73,
-      "madden27Dev": "Normal"
+      "madden27Dev": "Normal",
+      "pffPositionRank": null,
+      "pffPositionTotal": null,
+      "pffPositionLabel": null,
+      "pffTied": null
     },
     {
       "position": "FB",

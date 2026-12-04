@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-02T11:29:24.854591+00:00",
-  "ourladsUpdatedAt": "2026-12-02T11:29:24.854591+00:00",
+  "generatedAt": "2026-12-04T21:26:05.173052+00:00",
+  "ourladsUpdatedAt": "2026-12-04T21:26:05.173052+00:00",
   "madden27UpdatedAt": "2026-12-02T16:09:51.006704+00:00",
   "pffUpdatedAt": "2026-09-03T03:39:31.345612+00:00",
   "team": "Green Bay Packers",
@@ -1000,22 +1000,6 @@
       "pffTied": false
     },
     {
-      "position": "DT",
-      "player": "Jonathan Ford",
-      "jersey": "96",
-      "code": "",
-      "isAcquired": false,
-      "isReserve": true,
-      "reserveStatus": "IR",
-      "pffGrade": 39.6,
-      "madden27Rating": 63,
-      "madden27Dev": "Normal",
-      "pffPositionRank": null,
-      "pffPositionTotal": null,
-      "pffPositionLabel": "DI",
-      "pffTied": false
-    },
-    {
       "position": "DE",
       "player": "Warren Brinson",
       "jersey": "91",
@@ -1141,6 +1125,22 @@
       "pffPositionRank": 54,
       "pffPositionTotal": 68,
       "pffPositionLabel": "TE",
+      "pffTied": false
+    },
+    {
+      "position": "DT",
+      "player": "Jonathan Ford",
+      "jersey": "96",
+      "code": "",
+      "isAcquired": false,
+      "isReserve": true,
+      "reserveStatus": "DFR",
+      "pffGrade": 39.6,
+      "madden27Rating": 63,
+      "madden27Dev": "Normal",
+      "pffPositionRank": null,
+      "pffPositionTotal": null,
+      "pffPositionLabel": "DI",
       "pffTied": false
     }
   ]

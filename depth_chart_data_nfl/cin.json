@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-02T11:29:14.965842+00:00",
-  "ourladsUpdatedAt": "2026-12-02T11:29:14.965842+00:00",
+  "generatedAt": "2026-12-04T21:25:54.417252+00:00",
+  "ourladsUpdatedAt": "2026-12-04T21:25:54.417252+00:00",
   "madden27UpdatedAt": "2026-12-02T16:09:50.999788+00:00",
   "pffUpdatedAt": "2026-09-03T03:39:31.345612+00:00",
   "team": "Cincinnati Bengals",
@@ -118,22 +118,6 @@
       "pffPositionTotal": 95,
       "pffPositionLabel": "T",
       "pffTied": false
-    },
-    {
-      "position": "LT",
-      "player": "Myles Hinton",
-      "jersey": "77",
-      "code": "W/Phi",
-      "isAcquired": true,
-      "isReserve": false,
-      "reserveStatus": null,
-      "pffGrade": null,
-      "madden27Rating": 65,
-      "madden27Dev": "Normal",
-      "pffPositionRank": null,
-      "pffPositionTotal": null,
-      "pffPositionLabel": null,
-      "pffTied": null
     },
     {
       "position": "LG",
@@ -616,22 +600,6 @@
       "pffTied": false
     },
     {
-      "position": "WLB",
-      "player": "Jack Kiser",
-      "jersey": "45",
-      "code": "W/Jax",
-      "isAcquired": true,
-      "isReserve": false,
-      "reserveStatus": null,
-      "pffGrade": null,
-      "madden27Rating": 67,
-      "madden27Dev": "Star",
-      "pffPositionRank": null,
-      "pffPositionTotal": null,
-      "pffPositionLabel": null,
-      "pffTied": null
-    },
-    {
       "position": "MLB",
       "player": "Barrett Carter",
       "jersey": "49",
@@ -646,6 +614,22 @@
       "pffPositionTotal": 94,
       "pffPositionLabel": "LB",
       "pffTied": false
+    },
+    {
+      "position": "MLB",
+      "player": "Jack Kiser",
+      "jersey": "45",
+      "code": "W/Jax",
+      "isAcquired": true,
+      "isReserve": false,
+      "reserveStatus": null,
+      "pffGrade": null,
+      "madden27Rating": 67,
+      "madden27Dev": "Star",
+      "pffPositionRank": null,
+      "pffPositionTotal": null,
+      "pffPositionLabel": null,
+      "pffTied": null
     },
     {
       "position": "MLB",
@@ -665,6 +649,22 @@
     },
     {
       "position": "LCB",
+      "player": "Dax Hill",
+      "jersey": "23",
+      "code": "22/1",
+      "isAcquired": false,
+      "isReserve": false,
+      "reserveStatus": null,
+      "pffGrade": 64.9,
+      "madden27Rating": 78,
+      "madden27Dev": "Star",
+      "pffPositionRank": 51,
+      "pffPositionTotal": 122,
+      "pffPositionLabel": "CB",
+      "pffTied": false
+    },
+    {
+      "position": "LCB",
       "player": "Dj Ivey",
       "jersey": "38",
       "code": "23/7",
@@ -678,22 +678,6 @@
       "pffPositionTotal": null,
       "pffPositionLabel": "CB",
       "pffTied": false
-    },
-    {
-      "position": "LCB",
-      "player": "Tacario Davis",
-      "jersey": "20",
-      "code": "26/3",
-      "isAcquired": false,
-      "isReserve": false,
-      "reserveStatus": null,
-      "pffGrade": null,
-      "madden27Rating": 71,
-      "madden27Dev": "Normal",
-      "pffPositionRank": null,
-      "pffPositionTotal": null,
-      "pffPositionLabel": null,
-      "pffTied": null
     },
     {
       "position": "SS",
@@ -777,6 +761,38 @@
     },
     {
       "position": "RCB",
+      "player": "Tacario Davis",
+      "jersey": "20",
+      "code": "26/3",
+      "isAcquired": false,
+      "isReserve": false,
+      "reserveStatus": null,
+      "pffGrade": null,
+      "madden27Rating": 71,
+      "madden27Dev": "Normal",
+      "pffPositionRank": null,
+      "pffPositionTotal": null,
+      "pffPositionLabel": null,
+      "pffTied": null
+    },
+    {
+      "position": "NB",
+      "player": "Jalen Davis",
+      "jersey": "35",
+      "code": "SF20",
+      "isAcquired": false,
+      "isReserve": false,
+      "reserveStatus": null,
+      "pffGrade": 65.5,
+      "madden27Rating": 66,
+      "madden27Dev": "Normal",
+      "pffPositionRank": 47,
+      "pffPositionTotal": 122,
+      "pffPositionLabel": "CB",
+      "pffTied": false
+    },
+    {
+      "position": "NB",
       "player": "Josh Newton",
       "jersey": "28",
       "code": "24/5",
@@ -790,22 +806,6 @@
       "pffPositionTotal": 122,
       "pffPositionLabel": "CB",
       "pffTied": true
-    },
-    {
-      "position": "NB",
-      "player": "Dax Hill",
-      "jersey": "23",
-      "code": "22/1",
-      "isAcquired": false,
-      "isReserve": false,
-      "reserveStatus": null,
-      "pffGrade": 64.9,
-      "madden27Rating": 78,
-      "madden27Dev": "Star",
-      "pffPositionRank": 51,
-      "pffPositionTotal": 122,
-      "pffPositionLabel": "CB",
-      "pffTied": false
     },
     {
       "position": "PT",
@@ -904,6 +904,22 @@
       "pffTied": null
     },
     {
+      "position": "PR",
+      "player": "Mitch Tinsley",
+      "jersey": "82",
+      "code": "P/Hou",
+      "isAcquired": true,
+      "isReserve": false,
+      "reserveStatus": null,
+      "pffGrade": null,
+      "madden27Rating": 69,
+      "madden27Dev": "Normal",
+      "pffPositionRank": null,
+      "pffPositionTotal": null,
+      "pffPositionLabel": null,
+      "pffTied": null
+    },
+    {
       "position": "KR",
       "player": "Dohnte Meyers",
       "jersey": "81",
@@ -921,22 +937,6 @@
     },
     {
       "position": "KR",
-      "player": "Tahj Brooks",
-      "jersey": "25",
-      "code": "25/6",
-      "isAcquired": false,
-      "isReserve": false,
-      "reserveStatus": null,
-      "pffGrade": null,
-      "madden27Rating": 71,
-      "madden27Dev": "Normal",
-      "pffPositionRank": null,
-      "pffPositionTotal": null,
-      "pffPositionLabel": null,
-      "pffTied": null
-    },
-    {
-      "position": "KR",
       "player": "Samaje Perine",
       "jersey": "34",
       "code": "U/KC",
@@ -945,6 +945,22 @@
       "reserveStatus": null,
       "pffGrade": null,
       "madden27Rating": 76,
+      "madden27Dev": "Normal",
+      "pffPositionRank": null,
+      "pffPositionTotal": null,
+      "pffPositionLabel": null,
+      "pffTied": null
+    },
+    {
+      "position": "KR",
+      "player": "Tahj Brooks",
+      "jersey": "25",
+      "code": "25/6",
+      "isAcquired": false,
+      "isReserve": false,
+      "reserveStatus": null,
+      "pffGrade": null,
+      "madden27Rating": 71,
       "madden27Dev": "Normal",
       "pffPositionRank": null,
       "pffPositionTotal": null,
@@ -1030,22 +1046,6 @@
       "pffPositionTotal": null,
       "pffPositionLabel": null,
       "pffTied": null
-    },
-    {
-      "position": "CB",
-      "player": "Jalen Davis",
-      "jersey": "35",
-      "code": "",
-      "isAcquired": false,
-      "isReserve": true,
-      "reserveStatus": "DFR",
-      "pffGrade": 65.5,
-      "madden27Rating": 66,
-      "madden27Dev": "Normal",
-      "pffPositionRank": 47,
-      "pffPositionTotal": 122,
-      "pffPositionLabel": "CB",
-      "pffTied": false
     }
   ]
 }
