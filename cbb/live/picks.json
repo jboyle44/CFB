@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-04T14:03:15.610130Z",
+ "generated": "2026-12-04T21:09:28.198715Z",
  "games": [
   {
    "gameId": 375583,
@@ -455,13 +455,13 @@
    "home": "Tennessee State",
    "away": "Grambling",
    "neutral": true,
-   "venue": "Gentry Center",
-   "spread_home": -6.5,
+   "venue": "Entertainment & Sports Arena",
+   "spread_home": -8.5,
    "book": "Draft Kings",
    "proj_spread_home": -2.5,
    "pick": "Tennessee State",
-   "pick_line": "Tennessee State -6.5",
-   "edge": 0.83,
+   "pick_line": "Tennessee State -8.5",
+   "edge": 0.78,
    "tier": "lean",
    "stake": 0,
    "tempo_flag": false,
@@ -661,7 +661,7 @@
    "terms": [
     {
      "label": "Underdog / favorite adjustment",
-     "pts": -0.03
+     "pts": -0.08
     },
     {
      "label": "Neutral-site adjustment",
@@ -680,12 +680,12 @@
    "away": "Mount St. Mary's",
    "neutral": false,
    "venue": "Gallagher Center",
-   "spread_home": -2.5,
+   "spread_home": -1.5,
    "book": "Draft Kings",
    "proj_spread_home": -0.5,
    "pick": "Mount St. Mary's",
-   "pick_line": "Mount St. Mary's +2.5",
-   "edge": 0.05,
+   "pick_line": "Mount St. Mary's +1.5",
+   "edge": 0.02,
    "tier": "lean",
    "stake": 0,
    "tempo_flag": false,
@@ -885,7 +885,7 @@
    "terms": [
     {
      "label": "Underdog / favorite adjustment",
-     "pts": -0.06
+     "pts": -0.09
     },
     {
      "label": "Neutral-site adjustment",
@@ -904,12 +904,12 @@
    "away": "Wagner",
    "neutral": false,
    "venue": "Qubein Center",
-   "spread_home": -27.5,
+   "spread_home": -25.5,
    "book": "Draft Kings",
    "proj_spread_home": -30.0,
    "pick": "High Point",
-   "pick_line": "High Point -27.5",
-   "edge": 1.46,
+   "pick_line": "High Point -25.5",
+   "edge": 1.53,
    "tier": "play",
    "stake": 1,
    "tempo_flag": true,
@@ -1109,7 +1109,7 @@
    "terms": [
     {
      "label": "Underdog / favorite adjustment",
-     "pts": -0.77
+     "pts": -0.7
     },
     {
      "label": "Neutral-site adjustment",
@@ -1575,13 +1575,13 @@
    "home": "UConn",
    "away": "Illinois",
    "neutral": true,
-   "venue": "Gampel Pavilion",
-   "spread_home": 4.5,
+   "venue": "United Center",
+   "spread_home": 3.5,
    "book": "Draft Kings",
    "proj_spread_home": 5.5,
    "pick": "UConn",
-   "pick_line": "UConn +4.5",
-   "edge": 2.56,
+   "pick_line": "UConn +3.5",
+   "edge": 2.53,
    "tier": "strong",
    "stake": 2,
    "tempo_flag": false,
@@ -1781,7 +1781,7 @@
    "terms": [
     {
      "label": "Underdog / favorite adjustment",
-     "pts": 0.29
+     "pts": 0.26
     },
     {
      "label": "Neutral-site adjustment",
@@ -2472,12 +2472,12 @@
    "away": "Kansas State",
    "neutral": false,
    "venue": "Prudential Center",
-   "spread_home": -8.5,
+   "spread_home": -7.5,
    "book": "Draft Kings",
    "proj_spread_home": -13.0,
    "pick": "Kansas State",
-   "pick_line": "Kansas State +8.5",
-   "edge": 0.66,
+   "pick_line": "Kansas State +7.5",
+   "edge": 0.63,
    "tier": "lean",
    "stake": 0,
    "tempo_flag": false,
@@ -2677,7 +2677,7 @@
    "terms": [
     {
      "label": "Underdog / favorite adjustment",
-     "pts": 0.14
+     "pts": 0.1
     },
     {
      "label": "Neutral-site adjustment",
@@ -2696,12 +2696,12 @@
    "away": "Manhattan",
    "neutral": false,
    "venue": "Leo D. Mahoney Arena",
-   "spread_home": -7.5,
+   "spread_home": -8.5,
    "book": "Draft Kings",
    "proj_spread_home": -12.5,
    "pick": "Fairfield",
-   "pick_line": "Fairfield -7.5",
-   "edge": 0.42,
+   "pick_line": "Fairfield -8.5",
+   "edge": 0.38,
    "tier": "lean",
    "stake": 0,
    "tempo_flag": false,
@@ -2901,7 +2901,7 @@
    "terms": [
     {
      "label": "Underdog / favorite adjustment",
-     "pts": -0.1
+     "pts": -0.14
     },
     {
      "label": "Neutral-site adjustment",
@@ -3591,13 +3591,13 @@
    "home": "Florida A&M",
    "away": "Norfolk State",
    "neutral": true,
-   "venue": "Al Lawson Center",
-   "spread_home": 8.5,
+   "venue": "Entertainment & Sports Arena",
+   "spread_home": 7.5,
    "book": "Draft Kings",
    "proj_spread_home": 2.0,
    "pick": "Norfolk State",
-   "pick_line": "Norfolk State -8.5",
-   "edge": 2.58,
+   "pick_line": "Norfolk State -7.5",
+   "edge": 2.61,
    "tier": "strong",
    "stake": 2,
    "tempo_flag": false,
@@ -3797,7 +3797,7 @@
    "terms": [
     {
      "label": "Underdog / favorite adjustment",
-     "pts": -0.43
+     "pts": -0.39
     },
     {
      "label": "Neutral-site adjustment",
@@ -3816,12 +3816,12 @@
    "away": "Hawai'i",
    "neutral": false,
    "venue": "Gersten Pavilion",
-   "spread_home": -3.5,
+   "spread_home": -2.5,
    "book": "Draft Kings",
    "proj_spread_home": -4.0,
    "pick": "Loyola Marymount",
-   "pick_line": "Loyola Marymount -3.5",
-   "edge": 0.04,
+   "pick_line": "Loyola Marymount -2.5",
+   "edge": 0.07,
    "tier": "lean",
    "stake": 0,
    "tempo_flag": false,
@@ -4021,7 +4021,7 @@
    "terms": [
     {
      "label": "Underdog / favorite adjustment",
-     "pts": 0.03
+     "pts": 0.06
     },
     {
      "label": "Neutral-site adjustment",
@@ -4040,16 +4040,16 @@
    "away": "Dayton",
    "neutral": false,
    "venue": "Tucker Center",
-   "spread_home": null,
-   "book": null,
+   "spread_home": -9.5,
+   "book": "DraftKings",
    "proj_spread_home": -8.5,
    "pick": "Florida State",
-   "pick_line": "Florida State -8.5",
-   "edge": 1.66,
+   "pick_line": "Florida State -9.5",
+   "edge": 1.62,
    "tier": "play",
    "stake": 1,
    "tempo_flag": false,
-   "line_status": "projected",
+   "line_status": "posted",
    "model": "established",
    "games_played": [
     9,
@@ -4245,7 +4245,7 @@
    "terms": [
     {
      "label": "Underdog / favorite adjustment",
-     "pts": -0.14
+     "pts": -0.17
     },
     {
      "label": "Neutral-site adjustment",
@@ -4264,16 +4264,16 @@
    "away": "Arizona State",
    "neutral": true,
    "venue": "BOK Center",
-   "spread_home": null,
-   "book": null,
+   "spread_home": 1.5,
+   "book": "Draft Kings",
    "proj_spread_home": -3.5,
-   "pick": "Arizona State",
-   "pick_line": "Arizona State +3.5",
-   "edge": 0.13,
+   "pick": "Oklahoma",
+   "pick_line": "Oklahoma +1.5",
+   "edge": 0.04,
    "tier": "lean",
    "stake": 0,
    "tempo_flag": false,
-   "line_status": "projected",
+   "line_status": "posted",
    "model": "established",
    "games_played": [
     8,
@@ -4281,16 +4281,16 @@
    ],
    "reasons": [
     {
-     "text": "Arizona State crashes the offensive glass harder",
-     "pts": 0.55
+     "text": "Oklahoma has seen opponents shoot better",
+     "pts": 0.42
     },
     {
-     "text": "Oklahoma allows more 3PA",
-     "pts": 0.31
+     "text": "Oklahoma forces more turnovers",
+     "pts": 0.26
     },
     {
-     "text": "Oklahoma gives up more paint points",
-     "pts": 0.31
+     "text": "Oklahoma gets more steals",
+     "pts": 0.11
     }
    ],
    "traits": [
@@ -4301,7 +4301,7 @@
      "kind": "num",
      "away": 67.5,
      "home": 66.2,
-     "pts": -0.07
+     "pts": 0.07
     },
     {
      "key": "o_3par",
@@ -4310,7 +4310,7 @@
      "kind": "pct",
      "away": 45.6,
      "home": 46.5,
-     "pts": -0.04
+     "pts": 0.04
     },
     {
      "key": "o_ftr",
@@ -4319,7 +4319,7 @@
      "kind": "pct",
      "away": 35.8,
      "home": 37.9,
-     "pts": -0.03
+     "pts": 0.03
     },
     {
      "key": "o_tov",
@@ -4328,7 +4328,7 @@
      "kind": "pct",
      "away": 14.8,
      "home": 14.1,
-     "pts": -0.04
+     "pts": 0.04
     },
     {
      "key": "o_orb",
@@ -4337,7 +4337,7 @@
      "kind": "pct",
      "away": 39.2,
      "home": 30.2,
-     "pts": 0.55
+     "pts": -0.55
     },
     {
      "key": "o_paint",
@@ -4346,7 +4346,7 @@
      "kind": "pct",
      "away": 39.4,
      "home": 38.8,
-     "pts": 0.02
+     "pts": -0.02
     },
     {
      "key": "o_fb",
@@ -4355,7 +4355,7 @@
      "kind": "pct",
      "away": 14.7,
      "home": 16.8,
-     "pts": -0.08
+     "pts": 0.08
     },
     {
      "key": "o_ast",
@@ -4364,7 +4364,7 @@
      "kind": "pct",
      "away": 62.2,
      "home": 60.0,
-     "pts": 0.09
+     "pts": -0.09
     },
     {
      "key": "o_efg",
@@ -4373,7 +4373,7 @@
      "kind": "pct",
      "away": 52.3,
      "home": 51.2,
-     "pts": -0.11
+     "pts": 0.11
     },
     {
      "key": "d_3par",
@@ -4382,7 +4382,7 @@
      "kind": "pct",
      "away": 32.9,
      "home": 42.1,
-     "pts": 0.31
+     "pts": -0.31
     },
     {
      "key": "d_ftr",
@@ -4391,7 +4391,7 @@
      "kind": "pct",
      "away": 29.7,
      "home": 27.5,
-     "pts": -0.01
+     "pts": 0.01
     },
     {
      "key": "d_tov",
@@ -4400,7 +4400,7 @@
      "kind": "pct",
      "away": 14.9,
      "home": 19.6,
-     "pts": -0.26
+     "pts": 0.26
     },
     {
      "key": "d_orb",
@@ -4409,7 +4409,7 @@
      "kind": "pct",
      "away": 28.8,
      "home": 29.6,
-     "pts": 0.05
+     "pts": -0.05
     },
     {
      "key": "d_paint",
@@ -4418,7 +4418,7 @@
      "kind": "pct",
      "away": 41.6,
      "home": 45.5,
-     "pts": 0.31
+     "pts": -0.31
     },
     {
      "key": "d_fb",
@@ -4427,7 +4427,7 @@
      "kind": "pct",
      "away": 9.7,
      "home": 8.8,
-     "pts": -0.05
+     "pts": 0.05
     },
     {
      "key": "d_ast",
@@ -4436,7 +4436,7 @@
      "kind": "pct",
      "away": 45.4,
      "home": 51.7,
-     "pts": 0.24
+     "pts": -0.24
     },
     {
      "key": "d_efg",
@@ -4445,7 +4445,7 @@
      "kind": "pct",
      "away": 46.2,
      "home": 50.8,
-     "pts": -0.42
+     "pts": 0.42
     },
     {
      "key": "d_blk",
@@ -4454,7 +4454,7 @@
      "kind": "pct",
      "away": 10.4,
      "home": 10.7,
-     "pts": -0.0
+     "pts": 0.0
     },
     {
      "key": "d_stl",
@@ -4463,21 +4463,21 @@
      "kind": "pct",
      "away": 7.5,
      "home": 12.3,
-     "pts": -0.11
+     "pts": 0.11
     }
    ],
    "terms": [
     {
      "label": "Underdog / favorite adjustment",
-     "pts": -0.03
+     "pts": 0.19
     },
     {
      "label": "Neutral-site adjustment",
-     "pts": -0.25
+     "pts": 0.25
     },
     {
      "label": "Baseline (home/away)",
-     "pts": 0.04
+     "pts": -0.04
     }
    ]
   },
@@ -4488,12 +4488,12 @@
    "away": "Arizona",
    "neutral": false,
    "venue": "Madison Square Garden",
-   "spread_home": -3.5,
+   "spread_home": -2.5,
    "book": "Draft Kings",
    "proj_spread_home": -2.5,
    "pick": "St. John's",
-   "pick_line": "St. John's -3.5",
-   "edge": 1.08,
+   "pick_line": "St. John's -2.5",
+   "edge": 1.11,
    "tier": "lean",
    "stake": 0,
    "tempo_flag": false,
@@ -4693,7 +4693,7 @@
    "terms": [
     {
      "label": "Underdog / favorite adjustment",
-     "pts": 0.03
+     "pts": 0.06
     },
     {
      "label": "Neutral-site adjustment",
@@ -4712,16 +4712,16 @@
    "away": "Memphis",
    "neutral": false,
    "venue": "Foster Pavilion",
-   "spread_home": null,
-   "book": null,
+   "spread_home": -10.5,
+   "book": "DraftKings",
    "proj_spread_home": -9.5,
    "pick": "Baylor",
-   "pick_line": "Baylor -9.5",
-   "edge": 2.13,
+   "pick_line": "Baylor -10.5",
+   "edge": 2.1,
    "tier": "strong",
    "stake": 2,
    "tempo_flag": false,
-   "line_status": "projected",
+   "line_status": "posted",
    "model": "established",
    "games_played": [
     8,
@@ -4917,7 +4917,7 @@
    "terms": [
     {
      "label": "Underdog / favorite adjustment",
-     "pts": -0.17
+     "pts": -0.2
     },
     {
      "label": "Neutral-site adjustment",
@@ -4936,16 +4936,16 @@
    "away": "Providence",
    "neutral": false,
    "venue": "Thomas M. Ryan Center",
-   "spread_home": null,
-   "book": null,
+   "spread_home": 5.5,
+   "book": "DraftKings",
    "proj_spread_home": -4.0,
    "pick": "Providence",
-   "pick_line": "Providence +4.0",
-   "edge": 1.48,
-   "tier": "play",
-   "stake": 1,
+   "pick_line": "Providence -5.5",
+   "edge": 1.17,
+   "tier": "lean",
+   "stake": 0,
    "tempo_flag": false,
-   "line_status": "projected",
+   "line_status": "posted",
    "model": "established",
    "games_played": [
     9,
@@ -5141,7 +5141,7 @@
    "terms": [
     {
      "label": "Underdog / favorite adjustment",
-     "pts": -0.01
+     "pts": -0.33
     },
     {
      "label": "Neutral-site adjustment",
@@ -5160,12 +5160,12 @@
    "away": "Michigan",
    "neutral": true,
    "venue": "Little Caesars Arena",
-   "spread_home": -3.5,
+   "spread_home": -4.5,
    "book": "Draft Kings",
    "proj_spread_home": 3.5,
    "pick": "Michigan",
-   "pick_line": "Michigan +3.5",
-   "edge": 1.4,
+   "pick_line": "Michigan +4.5",
+   "edge": 1.44,
    "tier": "play",
    "stake": 1,
    "tempo_flag": false,
@@ -5365,7 +5365,7 @@
    "terms": [
     {
      "label": "Underdog / favorite adjustment",
-     "pts": -0.03
+     "pts": 0.0
     },
     {
      "label": "Neutral-site adjustment",
@@ -5384,16 +5384,16 @@
    "away": "Florida Atlantic",
    "neutral": false,
    "venue": "Reilly Center",
-   "spread_home": null,
-   "book": null,
+   "spread_home": -6.5,
+   "book": "DraftKings",
    "proj_spread_home": -12.0,
    "pick": "St. Bonaventure",
-   "pick_line": "St. Bonaventure -12.0",
-   "edge": 1.4,
+   "pick_line": "St. Bonaventure -6.5",
+   "edge": 1.59,
    "tier": "play",
    "stake": 1,
    "tempo_flag": false,
-   "line_status": "projected",
+   "line_status": "posted",
    "model": "established",
    "games_played": [
     7,
@@ -5589,7 +5589,7 @@
    "terms": [
     {
      "label": "Underdog / favorite adjustment",
-     "pts": -0.25
+     "pts": -0.07
     },
     {
      "label": "Neutral-site adjustment",
@@ -5608,16 +5608,16 @@
    "away": "Eastern Michigan",
    "neutral": false,
    "venue": "Worthen Arena",
-   "spread_home": null,
-   "book": null,
+   "spread_home": 3.5,
+   "book": "DraftKings",
    "proj_spread_home": 1.0,
    "pick": "Eastern Michigan",
-   "pick_line": "Eastern Michigan -1.0",
-   "edge": 1.95,
+   "pick_line": "Eastern Michigan -3.5",
+   "edge": 1.87,
    "tier": "play",
    "stake": 1,
    "tempo_flag": false,
-   "line_status": "projected",
+   "line_status": "posted",
    "model": "established",
    "games_played": [
     7,
@@ -5813,7 +5813,7 @@
    "terms": [
     {
      "label": "Underdog / favorite adjustment",
-     "pts": -0.18
+     "pts": -0.26
     },
     {
      "label": "Neutral-site adjustment",
@@ -6056,16 +6056,16 @@
    "away": "East Tennessee State",
    "neutral": false,
    "venue": "Cameron Hall",
-   "spread_home": null,
-   "book": null,
+   "spread_home": 2.0,
+   "book": "Odds feed (3 books)",
    "proj_spread_home": 9.0,
    "pick": "East Tennessee State",
-   "pick_line": "East Tennessee State -9.0",
-   "edge": 1.2,
-   "tier": "lean",
-   "stake": 0,
+   "pick_line": "East Tennessee State -2.0",
+   "edge": 1.43,
+   "tier": "play",
+   "stake": 1,
    "tempo_flag": false,
-   "line_status": "projected",
+   "line_status": "posted",
    "model": "established",
    "games_played": [
     7,
@@ -6261,7 +6261,7 @@
    "terms": [
     {
      "label": "Underdog / favorite adjustment",
-     "pts": -0.44
+     "pts": -0.21
     },
     {
      "label": "Neutral-site adjustment",
@@ -6280,16 +6280,16 @@
    "away": "The Citadel",
    "neutral": false,
    "venue": "Ramsey Center",
-   "spread_home": null,
-   "book": null,
+   "spread_home": -9.0,
+   "book": "Odds feed (3 books)",
    "proj_spread_home": -7.5,
    "pick": "Western Carolina",
-   "pick_line": "Western Carolina -7.5",
-   "edge": 0.87,
+   "pick_line": "Western Carolina -9.0",
+   "edge": 0.82,
    "tier": "lean",
    "stake": 0,
    "tempo_flag": false,
-   "line_status": "projected",
+   "line_status": "posted",
    "model": "established",
    "games_played": [
     7,
@@ -6485,7 +6485,7 @@
    "terms": [
     {
      "label": "Underdog / favorite adjustment",
-     "pts": -0.1
+     "pts": -0.15
     },
     {
      "label": "Neutral-site adjustment",
@@ -6952,16 +6952,16 @@
    "away": "App State",
    "neutral": false,
    "venue": "Rupp Arena",
-   "spread_home": null,
-   "book": null,
+   "spread_home": -17.0,
+   "book": "Odds feed (3 books)",
    "proj_spread_home": -9.5,
    "pick": "App State",
-   "pick_line": "App State +9.5",
-   "edge": 0.03,
+   "pick_line": "App State +17.0",
+   "edge": 0.28,
    "tier": "lean",
    "stake": 0,
    "tempo_flag": true,
-   "line_status": "projected",
+   "line_status": "posted",
    "model": "established",
    "games_played": [
     8,
@@ -7157,7 +7157,7 @@
    "terms": [
     {
      "label": "Underdog / favorite adjustment",
-     "pts": 0.17
+     "pts": 0.42
     },
     {
      "label": "Neutral-site adjustment",
@@ -7176,8 +7176,8 @@
    "away": "Northern Kentucky",
    "neutral": false,
    "venue": "Calihan Hall",
-   "spread_home": null,
-   "book": null,
+   "spread_home": 4.0,
+   "book": "Odds feed (3 books)",
    "proj_spread_home": 4.0,
    "pick": "Northern Kentucky",
    "pick_line": "Northern Kentucky -4.0",
@@ -7185,7 +7185,7 @@
    "tier": "lean",
    "stake": 0,
    "tempo_flag": false,
-   "line_status": "projected",
+   "line_status": "posted",
    "model": "established",
    "games_played": [
     8,
@@ -7400,8 +7400,8 @@
    "away": "Youngstown State",
    "neutral": false,
    "venue": "UPMC Events Center",
-   "spread_home": null,
-   "book": null,
+   "spread_home": -1.5,
+   "book": "Odds feed (3 books)",
    "proj_spread_home": -1.5,
    "pick": "Youngstown State",
    "pick_line": "Youngstown State +1.5",
@@ -7409,7 +7409,7 @@
    "tier": "lean",
    "stake": 0,
    "tempo_flag": false,
-   "line_status": "projected",
+   "line_status": "posted",
    "model": "established",
    "games_played": [
     8,
@@ -7848,16 +7848,16 @@
    "away": "Wright State",
    "neutral": false,
    "venue": "Resch Center",
-   "spread_home": null,
-   "book": null,
+   "spread_home": 6.5,
+   "book": "Odds feed (2 books)",
    "proj_spread_home": 7.5,
    "pick": "Green Bay",
-   "pick_line": "Green Bay +7.5",
-   "edge": 1.02,
+   "pick_line": "Green Bay +6.5",
+   "edge": 0.99,
    "tier": "lean",
    "stake": 0,
    "tempo_flag": false,
-   "line_status": "projected",
+   "line_status": "posted",
    "model": "established",
    "games_played": [
     8,
@@ -8053,7 +8053,7 @@
    "terms": [
     {
      "label": "Underdog / favorite adjustment",
-     "pts": 0.39
+     "pts": 0.36
     },
     {
      "label": "Neutral-site adjustment",
@@ -8072,16 +8072,16 @@
    "away": "Wisconsin",
    "neutral": false,
    "venue": "Fiserv Forum",
-   "spread_home": null,
-   "book": null,
+   "spread_home": -7.0,
+   "book": "Odds feed (2 books)",
    "proj_spread_home": -3.5,
    "pick": "Marquette",
-   "pick_line": "Marquette -3.5",
-   "edge": 0.32,
+   "pick_line": "Marquette -7.0",
+   "edge": 0.2,
    "tier": "lean",
    "stake": 0,
    "tempo_flag": false,
-   "line_status": "projected",
+   "line_status": "posted",
    "model": "established",
    "games_played": [
     8,
@@ -8277,7 +8277,7 @@
    "terms": [
     {
      "label": "Underdog / favorite adjustment",
-     "pts": 0.03
+     "pts": -0.09
     },
     {
      "label": "Neutral-site adjustment",
@@ -8296,16 +8296,16 @@
    "away": "Furman",
    "neutral": false,
    "venue": "First Horizon Coliseum",
-   "spread_home": null,
-   "book": null,
+   "spread_home": 7.5,
+   "book": "Odds feed (3 books)",
    "proj_spread_home": 4.5,
    "pick": "Furman",
-   "pick_line": "Furman -4.5",
-   "edge": 0.6,
+   "pick_line": "Furman -7.5",
+   "edge": 0.5,
    "tier": "lean",
    "stake": 0,
    "tempo_flag": false,
-   "line_status": "projected",
+   "line_status": "posted",
    "model": "established",
    "games_played": [
     8,
@@ -8501,7 +8501,7 @@
    "terms": [
     {
      "label": "Underdog / favorite adjustment",
-     "pts": -0.29
+     "pts": -0.39
     },
     {
      "label": "Neutral-site adjustment",
@@ -8744,16 +8744,16 @@
    "away": "Western Michigan",
    "neutral": false,
    "venue": "Stroh Center",
-   "spread_home": null,
-   "book": null,
+   "spread_home": 0.0,
+   "book": "Odds feed (2 books)",
    "proj_spread_home": -7.0,
    "pick": "Bowling Green",
-   "pick_line": "Bowling Green -7.0",
-   "edge": 0.45,
+   "pick_line": "Bowling Green  PK",
+   "edge": 0.68,
    "tier": "lean",
    "stake": 0,
    "tempo_flag": false,
-   "line_status": "projected",
+   "line_status": "posted",
    "model": "established",
    "games_played": [
     6,
@@ -8949,7 +8949,7 @@
    "terms": [
     {
      "label": "Underdog / favorite adjustment",
-     "pts": -0.09
+     "pts": 0.14
     },
     {
      "label": "Neutral-site adjustment",
@@ -9416,16 +9416,16 @@
    "away": "Richmond",
    "neutral": false,
    "venue": "Chartway Arena",
-   "spread_home": null,
-   "book": null,
+   "spread_home": 1.0,
+   "book": "Odds feed (3 books)",
    "proj_spread_home": -2.5,
    "pick": "Old Dominion",
-   "pick_line": "Old Dominion -2.5",
-   "edge": 0.58,
+   "pick_line": "Old Dominion +1.0",
+   "edge": 0.7,
    "tier": "lean",
    "stake": 0,
    "tempo_flag": false,
-   "line_status": "projected",
+   "line_status": "posted",
    "model": "established",
    "games_played": [
     9,
@@ -9621,7 +9621,7 @@
    "terms": [
     {
      "label": "Underdog / favorite adjustment",
-     "pts": 0.06
+     "pts": 0.18
     },
     {
      "label": "Neutral-site adjustment",
@@ -10312,16 +10312,16 @@
    "away": "Western Kentucky",
    "neutral": false,
    "venue": "Ford Center",
-   "spread_home": null,
-   "book": null,
+   "spread_home": 9.5,
+   "book": "Odds feed (3 books)",
    "proj_spread_home": 6.5,
    "pick": "Western Kentucky",
-   "pick_line": "Western Kentucky -6.5",
-   "edge": 0.3,
+   "pick_line": "Western Kentucky -9.5",
+   "edge": 0.2,
    "tier": "lean",
    "stake": 0,
-   "tempo_flag": false,
-   "line_status": "projected",
+   "tempo_flag": true,
+   "line_status": "posted",
    "model": "established",
    "games_played": [
     7,
@@ -10517,7 +10517,7 @@
    "terms": [
     {
      "label": "Underdog / favorite adjustment",
-     "pts": -0.36
+     "pts": -0.46
     },
     {
      "label": "Neutral-site adjustment",
@@ -10760,16 +10760,16 @@
    "away": "Yale",
    "neutral": false,
    "venue": "Bob Carpenter Center",
-   "spread_home": null,
-   "book": null,
+   "spread_home": 1.0,
+   "book": "Odds feed (2 books)",
    "proj_spread_home": 2.5,
    "pick": "Yale",
-   "pick_line": "Yale -2.5",
-   "edge": 1.55,
+   "pick_line": "Yale -1.0",
+   "edge": 1.6,
    "tier": "play",
    "stake": 1,
    "tempo_flag": false,
-   "line_status": "projected",
+   "line_status": "posted",
    "model": "established",
    "games_played": [
     9,
@@ -10965,7 +10965,7 @@
    "terms": [
     {
      "label": "Underdog / favorite adjustment",
-     "pts": -0.23
+     "pts": -0.18
     },
     {
      "label": "Neutral-site adjustment",
@@ -12552,16 +12552,16 @@
    "away": "Cleveland State",
    "neutral": false,
    "venue": "Memorial Coliseum (IN)",
-   "spread_home": null,
-   "book": null,
+   "spread_home": -5.5,
+   "book": "Odds feed (2 books)",
    "proj_spread_home": -11.5,
    "pick": "Cleveland State",
-   "pick_line": "Cleveland State +11.5",
-   "edge": 0.53,
+   "pick_line": "Cleveland State +5.5",
+   "edge": 0.33,
    "tier": "lean",
    "stake": 0,
    "tempo_flag": false,
-   "line_status": "projected",
+   "line_status": "posted",
    "model": "established",
    "games_played": [
     7,
@@ -12757,7 +12757,7 @@
    "terms": [
     {
      "label": "Underdog / favorite adjustment",
-     "pts": 0.24
+     "pts": 0.04
     },
     {
      "label": "Neutral-site adjustment",
@@ -13000,16 +13000,16 @@
    "away": "TCU",
    "neutral": false,
    "venue": "Purcell Pavilion",
-   "spread_home": null,
-   "book": null,
+   "spread_home": 0.0,
+   "book": "Odds feed (3 books)",
    "proj_spread_home": -2.0,
    "pick": "TCU",
-   "pick_line": "TCU +2.0",
-   "edge": 0.1,
+   "pick_line": "TCU -0.0",
+   "edge": 0.03,
    "tier": "lean",
    "stake": 0,
    "tempo_flag": false,
-   "line_status": "projected",
+   "line_status": "posted",
    "model": "established",
    "games_played": [
     8,
@@ -13205,7 +13205,7 @@
    "terms": [
     {
      "label": "Underdog / favorite adjustment",
-     "pts": -0.08
+     "pts": -0.14
     },
     {
      "label": "Neutral-site adjustment",
@@ -13448,16 +13448,16 @@
    "away": "Georgia State",
    "neutral": false,
    "venue": "Fant-Ewing Coliseum",
-   "spread_home": null,
-   "book": null,
+   "spread_home": 6.0,
+   "book": "Odds feed (2 books)",
    "proj_spread_home": 5.5,
    "pick": "Georgia State",
-   "pick_line": "Georgia State -5.5",
-   "edge": 0.57,
+   "pick_line": "Georgia State -6.0",
+   "edge": 0.55,
    "tier": "lean",
    "stake": 0,
    "tempo_flag": false,
-   "line_status": "projected",
+   "line_status": "posted",
    "model": "established",
    "games_played": [
     8,
@@ -13653,7 +13653,7 @@
    "terms": [
     {
      "label": "Underdog / favorite adjustment",
-     "pts": -0.33
+     "pts": -0.34
     },
     {
      "label": "Neutral-site adjustment",
@@ -13672,16 +13672,16 @@
    "away": "Omaha",
    "neutral": false,
    "venue": "Hyland Arena",
-   "spread_home": null,
-   "book": null,
+   "spread_home": -2.0,
+   "book": "Odds feed (2 books)",
    "proj_spread_home": -3.0,
    "pick": "Omaha",
-   "pick_line": "Omaha +3.0",
-   "edge": 1.12,
+   "pick_line": "Omaha +2.0",
+   "edge": 1.09,
    "tier": "lean",
    "stake": 0,
    "tempo_flag": false,
-   "line_status": "projected",
+   "line_status": "posted",
    "model": "established",
    "games_played": [
     7,
@@ -13877,7 +13877,7 @@
    "terms": [
     {
      "label": "Underdog / favorite adjustment",
-     "pts": -0.04
+     "pts": -0.08
     },
     {
      "label": "Neutral-site adjustment",
@@ -13896,16 +13896,16 @@
    "away": "Hofstra",
    "neutral": false,
    "venue": "Pete Maravich Assembly Center",
-   "spread_home": null,
-   "book": null,
+   "spread_home": -23.0,
+   "book": "Odds feed (3 books)",
    "proj_spread_home": -14.0,
    "pick": "LSU",
-   "pick_line": "LSU -14.0",
-   "edge": 1.55,
+   "pick_line": "LSU -23.0",
+   "edge": 1.25,
    "tier": "play",
    "stake": 1,
    "tempo_flag": true,
-   "line_status": "projected",
+   "line_status": "posted",
    "model": "established",
    "games_played": [
     8,
@@ -14101,7 +14101,7 @@
    "terms": [
     {
      "label": "Underdog / favorite adjustment",
-     "pts": -0.32
+     "pts": -0.62
     },
     {
      "label": "Neutral-site adjustment",
@@ -14120,16 +14120,16 @@
    "away": "New Mexico State",
    "neutral": false,
    "venue": "The Pit",
-   "spread_home": null,
-   "book": null,
+   "spread_home": -19.0,
+   "book": "Odds feed (2 books)",
    "proj_spread_home": -19.5,
    "pick": "New Mexico",
-   "pick_line": "New Mexico -19.5",
-   "edge": 1.38,
+   "pick_line": "New Mexico -19.0",
+   "edge": 1.39,
    "tier": "play",
    "stake": 1,
    "tempo_flag": true,
-   "line_status": "projected",
+   "line_status": "posted",
    "model": "established",
    "games_played": [
     6,
@@ -14325,7 +14325,7 @@
    "terms": [
     {
      "label": "Underdog / favorite adjustment",
-     "pts": -0.5
+     "pts": -0.49
     },
     {
      "label": "Neutral-site adjustment",
@@ -14568,16 +14568,16 @@
    "away": "Drake",
    "neutral": false,
    "venue": "Breslin Center",
-   "spread_home": null,
-   "book": null,
+   "spread_home": -25.0,
+   "book": "Odds feed (2 books)",
    "proj_spread_home": -18.5,
    "pick": "Drake",
-   "pick_line": "Drake +18.5",
-   "edge": 0.64,
+   "pick_line": "Drake +25.0",
+   "edge": 0.85,
    "tier": "lean",
    "stake": 0,
    "tempo_flag": false,
-   "line_status": "projected",
+   "line_status": "posted",
    "model": "established",
    "games_played": [
     8,
@@ -14773,7 +14773,7 @@
    "terms": [
     {
      "label": "Underdog / favorite adjustment",
-     "pts": 0.47
+     "pts": 0.68
     },
     {
      "label": "Neutral-site adjustment",
@@ -15240,16 +15240,16 @@
    "away": "Milwaukee",
    "neutral": false,
    "venue": "NIU Convocation Center",
-   "spread_home": null,
-   "book": null,
+   "spread_home": -4.0,
+   "book": "Odds feed (2 books)",
    "proj_spread_home": -7.0,
    "pick": "Northern Illinois",
-   "pick_line": "Northern Illinois -7.0",
-   "edge": 1.61,
+   "pick_line": "Northern Illinois -4.0",
+   "edge": 1.71,
    "tier": "play",
    "stake": 1,
    "tempo_flag": false,
-   "line_status": "projected",
+   "line_status": "posted",
    "model": "established",
    "games_played": [
     8,
@@ -15445,7 +15445,7 @@
    "terms": [
     {
      "label": "Underdog / favorite adjustment",
-     "pts": -0.09
+     "pts": 0.01
     },
     {
      "label": "Neutral-site adjustment",
@@ -15464,16 +15464,16 @@
    "away": "Tarleton State",
    "neutral": false,
    "venue": "Petersen Events Center",
-   "spread_home": null,
-   "book": null,
+   "spread_home": -22.5,
+   "book": "Odds feed (2 books)",
    "proj_spread_home": -14.5,
    "pick": "Pittsburgh",
-   "pick_line": "Pittsburgh -14.5",
-   "edge": 0.82,
+   "pick_line": "Pittsburgh -22.5",
+   "edge": 0.56,
    "tier": "lean",
    "stake": 0,
    "tempo_flag": false,
-   "line_status": "projected",
+   "line_status": "posted",
    "model": "established",
    "games_played": [
     6,
@@ -15669,7 +15669,7 @@
    "terms": [
     {
      "label": "Underdog / favorite adjustment",
-     "pts": -0.34
+     "pts": -0.6
     },
     {
      "label": "Neutral-site adjustment",
@@ -15688,16 +15688,16 @@
    "away": "Ohio",
    "neutral": false,
    "venue": "McGuirk Arena",
-   "spread_home": null,
-   "book": null,
+   "spread_home": 2.5,
+   "book": "Odds feed (2 books)",
    "proj_spread_home": 1.5,
    "pick": "Ohio",
-   "pick_line": "Ohio -1.5",
-   "edge": 0.7,
+   "pick_line": "Ohio -2.5",
+   "edge": 0.67,
    "tier": "lean",
    "stake": 0,
    "tempo_flag": false,
-   "line_status": "projected",
+   "line_status": "posted",
    "model": "established",
    "games_played": [
     6,
@@ -15893,7 +15893,7 @@
    "terms": [
     {
      "label": "Underdog / favorite adjustment",
-     "pts": -0.19
+     "pts": -0.23
     },
     {
      "label": "Neutral-site adjustment",
@@ -15912,16 +15912,16 @@
    "away": "UTSA",
    "neutral": false,
    "venue": "Mitchell Center",
-   "spread_home": null,
-   "book": null,
+   "spread_home": -5.5,
+   "book": "Odds feed (2 books)",
    "proj_spread_home": -14.5,
    "pick": "UTSA",
-   "pick_line": "UTSA +14.5",
-   "edge": 0.36,
+   "pick_line": "UTSA +5.5",
+   "edge": 0.06,
    "tier": "lean",
    "stake": 0,
    "tempo_flag": false,
-   "line_status": "projected",
+   "line_status": "posted",
    "model": "established",
    "games_played": [
     8,
@@ -16117,7 +16117,7 @@
    "terms": [
     {
      "label": "Underdog / favorite adjustment",
-     "pts": 0.34
+     "pts": 0.04
     },
     {
      "label": "Neutral-site adjustment",
@@ -16360,16 +16360,16 @@
    "away": "Saint Mary's",
    "neutral": false,
    "venue": "Gallagher-Iba Arena",
-   "spread_home": null,
-   "book": null,
+   "spread_home": -6.0,
+   "book": "Odds feed (2 books)",
    "proj_spread_home": -2.5,
    "pick": "Oklahoma State",
-   "pick_line": "Oklahoma State -2.5",
-   "edge": 0.96,
+   "pick_line": "Oklahoma State -6.0",
+   "edge": 0.84,
    "tier": "lean",
    "stake": 0,
    "tempo_flag": false,
-   "line_status": "projected",
+   "line_status": "posted",
    "model": "established",
    "games_played": [
     9,
@@ -16565,7 +16565,7 @@
    "terms": [
     {
      "label": "Underdog / favorite adjustment",
-     "pts": 0.06
+     "pts": -0.05
     },
     {
      "label": "Neutral-site adjustment",
@@ -17032,16 +17032,16 @@
    "away": "Oral Roberts",
    "neutral": false,
    "venue": "Simmons Bank Arena",
-   "spread_home": null,
-   "book": null,
+   "spread_home": -23.0,
+   "book": "Odds feed (2 books)",
    "proj_spread_home": -20.0,
    "pick": "Arkansas",
-   "pick_line": "Arkansas -20.0",
-   "edge": 0.74,
+   "pick_line": "Arkansas -23.0",
+   "edge": 0.64,
    "tier": "lean",
    "stake": 0,
    "tempo_flag": false,
-   "line_status": "projected",
+   "line_status": "posted",
    "model": "established",
    "games_played": [
     6,
@@ -17237,7 +17237,7 @@
    "terms": [
     {
      "label": "Underdog / favorite adjustment",
-     "pts": -0.52
+     "pts": -0.62
     },
     {
      "label": "Neutral-site adjustment",
@@ -17256,16 +17256,16 @@
    "away": "Wofford",
    "neutral": false,
    "venue": "Hawkins Arena",
-   "spread_home": null,
-   "book": null,
+   "spread_home": -5.5,
+   "book": "Odds feed (2 books)",
    "proj_spread_home": -7.0,
    "pick": "Mercer",
-   "pick_line": "Mercer -7.0",
-   "edge": 0.07,
+   "pick_line": "Mercer -5.5",
+   "edge": 0.12,
    "tier": "lean",
    "stake": 0,
    "tempo_flag": false,
-   "line_status": "projected",
+   "line_status": "posted",
    "model": "established",
    "games_played": [
     8,
@@ -17461,7 +17461,7 @@
    "terms": [
     {
      "label": "Underdog / favorite adjustment",
-     "pts": -0.09
+     "pts": -0.04
     },
     {
      "label": "Neutral-site adjustment",
@@ -17928,16 +17928,16 @@
    "away": "Northwestern",
    "neutral": true,
    "venue": "Delta Center",
-   "spread_home": null,
-   "book": null,
+   "spread_home": -15.0,
+   "book": "Odds feed (2 books)",
    "proj_spread_home": -8.5,
    "pick": "BYU",
-   "pick_line": "BYU -8.5",
-   "edge": 0.58,
+   "pick_line": "BYU -15.0",
+   "edge": 0.36,
    "tier": "lean",
    "stake": 0,
    "tempo_flag": true,
-   "line_status": "projected",
+   "line_status": "posted",
    "model": "established",
    "games_played": [
     9,
@@ -18133,7 +18133,7 @@
    "terms": [
     {
      "label": "Underdog / favorite adjustment",
-     "pts": -0.14
+     "pts": -0.35
     },
     {
      "label": "Neutral-site adjustment",
@@ -22183,7 +22183,7 @@
    "home": "Tennessee State",
    "away": "Florida A&M",
    "neutral": true,
-   "venue": "Gentry Center",
+   "venue": "Entertainment & Sports Arena",
    "spread_home": null,
    "book": null,
    "proj_spread_home": -10.0,
@@ -25538,230 +25538,6 @@
    ]
   },
   {
-   "gameId": 373069,
-   "date": "2026-12-06T01:00:00.000Z",
-   "home": "Grand Canyon",
-   "away": "Santa Clara",
-   "neutral": false,
-   "venue": "Global Credit Union Arena",
-   "spread_home": null,
-   "book": null,
-   "proj_spread_home": -6.5,
-   "pick": "Grand Canyon",
-   "pick_line": "Grand Canyon -6.5",
-   "edge": 0.68,
-   "tier": "lean",
-   "stake": 0,
-   "tempo_flag": false,
-   "line_status": "projected",
-   "model": "established",
-   "games_played": [
-    10,
-    8
-   ],
-   "reasons": [
-    {
-     "text": "Santa Clara allows more assisted looks",
-     "pts": 0.6
-    },
-    {
-     "text": "Santa Clara gives up more transition",
-     "pts": 0.4
-    },
-    {
-     "text": "Grand Canyon scores more in the paint",
-     "pts": 0.3
-    }
-   ],
-   "traits": [
-    {
-     "key": "pace",
-     "label": "Tempo (possessions per game)",
-     "group": "Tempo",
-     "kind": "num",
-     "away": 74.6,
-     "home": 74.2,
-     "pts": 0.02
-    },
-    {
-     "key": "o_3par",
-     "label": "3-point attempt rate",
-     "group": "Offense",
-     "kind": "pct",
-     "away": 45.0,
-     "home": 40.5,
-     "pts": -0.21
-    },
-    {
-     "key": "o_ftr",
-     "label": "Free-throw rate (FTA/FGA)",
-     "group": "Offense",
-     "kind": "pct",
-     "away": 31.7,
-     "home": 44.7,
-     "pts": 0.17
-    },
-    {
-     "key": "o_tov",
-     "label": "Turnover rate",
-     "group": "Offense",
-     "kind": "pct",
-     "away": 18.2,
-     "home": 14.9,
-     "pts": 0.2
-    },
-    {
-     "key": "o_orb",
-     "label": "Offensive rebound %",
-     "group": "Offense",
-     "kind": "pct",
-     "away": 35.5,
-     "home": 31.3,
-     "pts": -0.27
-    },
-    {
-     "key": "o_paint",
-     "label": "Paint share of points",
-     "group": "Offense",
-     "kind": "pct",
-     "away": 42.1,
-     "home": 48.3,
-     "pts": 0.3
-    },
-    {
-     "key": "o_fb",
-     "label": "Transition share of points",
-     "group": "Offense",
-     "kind": "pct",
-     "away": 16.8,
-     "home": 14.3,
-     "pts": -0.09
-    },
-    {
-     "key": "o_ast",
-     "label": "Assist rate (assisted FGM)",
-     "group": "Offense",
-     "kind": "pct",
-     "away": 58.7,
-     "home": 60.6,
-     "pts": 0.06
-    },
-    {
-     "key": "o_efg",
-     "label": "eFG% (shooting results)",
-     "group": "Offense",
-     "kind": "pct",
-     "away": 53.2,
-     "home": 54.2,
-     "pts": -0.05
-    },
-    {
-     "key": "d_3par",
-     "label": "Opp. 3-point attempt rate allowed",
-     "group": "Defense",
-     "kind": "pct",
-     "away": 41.5,
-     "home": 37.3,
-     "pts": 0.14
-    },
-    {
-     "key": "d_ftr",
-     "label": "Opp. free-throw rate allowed",
-     "group": "Defense",
-     "kind": "pct",
-     "away": 43.6,
-     "home": 43.7,
-     "pts": -0.0
-    },
-    {
-     "key": "d_tov",
-     "label": "Turnovers forced (per poss.)",
-     "group": "Defense",
-     "kind": "pct",
-     "away": 18.4,
-     "home": 18.5,
-     "pts": 0.01
-    },
-    {
-     "key": "d_orb",
-     "label": "Opp. offensive rebound % allowed",
-     "group": "Defense",
-     "kind": "pct",
-     "away": 28.3,
-     "home": 26.3,
-     "pts": 0.08
-    },
-    {
-     "key": "d_paint",
-     "label": "Opp. paint share allowed",
-     "group": "Defense",
-     "kind": "pct",
-     "away": 43.0,
-     "home": 46.3,
-     "pts": -0.26
-    },
-    {
-     "key": "d_fb",
-     "label": "Opp. transition share allowed",
-     "group": "Defense",
-     "kind": "pct",
-     "away": 17.2,
-     "home": 11.1,
-     "pts": 0.4
-    },
-    {
-     "key": "d_ast",
-     "label": "Opp. assist rate allowed",
-     "group": "Defense",
-     "kind": "pct",
-     "away": 58.2,
-     "home": 42.0,
-     "pts": 0.6
-    },
-    {
-     "key": "d_efg",
-     "label": "Opp. eFG% allowed (shooting results)",
-     "group": "Defense",
-     "kind": "pct",
-     "away": 50.6,
-     "home": 48.3,
-     "pts": -0.15
-    },
-    {
-     "key": "d_blk",
-     "label": "Block rate (per opp. 2PA)",
-     "group": "Defense",
-     "kind": "pct",
-     "away": 11.9,
-     "home": 10.6,
-     "pts": -0.1
-    },
-    {
-     "key": "d_stl",
-     "label": "Steal rate (per poss.)",
-     "group": "Defense",
-     "kind": "pct",
-     "away": 11.0,
-     "home": 9.2,
-     "pts": -0.04
-    }
-   ],
-   "terms": [
-    {
-     "label": "Underdog / favorite adjustment",
-     "pts": -0.07
-    },
-    {
-     "label": "Neutral-site adjustment",
-     "pts": -0.03
-    },
-    {
-     "label": "Baseline (home/away)",
-     "pts": -0.04
-    }
-   ]
-  },
-  {
    "gameId": 373061,
    "date": "2026-12-06T01:00:00.000Z",
    "home": "Cincinnati",
@@ -25974,6 +25750,230 @@
     {
      "label": "Underdog / favorite adjustment",
      "pts": -0.14
+    },
+    {
+     "label": "Neutral-site adjustment",
+     "pts": -0.03
+    },
+    {
+     "label": "Baseline (home/away)",
+     "pts": -0.04
+    }
+   ]
+  },
+  {
+   "gameId": 373069,
+   "date": "2026-12-06T01:00:00.000Z",
+   "home": "Grand Canyon",
+   "away": "Santa Clara",
+   "neutral": false,
+   "venue": "Global Credit Union Arena",
+   "spread_home": null,
+   "book": null,
+   "proj_spread_home": -6.5,
+   "pick": "Grand Canyon",
+   "pick_line": "Grand Canyon -6.5",
+   "edge": 0.68,
+   "tier": "lean",
+   "stake": 0,
+   "tempo_flag": false,
+   "line_status": "projected",
+   "model": "established",
+   "games_played": [
+    10,
+    8
+   ],
+   "reasons": [
+    {
+     "text": "Santa Clara allows more assisted looks",
+     "pts": 0.6
+    },
+    {
+     "text": "Santa Clara gives up more transition",
+     "pts": 0.4
+    },
+    {
+     "text": "Grand Canyon scores more in the paint",
+     "pts": 0.3
+    }
+   ],
+   "traits": [
+    {
+     "key": "pace",
+     "label": "Tempo (possessions per game)",
+     "group": "Tempo",
+     "kind": "num",
+     "away": 74.6,
+     "home": 74.2,
+     "pts": 0.02
+    },
+    {
+     "key": "o_3par",
+     "label": "3-point attempt rate",
+     "group": "Offense",
+     "kind": "pct",
+     "away": 45.0,
+     "home": 40.5,
+     "pts": -0.21
+    },
+    {
+     "key": "o_ftr",
+     "label": "Free-throw rate (FTA/FGA)",
+     "group": "Offense",
+     "kind": "pct",
+     "away": 31.7,
+     "home": 44.7,
+     "pts": 0.17
+    },
+    {
+     "key": "o_tov",
+     "label": "Turnover rate",
+     "group": "Offense",
+     "kind": "pct",
+     "away": 18.2,
+     "home": 14.9,
+     "pts": 0.2
+    },
+    {
+     "key": "o_orb",
+     "label": "Offensive rebound %",
+     "group": "Offense",
+     "kind": "pct",
+     "away": 35.5,
+     "home": 31.3,
+     "pts": -0.27
+    },
+    {
+     "key": "o_paint",
+     "label": "Paint share of points",
+     "group": "Offense",
+     "kind": "pct",
+     "away": 42.1,
+     "home": 48.3,
+     "pts": 0.3
+    },
+    {
+     "key": "o_fb",
+     "label": "Transition share of points",
+     "group": "Offense",
+     "kind": "pct",
+     "away": 16.8,
+     "home": 14.3,
+     "pts": -0.09
+    },
+    {
+     "key": "o_ast",
+     "label": "Assist rate (assisted FGM)",
+     "group": "Offense",
+     "kind": "pct",
+     "away": 58.7,
+     "home": 60.6,
+     "pts": 0.06
+    },
+    {
+     "key": "o_efg",
+     "label": "eFG% (shooting results)",
+     "group": "Offense",
+     "kind": "pct",
+     "away": 53.2,
+     "home": 54.2,
+     "pts": -0.05
+    },
+    {
+     "key": "d_3par",
+     "label": "Opp. 3-point attempt rate allowed",
+     "group": "Defense",
+     "kind": "pct",
+     "away": 41.5,
+     "home": 37.3,
+     "pts": 0.14
+    },
+    {
+     "key": "d_ftr",
+     "label": "Opp. free-throw rate allowed",
+     "group": "Defense",
+     "kind": "pct",
+     "away": 43.6,
+     "home": 43.7,
+     "pts": -0.0
+    },
+    {
+     "key": "d_tov",
+     "label": "Turnovers forced (per poss.)",
+     "group": "Defense",
+     "kind": "pct",
+     "away": 18.4,
+     "home": 18.5,
+     "pts": 0.01
+    },
+    {
+     "key": "d_orb",
+     "label": "Opp. offensive rebound % allowed",
+     "group": "Defense",
+     "kind": "pct",
+     "away": 28.3,
+     "home": 26.3,
+     "pts": 0.08
+    },
+    {
+     "key": "d_paint",
+     "label": "Opp. paint share allowed",
+     "group": "Defense",
+     "kind": "pct",
+     "away": 43.0,
+     "home": 46.3,
+     "pts": -0.26
+    },
+    {
+     "key": "d_fb",
+     "label": "Opp. transition share allowed",
+     "group": "Defense",
+     "kind": "pct",
+     "away": 17.2,
+     "home": 11.1,
+     "pts": 0.4
+    },
+    {
+     "key": "d_ast",
+     "label": "Opp. assist rate allowed",
+     "group": "Defense",
+     "kind": "pct",
+     "away": 58.2,
+     "home": 42.0,
+     "pts": 0.6
+    },
+    {
+     "key": "d_efg",
+     "label": "Opp. eFG% allowed (shooting results)",
+     "group": "Defense",
+     "kind": "pct",
+     "away": 50.6,
+     "home": 48.3,
+     "pts": -0.15
+    },
+    {
+     "key": "d_blk",
+     "label": "Block rate (per opp. 2PA)",
+     "group": "Defense",
+     "kind": "pct",
+     "away": 11.9,
+     "home": 10.6,
+     "pts": -0.1
+    },
+    {
+     "key": "d_stl",
+     "label": "Steal rate (per poss.)",
+     "group": "Defense",
+     "kind": "pct",
+     "away": 11.0,
+     "home": 9.2,
+     "pts": -0.04
+    }
+   ],
+   "terms": [
+    {
+     "label": "Underdog / favorite adjustment",
+     "pts": -0.07
     },
     {
      "label": "Neutral-site adjustment",
