@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-02T11:41:16.937824+00:00",
-  "ourladsUpdatedAt": "2026-12-02T11:41:16.937824+00:00",
+  "generatedAt": "2026-12-04T21:19:23.884641+00:00",
+  "ourladsUpdatedAt": "2026-12-04T21:19:23.884641+00:00",
   "cfbdUpdatedAt": "2026-12-02T11:41:16.937824+00:00",
   "cfb27UpdatedAt": "2026-12-02T16:10:11.467561+00:00",
   "draftRankUpdatedAt": "2026-12-02T11:39:18.567212+00:00",
@@ -1836,10 +1836,14 @@
       "hsStateRank": null,
       "pffGrade": null,
       "draftRank": null,
-      "transferLookedUp": null,
-      "recruitLookedUp": true,
+      "pffPositionRank": null,
+      "pffPositionTotal": null,
+      "pffPositionLabel": null,
+      "pffTied": null,
       "cfb27Rating": null,
-      "cfb27Dev": null
+      "cfb27Dev": null,
+      "transferLookedUp": null,
+      "recruitLookedUp": true
     }
   ]
 }
