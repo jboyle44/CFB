@@ -17,9 +17,26 @@ def cbbd(path, **p):
                   {"Authorization": f"Bearer {os.environ['CFBD_API_KEY']}", "Accept": "application/json"})
     print(path, p, len(data)); return data
 
+def team_box_chunked():
+    """The API caps each response at 3000 rows (~1500 games), so pull box scores a week at a time."""
+    rows, seen, s, end = [], set(), start, today + dt.timedelta(days=1)
+    while True:   # windows overlap by one day (dedup below) in case endDateRange is exclusive
+        e = min(s + dt.timedelta(days=7), end)
+        chunk = cbbd("/games/teams", season=SEASON, startDateRange=s.isoformat(), endDateRange=e.isoformat())
+        if len(chunk) >= 3000:
+            raise SystemExit(f"team_box chunk {s}..{e} hit the 3000-row cap; shrink the window")
+        for r in chunk:
+            k = (r["gameId"], r["teamId"])
+            if k not in seen:
+                seen.add(k); rows.append(r)
+        if e >= end:
+            break
+        s = e
+    print("team_box total", len(rows)); return rows
+
 out = {
     "fetched_at": dt.datetime.utcnow().isoformat() + "Z",
-    "team_box": cbbd("/games/teams", season=SEASON, startDateRange=start.isoformat(), endDateRange=(today + dt.timedelta(days=1)).isoformat()),
+    "team_box": team_box_chunked(),
     "schedule": cbbd("/games", season=SEASON, startDateRange=today.isoformat(), endDateRange=ahead.isoformat()),
     "lines": cbbd("/lines", season=SEASON, startDateRange=today.isoformat(), endDateRange=ahead.isoformat()),
 }
