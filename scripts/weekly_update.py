@@ -158,6 +158,26 @@ def main():
         return
     print(f"Latest ranking: {source} poll, week {week}, {len(ranks)} ranked teams")
 
+    # On-demand projection: BRR on the latest results BEFORE the next
+    # ranking exists (e.g. Selection Sunday morning). Only a push of
+    # .github/triggers/brr whose first word is "projection" does this;
+    # scheduled runs never project. Ranks stay the latest ranking's, so
+    # diff reads as "how BRR would reorder last week's ranking". Saved
+    # as its own snapshot for the next week; the real poll later gets
+    # its own snapshot and does not overwrite it.
+    projection = False
+    if os.environ.get("GITHUB_EVENT_NAME") == "push":
+        try:
+            with open(".github/triggers/brr") as tf:
+                projection = tf.read().split()[:1] == ["projection"]
+        except FileNotFoundError:
+            pass
+    if projection:
+        base_source, base_week = source, week
+        source, week = "projection", week + 1
+        print(f"PROJECTION: scoring current results against {base_source} week {base_week} ranks, "
+              f"saved as week {week} projection")
+
     sp_ratings = fetch_sp_ratings(year)
     conferences = fetch_records(year)
     games = fetch_games(year)
@@ -196,7 +216,7 @@ def main():
                      for h in json.load(f)}.get((year, week, source))
     except FileNotFoundError:
         prior = None
-    if prior:
+    if prior and not projection:
         prior_gp = {r["team"]: r["w"] + r["l"] for r in prior["rows"]}
         advanced = [r["team"] for r in rows
                     if r["team"] in prior_gp and r["w"] + r["l"] > prior_gp[r["team"]]]
@@ -253,7 +273,8 @@ def main():
         "rows": rows,
     }
     all_history = list(history_by_key.values())
-    all_history.sort(key=lambda h: (h["year"], h["week"], h.get("rankSource") == "committee"))
+    SOURCE_ORDER = {"AP": 0, "projection": 1, "committee": 2}
+    all_history.sort(key=lambda h: (h["year"], h["week"], SOURCE_ORDER.get(h.get("rankSource"), 0)))
 
     with open(HISTORY_FILE, "w") as f:
         json.dump(all_history, f, separators=(",", ":"))

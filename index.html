@@ -441,7 +441,7 @@ function renderStatus(generatedAt){
   const latestYear = years[0];
   const latestRows = DATA.filter(d => d.year === latestYear);
   const source = latestRows[0] && latestRows[0].rankSource;
-  const sourceLabel = source === 'committee' ? 'CFP Committee Rankings' : source === 'AP' ? 'AP Poll' : null;
+  const sourceLabel = SOURCE_LABELS[source] || null;
 
   const parts = [`${latestRows.length} teams tracked · ${latestYear} season`, 'refreshes Sun ~5pm ET & Tue ~9pm ET'];
   const ts = fmtTimestamp(generatedAt);
@@ -459,6 +459,9 @@ const searchBox = document.getElementById("searchBox");
 const tbody = document.getElementById("tbody");
 const emptyState = document.getElementById("emptyState");
 
+const SOURCE_LABELS = { committee: 'CFP Committee Rankings', AP: 'AP Poll', projection: 'BRR projection vs. last committee ranking' };
+const SOURCE_SHORT = { committee: 'Committee', AP: 'AP', projection: 'BRR Projection' };
+const SOURCE_ORDER = { AP: 0, projection: 1, committee: 2 };
 function snapKey(h){ return `${h.week}|${h.rankSource || 'AP'}`; }
 function findSnapshot(){ return HISTORY.find(h => h.year === state.year && snapKey(h) === state.week); }
 
@@ -468,11 +471,11 @@ function populateWeekOptions(){
   // committee (Tuesday) version. Newest week first, committee above AP.
   const snaps = HISTORY
     .filter(h => h.year === state.year)
-    .sort((a,b) => b.week - a.week || (b.rankSource === 'committee') - (a.rankSource === 'committee'));
+    .sort((a,b) => b.week - a.week || (SOURCE_ORDER[b.rankSource] || 0) - (SOURCE_ORDER[a.rankSource] || 0));
   snaps.forEach(h => {
     const opt = document.createElement("option");
     opt.value = snapKey(h);
-    opt.textContent = `Week ${h.week} · ${h.rankSource === 'committee' ? 'Committee' : 'AP'}`;
+    opt.textContent = `Week ${h.week} · ${SOURCE_SHORT[h.rankSource] || 'AP'}`;
     weekSelect.appendChild(opt);
   });
   weekSelect.value = "latest";
@@ -543,8 +546,7 @@ function render(){
   if(state.week !== "latest" && statusText){
     const snapshot = findSnapshot();
     const capturedTs = snapshot ? fmtTimestamp(snapshot.capturedAt) : null;
-    const sourceLabel = snapshot && snapshot.rankSource === 'committee' ? 'CFP Committee Rankings'
-                       : snapshot && snapshot.rankSource === 'AP' ? 'AP Poll' : null;
+    const sourceLabel = snapshot ? (SOURCE_LABELS[snapshot.rankSource] || null) : null;
     const parts = [`Viewing archived Week ${snapshot ? snapshot.week : ''}, ${state.year} snapshot`];
     if(capturedTs) parts.push(`captured ${capturedTs}`);
     if(sourceLabel) parts.push(`using ${sourceLabel}`);
