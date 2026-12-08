@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-04T21:26:00.846376+00:00",
-  "ourladsUpdatedAt": "2026-12-04T21:26:00.846376+00:00",
+  "generatedAt": "2026-12-08T23:52:37.497605+00:00",
+  "ourladsUpdatedAt": "2026-12-08T23:52:37.497605+00:00",
   "madden27UpdatedAt": "2026-12-02T16:09:50.998389+00:00",
   "pffUpdatedAt": "2026-09-03T03:39:31.345612+00:00",
   "team": "Chicago Bears",
@@ -24,22 +24,6 @@
       "pffTied": false
     },
     {
-      "position": "LWR",
-      "player": "Jahdae Walker",
-      "jersey": "9",
-      "code": "CF25",
-      "isAcquired": false,
-      "isReserve": false,
-      "reserveStatus": null,
-      "pffGrade": 67.3,
-      "madden27Rating": 69,
-      "madden27Dev": "Normal",
-      "pffPositionRank": null,
-      "pffPositionTotal": null,
-      "pffPositionLabel": "WR",
-      "pffTied": false
-    },
-    {
       "position": "RWR",
       "player": "Luther Burden III",
       "jersey": "10",
@@ -50,6 +34,22 @@
       "pffGrade": null,
       "madden27Rating": 84,
       "madden27Dev": "Star",
+      "pffPositionRank": null,
+      "pffPositionTotal": null,
+      "pffPositionLabel": null,
+      "pffTied": null
+    },
+    {
+      "position": "RWR",
+      "player": "Zavion Thomas",
+      "jersey": "13",
+      "code": "26/3",
+      "isAcquired": false,
+      "isReserve": false,
+      "reserveStatus": null,
+      "pffGrade": null,
+      "madden27Rating": 72,
+      "madden27Dev": "Normal",
       "pffPositionRank": null,
       "pffPositionTotal": null,
       "pffPositionLabel": null,
@@ -73,19 +73,19 @@
     },
     {
       "position": "SWR",
-      "player": "Zavion Thomas",
-      "jersey": "13",
-      "code": "26/3",
+      "player": "Jahdae Walker",
+      "jersey": "9",
+      "code": "CF25",
       "isAcquired": false,
       "isReserve": false,
       "reserveStatus": null,
-      "pffGrade": null,
-      "madden27Rating": 72,
+      "pffGrade": 67.3,
+      "madden27Rating": 69,
       "madden27Dev": "Normal",
       "pffPositionRank": null,
       "pffPositionTotal": null,
-      "pffPositionLabel": null,
-      "pffTied": null
+      "pffPositionLabel": "WR",
+      "pffTied": false
     },
     {
       "position": "LT",
@@ -361,6 +361,22 @@
     },
     {
       "position": "RB",
+      "player": "Salvon Ahmed",
+      "jersey": "36",
+      "code": "U/Ind",
+      "isAcquired": true,
+      "isReserve": false,
+      "reserveStatus": null,
+      "pffGrade": null,
+      "madden27Rating": null,
+      "madden27Dev": null,
+      "pffPositionRank": null,
+      "pffPositionTotal": null,
+      "pffPositionLabel": null,
+      "pffTied": null
+    },
+    {
+      "position": "RB",
       "player": "Roschon Johnson",
       "jersey": "23",
       "code": "23/4",
@@ -374,18 +390,6 @@
       "pffPositionTotal": null,
       "pffPositionLabel": "HB",
       "pffTied": false
-    },
-    {
-      "position": "RB",
-      "player": "Salvon Ahmed",
-      "jersey": "36",
-      "code": "U/Ind",
-      "isAcquired": true,
-      "isReserve": false,
-      "reserveStatus": null,
-      "pffGrade": null,
-      "madden27Rating": null,
-      "madden27Dev": null
     },
     {
       "position": "LDE",
@@ -933,6 +937,22 @@
     },
     {
       "position": "KR",
+      "player": "Roschon Johnson",
+      "jersey": "23",
+      "code": "23/4",
+      "isAcquired": false,
+      "isReserve": false,
+      "reserveStatus": null,
+      "pffGrade": 68.9,
+      "madden27Rating": 72,
+      "madden27Dev": "Normal",
+      "pffPositionRank": null,
+      "pffPositionTotal": null,
+      "pffPositionLabel": "HB",
+      "pffTied": false
+    },
+    {
+      "position": "KR",
       "player": "Josh Blackwell",
       "jersey": "39",
       "code": "W/Phi",
@@ -1149,7 +1169,11 @@
       "reserveStatus": "PS/IR",
       "pffGrade": null,
       "madden27Rating": null,
-      "madden27Dev": null
+      "madden27Dev": null,
+      "pffPositionRank": null,
+      "pffPositionTotal": null,
+      "pffPositionLabel": null,
+      "pffTied": null
     },
     {
       "position": "TE",

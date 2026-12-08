@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-04T21:26:28.683701+00:00",
-  "ourladsUpdatedAt": "2026-12-04T21:26:28.683701+00:00",
+  "generatedAt": "2026-12-08T23:53:06.262753+00:00",
+  "ourladsUpdatedAt": "2026-12-08T23:53:06.262753+00:00",
   "madden27UpdatedAt": "2026-12-02T16:09:50.997075+00:00",
   "pffUpdatedAt": "2026-09-03T03:39:31.345612+00:00",
   "team": "Carolina Panthers",
@@ -361,19 +361,15 @@
     },
     {
       "position": "RB",
-      "player": "Trevor Etienne",
-      "jersey": "23",
-      "code": "25/4",
+      "player": "Jonathon Brooks",
+      "jersey": "25",
+      "code": "24/2",
       "isAcquired": false,
       "isReserve": false,
       "reserveStatus": null,
-      "pffGrade": 69.7,
-      "madden27Rating": 71,
-      "madden27Dev": "Normal",
-      "pffPositionRank": null,
-      "pffPositionTotal": null,
-      "pffPositionLabel": "HB",
-      "pffTied": false
+      "pffGrade": null,
+      "madden27Rating": null,
+      "madden27Dev": null
     },
     {
       "position": "RB",
@@ -441,22 +437,6 @@
     },
     {
       "position": "NT",
-      "player": "Bobby Brown III",
-      "jersey": "97",
-      "code": "U/LAR",
-      "isAcquired": true,
-      "isReserve": false,
-      "reserveStatus": null,
-      "pffGrade": 54.2,
-      "madden27Rating": 74,
-      "madden27Dev": "Normal",
-      "pffPositionRank": 83,
-      "pffPositionTotal": 146,
-      "pffPositionLabel": "DI",
-      "pffTied": false
-    },
-    {
-      "position": "NT",
       "player": "Lee Hunter",
       "jersey": "92",
       "code": "26/2",
@@ -470,6 +450,22 @@
       "pffPositionTotal": null,
       "pffPositionLabel": null,
       "pffTied": null
+    },
+    {
+      "position": "NT",
+      "player": "Bobby Brown III",
+      "jersey": "97",
+      "code": "U/LAR",
+      "isAcquired": true,
+      "isReserve": false,
+      "reserveStatus": null,
+      "pffGrade": 54.2,
+      "madden27Rating": 74,
+      "madden27Dev": "Normal",
+      "pffPositionRank": 83,
+      "pffPositionTotal": 146,
+      "pffPositionLabel": "DI",
+      "pffTied": false
     },
     {
       "position": "RDE",
@@ -553,22 +549,6 @@
     },
     {
       "position": "LILB",
-      "player": "Bobby Okereke",
-      "jersey": "58",
-      "code": "CC/NYG",
-      "isAcquired": true,
-      "isReserve": false,
-      "reserveStatus": null,
-      "pffGrade": 56.7,
-      "madden27Rating": 82,
-      "madden27Dev": "Normal",
-      "pffPositionRank": 58,
-      "pffPositionTotal": 94,
-      "pffPositionLabel": "LB",
-      "pffTied": false
-    },
-    {
-      "position": "LILB",
       "player": "Tyrel Dodson",
       "jersey": "33",
       "code": "SF26",
@@ -582,6 +562,22 @@
       "pffPositionTotal": null,
       "pffPositionLabel": null,
       "pffTied": null
+    },
+    {
+      "position": "LILB",
+      "player": "Bobby Okereke",
+      "jersey": "58",
+      "code": "CC/NYG",
+      "isAcquired": true,
+      "isReserve": false,
+      "reserveStatus": null,
+      "pffGrade": 56.7,
+      "madden27Rating": 82,
+      "madden27Dev": "Normal",
+      "pffPositionRank": 58,
+      "pffPositionTotal": 94,
+      "pffPositionLabel": "LB",
+      "pffTied": false
     },
     {
       "position": "LILB",
@@ -697,6 +693,22 @@
     },
     {
       "position": "SS",
+      "player": "Tre'von Moehrig",
+      "jersey": "7",
+      "code": "U/LV",
+      "isAcquired": true,
+      "isReserve": false,
+      "reserveStatus": null,
+      "pffGrade": 64.3,
+      "madden27Rating": 82,
+      "madden27Dev": "Star",
+      "pffPositionRank": 53,
+      "pffPositionTotal": 107,
+      "pffPositionLabel": "S",
+      "pffTied": true
+    },
+    {
+      "position": "SS",
       "player": "Nick Scott",
       "jersey": "21",
       "code": "CC/Cin",
@@ -710,22 +722,6 @@
       "pffPositionTotal": 107,
       "pffPositionLabel": "S",
       "pffTied": false
-    },
-    {
-      "position": "SS",
-      "player": "Isaiah Simmons",
-      "jersey": "27",
-      "code": "S^",
-      "isAcquired": false,
-      "isReserve": false,
-      "reserveStatus": null,
-      "pffGrade": null,
-      "madden27Rating": 72,
-      "madden27Dev": "Normal",
-      "pffPositionRank": null,
-      "pffPositionTotal": null,
-      "pffPositionLabel": null,
-      "pffTied": null
     },
     {
       "position": "FS",
@@ -790,22 +786,6 @@
       "pffPositionTotal": null,
       "pffPositionLabel": null,
       "pffTied": null
-    },
-    {
-      "position": "NB",
-      "player": "Tre'von Moehrig",
-      "jersey": "7",
-      "code": "U/LV",
-      "isAcquired": true,
-      "isReserve": false,
-      "reserveStatus": null,
-      "pffGrade": 64.3,
-      "madden27Rating": 82,
-      "madden27Dev": "Star",
-      "pffPositionRank": 53,
-      "pffPositionTotal": 107,
-      "pffPositionLabel": "S",
-      "pffTied": true
     },
     {
       "position": "NB",
@@ -918,6 +898,22 @@
       "pffPositionTotal": null,
       "pffPositionLabel": "HB",
       "pffTied": false
+    },
+    {
+      "position": "PR",
+      "player": "Jalen Coker",
+      "jersey": "18",
+      "code": "CF24",
+      "isAcquired": false,
+      "isReserve": false,
+      "reserveStatus": null,
+      "pffGrade": 72.5,
+      "madden27Rating": 78,
+      "madden27Dev": "Normal",
+      "pffPositionRank": 37,
+      "pffPositionTotal": 143,
+      "pffPositionLabel": "WR",
+      "pffTied": true
     },
     {
       "position": "KR",

@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-04T21:25:39.418993+00:00",
-  "ourladsUpdatedAt": "2026-12-04T21:25:39.418993+00:00",
+  "generatedAt": "2026-12-08T23:52:15.422598+00:00",
+  "ourladsUpdatedAt": "2026-12-08T23:52:15.422598+00:00",
   "madden27UpdatedAt": "2026-12-02T16:09:51.025347+00:00",
   "pffUpdatedAt": "2026-09-03T03:39:31.345612+00:00",
   "team": "Philadelphia Eagles",
@@ -265,19 +265,19 @@
     },
     {
       "position": "TE",
-      "player": "Zach Ertz",
-      "jersey": "86",
-      "code": "U/Was",
-      "isAcquired": true,
+      "player": "Grant Calcaterra",
+      "jersey": "81",
+      "code": "22/6",
+      "isAcquired": false,
       "isReserve": false,
       "reserveStatus": null,
-      "pffGrade": null,
-      "madden27Rating": 74,
+      "pffGrade": 49.8,
+      "madden27Rating": 69,
       "madden27Dev": "Normal",
       "pffPositionRank": null,
       "pffPositionTotal": null,
-      "pffPositionLabel": null,
-      "pffTied": null
+      "pffPositionLabel": "TE",
+      "pffTied": false
     },
     {
       "position": "TE",
@@ -297,19 +297,19 @@
     },
     {
       "position": "TE",
-      "player": "Grant Calcaterra",
-      "jersey": "81",
-      "code": "22/6",
-      "isAcquired": false,
+      "player": "Zach Ertz",
+      "jersey": "86",
+      "code": "U/Was",
+      "isAcquired": true,
       "isReserve": false,
       "reserveStatus": null,
-      "pffGrade": 49.8,
-      "madden27Rating": 69,
+      "pffGrade": null,
+      "madden27Rating": 74,
       "madden27Dev": "Normal",
       "pffPositionRank": null,
       "pffPositionTotal": null,
-      "pffPositionLabel": "TE",
-      "pffTied": false
+      "pffPositionLabel": null,
+      "pffTied": null
     },
     {
       "position": "QB",
@@ -689,7 +689,11 @@
       "reserveStatus": null,
       "pffGrade": null,
       "madden27Rating": null,
-      "madden27Dev": null
+      "madden27Dev": null,
+      "pffPositionRank": null,
+      "pffPositionTotal": null,
+      "pffPositionLabel": null,
+      "pffTied": null
     },
     {
       "position": "FS",

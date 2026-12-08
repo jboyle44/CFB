@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-04T21:25:45.905407+00:00",
-  "ourladsUpdatedAt": "2026-12-04T21:25:45.905407+00:00",
+  "generatedAt": "2026-12-08T23:52:22.040554+00:00",
+  "ourladsUpdatedAt": "2026-12-08T23:52:22.040554+00:00",
   "madden27UpdatedAt": "2026-12-02T16:09:51.017606+00:00",
   "pffUpdatedAt": "2026-09-03T03:39:31.345612+00:00",
   "team": "Miami Dolphins",
@@ -97,7 +97,11 @@
       "reserveStatus": null,
       "pffGrade": null,
       "madden27Rating": null,
-      "madden27Dev": null
+      "madden27Dev": null,
+      "pffPositionRank": null,
+      "pffPositionTotal": null,
+      "pffPositionLabel": null,
+      "pffTied": null
     },
     {
       "position": "LT",
@@ -117,18 +121,18 @@
     },
     {
       "position": "LT",
-      "player": "Chukwuebuka Godrick",
-      "jersey": "79",
-      "code": "W/KC",
+      "player": "Caedan Wallace",
+      "jersey": "77",
+      "code": "T/NE",
       "isAcquired": true,
       "isReserve": false,
       "reserveStatus": null,
-      "pffGrade": 58.0,
-      "madden27Rating": 67,
+      "pffGrade": 72.9,
+      "madden27Rating": 68,
       "madden27Dev": "Normal",
       "pffPositionRank": null,
       "pffPositionTotal": null,
-      "pffPositionLabel": "T",
+      "pffPositionLabel": "G",
       "pffTied": false
     },
     {
@@ -245,18 +249,18 @@
     },
     {
       "position": "RT",
-      "player": "Caedan Wallace",
-      "jersey": "77",
-      "code": "T/NE",
+      "player": "Chukwuebuka Godrick",
+      "jersey": "79",
+      "code": "W/KC",
       "isAcquired": true,
       "isReserve": false,
       "reserveStatus": null,
-      "pffGrade": 72.9,
-      "madden27Rating": 68,
+      "pffGrade": 58.0,
+      "madden27Rating": 67,
       "madden27Dev": "Normal",
       "pffPositionRank": null,
       "pffPositionTotal": null,
-      "pffPositionLabel": "G",
+      "pffPositionLabel": "T",
       "pffTied": false
     },
     {
@@ -820,6 +824,18 @@
       "pffTied": null
     },
     {
+      "position": "PK",
+      "player": "Daniel Carlson",
+      "jersey": "38",
+      "code": "SF26",
+      "isAcquired": false,
+      "isReserve": false,
+      "reserveStatus": null,
+      "pffGrade": null,
+      "madden27Rating": null,
+      "madden27Dev": null
+    },
+    {
       "position": "LS",
       "player": "Tucker Addington",
       "jersey": "46",
@@ -866,6 +882,18 @@
       "pffPositionTotal": null,
       "pffPositionLabel": null,
       "pffTied": null
+    },
+    {
+      "position": "KO",
+      "player": "Daniel Carlson",
+      "jersey": "38",
+      "code": "SF26",
+      "isAcquired": false,
+      "isReserve": false,
+      "reserveStatus": null,
+      "pffGrade": null,
+      "madden27Rating": null,
+      "madden27Dev": null
     },
     {
       "position": "PR",
@@ -946,22 +974,6 @@
       "pffPositionTotal": 94,
       "pffPositionLabel": "LB",
       "pffTied": true
-    },
-    {
-      "position": "QB",
-      "player": "Malik Willis",
-      "jersey": "2",
-      "code": "",
-      "isAcquired": false,
-      "isReserve": true,
-      "reserveStatus": "IR",
-      "pffGrade": 90.8,
-      "madden27Rating": 72,
-      "madden27Dev": "Normal",
-      "pffPositionRank": null,
-      "pffPositionTotal": null,
-      "pffPositionLabel": "QB",
-      "pffTied": false
     },
     {
       "position": "LB",
@@ -1090,6 +1102,22 @@
       "pffPositionTotal": null,
       "pffPositionLabel": null,
       "pffTied": null
+    },
+    {
+      "position": "QB",
+      "player": "Malik Willis",
+      "jersey": "2",
+      "code": "",
+      "isAcquired": false,
+      "isReserve": true,
+      "reserveStatus": "DFR",
+      "pffGrade": 90.8,
+      "madden27Rating": 72,
+      "madden27Dev": "Normal",
+      "pffPositionRank": null,
+      "pffPositionTotal": null,
+      "pffPositionLabel": "QB",
+      "pffTied": false
     }
   ]
 }

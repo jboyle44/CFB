@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-04T21:26:37.210740+00:00",
-  "ourladsUpdatedAt": "2026-12-04T21:26:37.210740+00:00",
+  "generatedAt": "2026-12-08T23:53:15.117779+00:00",
+  "ourladsUpdatedAt": "2026-12-08T23:53:15.117779+00:00",
   "madden27UpdatedAt": "2026-12-02T16:09:51.016234+00:00",
   "pffUpdatedAt": "2026-09-03T03:39:31.345612+00:00",
   "team": "Los Angeles Rams",
@@ -793,19 +793,15 @@
     },
     {
       "position": "PT",
-      "player": "Ethan Evans",
-      "jersey": "42",
-      "code": "23/7",
-      "isAcquired": false,
+      "player": "Bryce Baringer",
+      "jersey": "",
+      "code": "P/NYG",
+      "isAcquired": true,
       "isReserve": false,
       "reserveStatus": null,
-      "pffGrade": 67.9,
-      "madden27Rating": 80,
-      "madden27Dev": "Normal",
-      "pffPositionRank": 22,
-      "pffPositionTotal": 36,
-      "pffPositionLabel": "P",
-      "pffTied": false
+      "pffGrade": null,
+      "madden27Rating": null,
+      "madden27Dev": null
     },
     {
       "position": "PK",
@@ -857,19 +853,15 @@
     },
     {
       "position": "H",
-      "player": "Ethan Evans",
-      "jersey": "42",
-      "code": "23/7",
-      "isAcquired": false,
+      "player": "Bryce Baringer",
+      "jersey": "",
+      "code": "P/NYG",
+      "isAcquired": true,
       "isReserve": false,
       "reserveStatus": null,
-      "pffGrade": 67.9,
-      "madden27Rating": 80,
-      "madden27Dev": "Normal",
-      "pffPositionRank": 22,
-      "pffPositionTotal": 36,
-      "pffPositionLabel": "P",
-      "pffTied": false
+      "pffGrade": null,
+      "madden27Rating": null,
+      "madden27Dev": null
     },
     {
       "position": "KO",
@@ -984,6 +976,22 @@
       "pffTied": null
     },
     {
+      "position": "PT",
+      "player": "Ethan Evans",
+      "jersey": "42",
+      "code": "",
+      "isAcquired": false,
+      "isReserve": true,
+      "reserveStatus": "IR",
+      "pffGrade": 67.9,
+      "madden27Rating": 80,
+      "madden27Dev": "Normal",
+      "pffPositionRank": 22,
+      "pffPositionTotal": 36,
+      "pffPositionLabel": "P",
+      "pffTied": false
+    },
+    {
       "position": "TE",
       "player": "Davis Allen",
       "jersey": "87",
@@ -1075,6 +1083,22 @@
       "madden27Rating": 91,
       "madden27Dev": "Superstar",
       "pffPositionRank": 11,
+      "pffPositionTotal": 143,
+      "pffPositionLabel": "WR",
+      "pffTied": false
+    },
+    {
+      "position": "WR",
+      "player": "Puka Nacua",
+      "jersey": "12",
+      "code": "",
+      "isAcquired": false,
+      "isReserve": true,
+      "reserveStatus": "IR",
+      "pffGrade": 96.4,
+      "madden27Rating": 98,
+      "madden27Dev": "X-Factor",
+      "pffPositionRank": 1,
       "pffPositionTotal": 143,
       "pffPositionLabel": "WR",
       "pffTied": false
@@ -1190,22 +1214,6 @@
       "pffPositionTotal": null,
       "pffPositionLabel": null,
       "pffTied": null
-    },
-    {
-      "position": "WR",
-      "player": "Puka Nacua",
-      "jersey": "12",
-      "code": "",
-      "isAcquired": false,
-      "isReserve": true,
-      "reserveStatus": "SUS",
-      "pffGrade": 96.4,
-      "madden27Rating": 98,
-      "madden27Dev": "X-Factor",
-      "pffPositionRank": 1,
-      "pffPositionTotal": 143,
-      "pffPositionLabel": "WR",
-      "pffTied": false
     }
   ]
 }

@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-04T21:26:32.909802+00:00",
-  "ourladsUpdatedAt": "2026-12-04T21:26:32.909802+00:00",
+  "generatedAt": "2026-12-08T23:53:10.711966+00:00",
+  "ourladsUpdatedAt": "2026-12-08T23:53:10.711966+00:00",
   "madden27UpdatedAt": "2026-12-02T16:09:51.030701+00:00",
   "pffUpdatedAt": "2026-09-03T03:39:31.345612+00:00",
   "team": "Tampa Bay Buccaneers",
@@ -52,6 +52,22 @@
       "madden27Dev": "Star",
       "pffPositionRank": 63,
       "pffPositionTotal": 143,
+      "pffPositionLabel": "WR",
+      "pffTied": false
+    },
+    {
+      "position": "RWR",
+      "player": "Jalen McMillan",
+      "jersey": "11",
+      "code": "24/3",
+      "isAcquired": false,
+      "isReserve": false,
+      "reserveStatus": null,
+      "pffGrade": 66.3,
+      "madden27Rating": 74,
+      "madden27Dev": "Normal",
+      "pffPositionRank": null,
+      "pffPositionTotal": null,
       "pffPositionLabel": "WR",
       "pffTied": false
     },
@@ -198,22 +214,6 @@
       "pffPositionTotal": null,
       "pffPositionLabel": "G",
       "pffTied": false
-    },
-    {
-      "position": "RG",
-      "player": "Trevor Keegan",
-      "jersey": "64",
-      "code": "W/Min",
-      "isAcquired": true,
-      "isReserve": false,
-      "reserveStatus": null,
-      "pffGrade": null,
-      "madden27Rating": 66,
-      "madden27Dev": "Normal",
-      "pffPositionRank": null,
-      "pffPositionTotal": null,
-      "pffPositionLabel": null,
-      "pffTied": null
     },
     {
       "position": "RT",
@@ -744,18 +744,6 @@
       "pffTied": null
     },
     {
-      "position": "FS",
-      "player": "Jj Roberts",
-      "jersey": "36",
-      "code": "CF25",
-      "isAcquired": false,
-      "isReserve": false,
-      "reserveStatus": null,
-      "pffGrade": null,
-      "madden27Rating": null,
-      "madden27Dev": null
-    },
-    {
       "position": "RCB",
       "player": "Jacob Parrish",
       "jersey": "25",
@@ -770,6 +758,22 @@
       "pffPositionTotal": 122,
       "pffPositionLabel": "CB",
       "pffTied": false
+    },
+    {
+      "position": "RCB",
+      "player": "Josh Hayes",
+      "jersey": "32",
+      "code": "23/6",
+      "isAcquired": false,
+      "isReserve": false,
+      "reserveStatus": null,
+      "pffGrade": null,
+      "madden27Rating": 69,
+      "madden27Dev": "Normal",
+      "pffPositionRank": null,
+      "pffPositionTotal": null,
+      "pffPositionLabel": null,
+      "pffTied": null
     },
     {
       "position": "NB",
@@ -961,38 +965,6 @@
       "pffPositionRank": 117,
       "pffPositionTotal": 122,
       "pffPositionLabel": "CB",
-      "pffTied": false
-    },
-    {
-      "position": "CB",
-      "player": "Josh Hayes",
-      "jersey": "32",
-      "code": "",
-      "isAcquired": false,
-      "isReserve": true,
-      "reserveStatus": "DFR",
-      "pffGrade": null,
-      "madden27Rating": 69,
-      "madden27Dev": "Normal",
-      "pffPositionRank": null,
-      "pffPositionTotal": null,
-      "pffPositionLabel": null,
-      "pffTied": null
-    },
-    {
-      "position": "WR",
-      "player": "Jalen McMillan",
-      "jersey": "11",
-      "code": "",
-      "isAcquired": false,
-      "isReserve": true,
-      "reserveStatus": "DFR",
-      "pffGrade": 66.3,
-      "madden27Rating": 74,
-      "madden27Dev": "Normal",
-      "pffPositionRank": null,
-      "pffPositionTotal": null,
-      "pffPositionLabel": "WR",
       "pffTied": false
     }
   ]

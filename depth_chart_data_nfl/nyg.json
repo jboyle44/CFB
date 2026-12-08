@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-04T21:25:37.344323+00:00",
-  "ourladsUpdatedAt": "2026-12-04T21:25:37.344323+00:00",
+  "generatedAt": "2026-12-08T23:52:13.282514+00:00",
+  "ourladsUpdatedAt": "2026-12-08T23:52:13.282514+00:00",
   "madden27UpdatedAt": "2026-12-02T16:09:51.022721+00:00",
   "pffUpdatedAt": "2026-09-03T03:39:31.345612+00:00",
   "team": "New York Giants",
@@ -137,19 +137,19 @@
     },
     {
       "position": "LG",
-      "player": "Aaron Stinnie",
-      "jersey": "64",
-      "code": "U/TB",
+      "player": "Josh Sills",
+      "jersey": "67",
+      "code": "P/Ind",
       "isAcquired": true,
       "isReserve": false,
       "reserveStatus": null,
-      "pffGrade": 62.7,
-      "madden27Rating": 69,
+      "pffGrade": null,
+      "madden27Rating": 60,
       "madden27Dev": "Normal",
       "pffPositionRank": null,
       "pffPositionTotal": null,
-      "pffPositionLabel": "G",
-      "pffTied": false
+      "pffPositionLabel": null,
+      "pffTied": null
     },
     {
       "position": "C",
@@ -201,19 +201,19 @@
     },
     {
       "position": "RG",
-      "player": "Josh Sills",
-      "jersey": "67",
-      "code": "P/Ind",
+      "player": "Aaron Stinnie",
+      "jersey": "64",
+      "code": "U/TB",
       "isAcquired": true,
       "isReserve": false,
       "reserveStatus": null,
-      "pffGrade": null,
-      "madden27Rating": 60,
+      "pffGrade": 62.7,
+      "madden27Rating": 69,
       "madden27Dev": "Normal",
       "pffPositionRank": null,
       "pffPositionTotal": null,
-      "pffPositionLabel": null,
-      "pffTied": null
+      "pffPositionLabel": "G",
+      "pffTied": false
     },
     {
       "position": "RT",
@@ -634,14 +634,18 @@
     {
       "position": "SLB",
       "player": "Von Miller",
-      "jersey": "",
+      "jersey": "38",
       "code": "W/Dal",
       "isAcquired": true,
       "isReserve": false,
       "reserveStatus": null,
       "pffGrade": null,
       "madden27Rating": null,
-      "madden27Dev": null
+      "madden27Dev": null,
+      "pffPositionRank": null,
+      "pffPositionTotal": null,
+      "pffPositionLabel": null,
+      "pffTied": null
     },
     {
       "position": "LCB",
@@ -1140,6 +1144,18 @@
       "pffTied": null
     },
     {
+      "position": "WR",
+      "player": "LaJohntay Wester",
+      "jersey": "25",
+      "code": "",
+      "isAcquired": false,
+      "isReserve": true,
+      "reserveStatus": "PS/IR",
+      "pffGrade": null,
+      "madden27Rating": null,
+      "madden27Dev": null
+    },
+    {
       "position": "RB",
       "player": "Tyrone Tracy Jr.",
       "jersey": "29",
@@ -1158,7 +1174,7 @@
     {
       "position": "CB",
       "player": "Korie Black",
-      "jersey": "38",
+      "jersey": "23",
       "code": "",
       "isAcquired": false,
       "isReserve": true,

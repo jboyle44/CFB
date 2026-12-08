@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-04T21:26:20.150221+00:00",
-  "ourladsUpdatedAt": "2026-12-04T21:26:20.150221+00:00",
+  "generatedAt": "2026-12-08T23:52:57.364609+00:00",
+  "ourladsUpdatedAt": "2026-12-08T23:52:57.364609+00:00",
   "madden27UpdatedAt": "2026-12-02T16:09:51.012352+00:00",
   "pffUpdatedAt": "2026-09-03T03:39:31.345612+00:00",
   "team": "Kansas City Chiefs",
@@ -134,18 +134,6 @@
       "pffPositionTotal": 87,
       "pffPositionLabel": "G",
       "pffTied": false
-    },
-    {
-      "position": "LG",
-      "player": "Pete Nygra",
-      "jersey": "50",
-      "code": "CF26",
-      "isAcquired": false,
-      "isReserve": false,
-      "reserveStatus": null,
-      "pffGrade": null,
-      "madden27Rating": null,
-      "madden27Dev": null
     },
     {
       "position": "C",
@@ -317,7 +305,11 @@
       "reserveStatus": null,
       "pffGrade": null,
       "madden27Rating": null,
-      "madden27Dev": null
+      "madden27Dev": null,
+      "pffPositionRank": null,
+      "pffPositionTotal": null,
+      "pffPositionLabel": null,
+      "pffTied": null
     },
     {
       "position": "QB",
@@ -833,18 +825,6 @@
     },
     {
       "position": "PK",
-      "player": "Justin Tucker",
-      "jersey": "25",
-      "code": "SF26",
-      "isAcquired": false,
-      "isReserve": false,
-      "reserveStatus": null,
-      "pffGrade": null,
-      "madden27Rating": null,
-      "madden27Dev": null
-    },
-    {
-      "position": "PK",
       "player": "Harrison Butker",
       "jersey": "7",
       "code": "P/Car",
@@ -890,18 +870,6 @@
       "pffPositionTotal": 36,
       "pffPositionLabel": "P",
       "pffTied": true
-    },
-    {
-      "position": "KO",
-      "player": "Justin Tucker",
-      "jersey": "25",
-      "code": "SF26",
-      "isAcquired": false,
-      "isReserve": false,
-      "reserveStatus": null,
-      "pffGrade": null,
-      "madden27Rating": null,
-      "madden27Dev": null
     },
     {
       "position": "KO",

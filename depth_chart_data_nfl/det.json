@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-04T21:26:03.023571+00:00",
-  "ourladsUpdatedAt": "2026-12-04T21:26:03.023571+00:00",
+  "generatedAt": "2026-12-08T23:52:39.704489+00:00",
+  "ourladsUpdatedAt": "2026-12-08T23:52:39.704489+00:00",
   "madden27UpdatedAt": "2026-12-02T16:09:51.005301+00:00",
   "pffUpdatedAt": "2026-09-03T03:39:31.345612+00:00",
   "team": "Detroit Lions",
@@ -104,6 +104,22 @@
       "pffTied": false
     },
     {
+      "position": "LT",
+      "player": "Larry Borom",
+      "jersey": "79",
+      "code": "U/Mia",
+      "isAcquired": true,
+      "isReserve": false,
+      "reserveStatus": null,
+      "pffGrade": 60.6,
+      "madden27Rating": 70,
+      "madden27Dev": "Normal",
+      "pffPositionRank": 68,
+      "pffPositionTotal": 95,
+      "pffPositionLabel": "T",
+      "pffTied": true
+    },
+    {
       "position": "LG",
       "player": "Christian Mahogany",
       "jersey": "73",
@@ -198,22 +214,6 @@
       "pffPositionTotal": null,
       "pffPositionLabel": null,
       "pffTied": null
-    },
-    {
-      "position": "RT",
-      "player": "Larry Borom",
-      "jersey": "79",
-      "code": "U/Mia",
-      "isAcquired": true,
-      "isReserve": false,
-      "reserveStatus": null,
-      "pffGrade": 60.6,
-      "madden27Rating": 70,
-      "madden27Dev": "Normal",
-      "pffPositionRank": 68,
-      "pffPositionTotal": 95,
-      "pffPositionLabel": "T",
-      "pffTied": true
     },
     {
       "position": "TE",
@@ -537,22 +537,6 @@
     },
     {
       "position": "WLB",
-      "player": "Joe Bachie",
-      "jersey": "35",
-      "code": "U/Ten",
-      "isAcquired": true,
-      "isReserve": false,
-      "reserveStatus": null,
-      "pffGrade": null,
-      "madden27Rating": 67,
-      "madden27Dev": "Normal",
-      "pffPositionRank": null,
-      "pffPositionTotal": null,
-      "pffPositionLabel": null,
-      "pffTied": null
-    },
-    {
-      "position": "WLB",
       "player": "Amen Ogbongbemiga",
       "jersey": "57",
       "code": "CC/Chi",
@@ -566,22 +550,6 @@
       "pffPositionTotal": null,
       "pffPositionLabel": null,
       "pffTied": null
-    },
-    {
-      "position": "MLB",
-      "player": "Malcolm Rodriguez",
-      "jersey": "44",
-      "code": "22/6",
-      "isAcquired": false,
-      "isReserve": false,
-      "reserveStatus": null,
-      "pffGrade": 28.4,
-      "madden27Rating": 74,
-      "madden27Dev": "Normal",
-      "pffPositionRank": null,
-      "pffPositionTotal": null,
-      "pffPositionLabel": "LB",
-      "pffTied": false
     },
     {
       "position": "MLB",
@@ -609,6 +577,22 @@
       "reserveStatus": null,
       "pffGrade": null,
       "madden27Rating": 70,
+      "madden27Dev": "Normal",
+      "pffPositionRank": null,
+      "pffPositionTotal": null,
+      "pffPositionLabel": null,
+      "pffTied": null
+    },
+    {
+      "position": "MLB",
+      "player": "Joe Bachie",
+      "jersey": "35",
+      "code": "U/Ten",
+      "isAcquired": true,
+      "isReserve": false,
+      "reserveStatus": null,
+      "pffGrade": null,
+      "madden27Rating": 67,
       "madden27Dev": "Normal",
       "pffPositionRank": null,
       "pffPositionTotal": null,
@@ -936,6 +920,22 @@
       "pffTied": null
     },
     {
+      "position": "LB",
+      "player": "Malcolm Rodriguez",
+      "jersey": "44",
+      "code": "",
+      "isAcquired": false,
+      "isReserve": true,
+      "reserveStatus": "IR",
+      "pffGrade": 28.4,
+      "madden27Rating": 74,
+      "madden27Dev": "Normal",
+      "pffPositionRank": null,
+      "pffPositionTotal": null,
+      "pffPositionLabel": "LB",
+      "pffTied": false
+    },
+    {
       "position": "C",
       "player": "Cade Mays",
       "jersey": "64",
@@ -981,22 +981,6 @@
       "pffPositionRank": null,
       "pffPositionTotal": null,
       "pffPositionLabel": "G",
-      "pffTied": false
-    },
-    {
-      "position": null,
-      "player": "Devin White",
-      "jersey": "45",
-      "code": "",
-      "isAcquired": false,
-      "isReserve": true,
-      "reserveStatus": "IR",
-      "pffGrade": 40.7,
-      "madden27Rating": 73,
-      "madden27Dev": "Normal",
-      "pffPositionRank": 88,
-      "pffPositionTotal": 94,
-      "pffPositionLabel": "LB",
       "pffTied": false
     },
     {
