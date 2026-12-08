@@ -39382,7 +39382,12 @@
      "spread_home": -21.5,
      "edge": 0.52
     }
-   ]
+   ],
+   "home_score": 93,
+   "away_score": 72,
+   "margin_vs_line": -0.5,
+   "result": "L",
+   "units": 0
   },
   "375693": {
    "gameId": 375693,
@@ -39641,7 +39646,12 @@
      "spread_home": 1.5,
      "edge": 2.15
     }
-   ]
+   ],
+   "home_score": 87,
+   "away_score": 89,
+   "margin_vs_line": 0.5,
+   "result": "W",
+   "units": 1.82
   },
   "375689": {
    "gameId": 375689,
@@ -39669,7 +39679,12 @@
      "spread_home": 3.5,
      "edge": 0.3
     }
-   ]
+   ],
+   "home_score": 77,
+   "away_score": 86,
+   "margin_vs_line": -5.5,
+   "result": "L",
+   "units": 0
   },
   "375702": {
    "gameId": 375702,
@@ -39730,7 +39745,12 @@
      "spread_home": -17.5,
      "edge": 0.86
     }
-   ]
+   ],
+   "home_score": 70,
+   "away_score": 64,
+   "margin_vs_line": -11.5,
+   "result": "L",
+   "units": 0
   },
   "373082": {
    "gameId": 373082,
@@ -39758,7 +39778,12 @@
      "spread_home": -25.5,
      "edge": 1.38
     }
-   ]
+   ],
+   "home_score": 86,
+   "away_score": 45,
+   "margin_vs_line": 15.5,
+   "result": "W",
+   "units": 0.91
   },
   "375731": {
    "gameId": 375731,
@@ -39767,14 +39792,14 @@
    "away": "Bucknell",
    "neutral": false,
    "pick": "Bucknell",
-   "pick_line": "Bucknell +4.0",
-   "spread_home": -4.0,
-   "book": "Odds feed (3 books)",
-   "edge": 0.87,
+   "pick_line": "Bucknell +4.5",
+   "spread_home": -4.5,
+   "book": "Draft Kings",
+   "edge": 0.89,
    "tier": "lean",
    "tempo_flag": false,
    "stake": 0,
-   "locked_at": "2026-12-08T02:31:08.858583Z",
+   "locked_at": "2026-12-08T12:38:11.578640Z",
    "recorded_at": "2026-12-08T02:31:47.441936+00:00",
    "first_spread_home": -4.0,
    "first_edge": 0.87,
@@ -39785,6 +39810,11 @@
      "at": "2026-12-08T02:31:08.858583Z",
      "spread_home": -4.0,
      "edge": 0.87
+    },
+    {
+     "at": "2026-12-08T12:38:11.578640Z",
+     "spread_home": -4.5,
+     "edge": 0.89
     }
    ]
   },
@@ -39795,14 +39825,14 @@
    "away": "Houston",
    "neutral": true,
    "pick": "Houston",
-   "pick_line": "Houston -10.5",
-   "spread_home": 10.5,
+   "pick_line": "Houston -11.5",
+   "spread_home": 11.5,
    "book": "Draft Kings",
-   "edge": 0.97,
+   "edge": 0.94,
    "tier": "lean",
    "tempo_flag": false,
    "stake": 0,
-   "locked_at": "2026-12-08T02:31:08.858583Z",
+   "locked_at": "2026-12-08T12:38:11.578640Z",
    "recorded_at": "2026-12-08T02:31:47.441936+00:00",
    "first_spread_home": 10.5,
    "first_edge": 0.97,
@@ -39813,6 +39843,11 @@
      "at": "2026-12-08T02:31:08.858583Z",
      "spread_home": 10.5,
      "edge": 0.97
+    },
+    {
+     "at": "2026-12-08T12:38:11.578640Z",
+     "spread_home": 11.5,
+     "edge": 0.94
     }
    ]
   },
@@ -39823,14 +39858,14 @@
    "away": "Wagner",
    "neutral": false,
    "pick": "St. John's",
-   "pick_line": "St. John's -40.0",
-   "spread_home": -40.0,
-   "book": "Odds feed (3 books)",
-   "edge": 1.54,
+   "pick_line": "St. John's -40.5",
+   "spread_home": -40.5,
+   "book": "Draft Kings",
+   "edge": 1.52,
    "tier": "play",
    "tempo_flag": true,
    "stake": 1,
-   "locked_at": "2026-12-08T02:31:08.858583Z",
+   "locked_at": "2026-12-08T12:38:11.578640Z",
    "recorded_at": "2026-12-08T02:31:47.441936+00:00",
    "first_spread_home": -40.0,
    "first_edge": 1.54,
@@ -39841,6 +39876,11 @@
      "at": "2026-12-08T02:31:08.858583Z",
      "spread_home": -40.0,
      "edge": 1.54
+    },
+    {
+     "at": "2026-12-08T12:38:11.578640Z",
+     "spread_home": -40.5,
+     "edge": 1.52
     }
    ]
   },
@@ -39858,7 +39898,7 @@
    "tier": "play",
    "tempo_flag": false,
    "stake": 1,
-   "locked_at": "2026-12-08T02:31:08.858583Z",
+   "locked_at": "2026-12-08T12:38:11.578640Z",
    "recorded_at": "2026-12-08T02:31:47.441936+00:00",
    "first_spread_home": -2.5,
    "first_edge": 1.82,
@@ -39879,14 +39919,14 @@
    "away": "Morgan State",
    "neutral": false,
    "pick": "George Mason",
-   "pick_line": "George Mason -31.0",
-   "spread_home": -31.0,
-   "book": "Odds feed (4 books)",
-   "edge": 1.05,
+   "pick_line": "George Mason -27.5",
+   "spread_home": -27.5,
+   "book": "Draft Kings",
+   "edge": 1.16,
    "tier": "lean",
    "tempo_flag": false,
    "stake": 0,
-   "locked_at": "2026-12-08T02:31:08.858583Z",
+   "locked_at": "2026-12-08T12:38:11.578640Z",
    "recorded_at": "2026-12-08T02:31:47.441936+00:00",
    "first_spread_home": -31.0,
    "first_edge": 1.05,
@@ -39897,6 +39937,11 @@
      "at": "2026-12-08T02:31:08.858583Z",
      "spread_home": -31.0,
      "edge": 1.05
+    },
+    {
+     "at": "2026-12-08T12:38:11.578640Z",
+     "spread_home": -27.5,
+     "edge": 1.16
     }
    ]
   },
@@ -39907,14 +39952,14 @@
    "away": "Boston University",
    "neutral": false,
    "pick": "Saint Joseph's",
-   "pick_line": "Saint Joseph's -8.5",
-   "spread_home": -8.5,
-   "book": "Odds feed (3 books)",
-   "edge": 0.87,
+   "pick_line": "Saint Joseph's -9.5",
+   "spread_home": -9.5,
+   "book": "Draft Kings",
+   "edge": 0.84,
    "tier": "lean",
    "tempo_flag": true,
    "stake": 0,
-   "locked_at": "2026-12-08T02:31:08.858583Z",
+   "locked_at": "2026-12-08T12:38:11.578640Z",
    "recorded_at": "2026-12-08T02:31:47.441936+00:00",
    "first_spread_home": -8.5,
    "first_edge": 0.87,
@@ -39925,6 +39970,11 @@
      "at": "2026-12-08T02:31:08.858583Z",
      "spread_home": -8.5,
      "edge": 0.87
+    },
+    {
+     "at": "2026-12-08T12:38:11.578640Z",
+     "spread_home": -9.5,
+     "edge": 0.84
     }
    ]
   },
@@ -39935,14 +39985,14 @@
    "away": "UAlbany",
    "neutral": false,
    "pick": "UAlbany",
-   "pick_line": "UAlbany +10.5",
-   "spread_home": -10.5,
-   "book": "Odds feed (4 books)",
-   "edge": 2.4,
+   "pick_line": "UAlbany +11.5",
+   "spread_home": -11.5,
+   "book": "Draft Kings",
+   "edge": 2.43,
    "tier": "strong",
    "tempo_flag": true,
    "stake": 2,
-   "locked_at": "2026-12-08T02:31:08.858583Z",
+   "locked_at": "2026-12-08T12:38:11.578640Z",
    "recorded_at": "2026-12-08T02:31:47.441936+00:00",
    "first_spread_home": -10.5,
    "first_edge": 2.4,
@@ -39953,6 +40003,11 @@
      "at": "2026-12-08T02:31:08.858583Z",
      "spread_home": -10.5,
      "edge": 2.4
+    },
+    {
+     "at": "2026-12-08T12:38:11.578640Z",
+     "spread_home": -11.5,
+     "edge": 2.43
     }
    ]
   },
@@ -39963,14 +40018,14 @@
    "away": "Hofstra",
    "neutral": false,
    "pick": "Columbia",
-   "pick_line": "Columbia -5.5",
-   "spread_home": -5.5,
+   "pick_line": "Columbia -4.5",
+   "spread_home": -4.5,
    "book": "Draft Kings",
-   "edge": 0.8,
+   "edge": 0.83,
    "tier": "lean",
    "tempo_flag": false,
    "stake": 0,
-   "locked_at": "2026-12-08T02:31:08.858583Z",
+   "locked_at": "2026-12-08T12:38:11.578640Z",
    "recorded_at": "2026-12-08T02:31:47.441936+00:00",
    "first_spread_home": -5.5,
    "first_edge": 0.8,
@@ -39981,6 +40036,11 @@
      "at": "2026-12-08T02:31:08.858583Z",
      "spread_home": -5.5,
      "edge": 0.8
+    },
+    {
+     "at": "2026-12-08T12:38:11.578640Z",
+     "spread_home": -4.5,
+     "edge": 0.83
     }
    ]
   },
@@ -39991,14 +40051,14 @@
    "away": "La Salle",
    "neutral": false,
    "pick": "La Salle",
-   "pick_line": "La Salle +1.5",
-   "spread_home": -1.5,
+   "pick_line": "La Salle -1.5",
+   "spread_home": 1.5,
    "book": "Draft Kings",
-   "edge": 1.82,
+   "edge": 1.72,
    "tier": "play",
    "tempo_flag": false,
    "stake": 1,
-   "locked_at": "2026-12-08T02:31:08.858583Z",
+   "locked_at": "2026-12-08T12:38:11.578640Z",
    "recorded_at": "2026-12-08T02:31:47.441936+00:00",
    "first_spread_home": -1.5,
    "first_edge": 1.82,
@@ -40009,6 +40069,11 @@
      "at": "2026-12-08T02:31:08.858583Z",
      "spread_home": -1.5,
      "edge": 1.82
+    },
+    {
+     "at": "2026-12-08T12:38:11.578640Z",
+     "spread_home": 1.5,
+     "edge": 1.72
     }
    ]
   },
@@ -40019,14 +40084,14 @@
    "away": "Presbyterian",
    "neutral": false,
    "pick": "East Tennessee State",
-   "pick_line": "East Tennessee State -6.5",
-   "spread_home": -6.5,
-   "book": "Odds feed (3 books)",
-   "edge": 0.25,
+   "pick_line": "East Tennessee State -5.5",
+   "spread_home": -5.5,
+   "book": "Draft Kings",
+   "edge": 0.28,
    "tier": "lean",
    "tempo_flag": false,
    "stake": 0,
-   "locked_at": "2026-12-08T02:31:08.858583Z",
+   "locked_at": "2026-12-08T12:38:11.578640Z",
    "recorded_at": "2026-12-08T02:31:47.441936+00:00",
    "first_spread_home": -6.5,
    "first_edge": 0.25,
@@ -40037,6 +40102,11 @@
      "at": "2026-12-08T02:31:08.858583Z",
      "spread_home": -6.5,
      "edge": 0.25
+    },
+    {
+     "at": "2026-12-08T12:38:11.578640Z",
+     "spread_home": -5.5,
+     "edge": 0.28
     }
    ]
   },
@@ -40054,7 +40124,7 @@
    "tier": "lean",
    "tempo_flag": false,
    "stake": 0,
-   "locked_at": "2026-12-08T02:31:08.858583Z",
+   "locked_at": "2026-12-08T12:38:11.578640Z",
    "recorded_at": "2026-12-08T02:31:47.441936+00:00",
    "first_spread_home": -2.5,
    "first_edge": 0.76,
@@ -40075,14 +40145,14 @@
    "away": "Colgate",
    "neutral": false,
    "pick": "Syracuse",
-   "pick_line": "Syracuse -13.5",
-   "spread_home": -13.5,
-   "book": "Odds feed (4 books)",
-   "edge": 0.07,
+   "pick_line": "Syracuse -14.5",
+   "spread_home": -14.5,
+   "book": "Draft Kings",
+   "edge": 0.04,
    "tier": "lean",
    "tempo_flag": true,
    "stake": 0,
-   "locked_at": "2026-12-08T02:31:08.858583Z",
+   "locked_at": "2026-12-08T12:38:11.578640Z",
    "recorded_at": "2026-12-08T02:31:47.441936+00:00",
    "first_spread_home": -13.5,
    "first_edge": 0.07,
@@ -40093,6 +40163,11 @@
      "at": "2026-12-08T02:31:08.858583Z",
      "spread_home": -13.5,
      "edge": 0.07
+    },
+    {
+     "at": "2026-12-08T12:38:11.578640Z",
+     "spread_home": -14.5,
+     "edge": 0.04
     }
    ]
   },
@@ -40110,7 +40185,7 @@
    "tier": "lean",
    "tempo_flag": true,
    "stake": 0,
-   "locked_at": "2026-12-08T02:31:08.858583Z",
+   "locked_at": "2026-12-08T12:38:11.578640Z",
    "recorded_at": "2026-12-08T02:31:47.441936+00:00",
    "first_spread_home": -23.5,
    "first_edge": 0.52,
@@ -40138,7 +40213,7 @@
    "tier": "lean",
    "tempo_flag": false,
    "stake": 0,
-   "locked_at": "2026-12-08T02:31:08.858583Z",
+   "locked_at": "2026-12-08T12:38:11.578640Z",
    "recorded_at": "2026-12-08T02:31:47.441936+00:00",
    "first_spread_home": -5.5,
    "first_edge": 0.05,
@@ -40159,14 +40234,14 @@
    "away": "Mississippi Valley State",
    "neutral": false,
    "pick": "UConn",
-   "pick_line": "UConn -44.0",
-   "spread_home": -44.0,
-   "book": "Odds feed (4 books)",
-   "edge": 1.9,
+   "pick_line": "UConn -44.5",
+   "spread_home": -44.5,
+   "book": "Draft Kings",
+   "edge": 1.88,
    "tier": "play",
    "tempo_flag": false,
    "stake": 1,
-   "locked_at": "2026-12-08T02:31:08.858583Z",
+   "locked_at": "2026-12-08T12:38:11.578640Z",
    "recorded_at": "2026-12-08T02:31:47.441936+00:00",
    "first_spread_home": -44.0,
    "first_edge": 1.9,
@@ -40177,6 +40252,11 @@
      "at": "2026-12-08T02:31:08.858583Z",
      "spread_home": -44.0,
      "edge": 1.9
+    },
+    {
+     "at": "2026-12-08T12:38:11.578640Z",
+     "spread_home": -44.5,
+     "edge": 1.88
     }
    ]
   },
@@ -40187,14 +40267,14 @@
    "away": "Bethune-Cookman",
    "neutral": false,
    "pick": "Virginia",
-   "pick_line": "Virginia -33.0",
-   "spread_home": -33.0,
-   "book": "Odds feed (4 books)",
-   "edge": 1.78,
+   "pick_line": "Virginia -32.5",
+   "spread_home": -32.5,
+   "book": "Draft Kings",
+   "edge": 1.8,
    "tier": "play",
    "tempo_flag": false,
    "stake": 1,
-   "locked_at": "2026-12-08T02:31:08.858583Z",
+   "locked_at": "2026-12-08T12:38:11.578640Z",
    "recorded_at": "2026-12-08T02:31:47.441936+00:00",
    "first_spread_home": -33.0,
    "first_edge": 1.78,
@@ -40205,6 +40285,11 @@
      "at": "2026-12-08T02:31:08.858583Z",
      "spread_home": -33.0,
      "edge": 1.78
+    },
+    {
+     "at": "2026-12-08T12:38:11.578640Z",
+     "spread_home": -32.5,
+     "edge": 1.8
     }
    ]
   },
@@ -40222,7 +40307,7 @@
    "tier": "lean",
    "tempo_flag": true,
    "stake": 0,
-   "locked_at": "2026-12-08T02:31:08.858583Z",
+   "locked_at": "2026-12-08T12:38:11.578640Z",
    "recorded_at": "2026-12-08T02:31:47.441936+00:00",
    "first_spread_home": 11.5,
    "first_edge": 0.24,
@@ -40250,7 +40335,7 @@
    "tier": "play",
    "tempo_flag": true,
    "stake": 1,
-   "locked_at": "2026-12-08T02:31:08.858583Z",
+   "locked_at": "2026-12-08T12:38:11.578640Z",
    "recorded_at": "2026-12-08T02:31:47.441936+00:00",
    "first_spread_home": -23.5,
    "first_edge": 1.39,
@@ -40271,14 +40356,14 @@
    "away": "Binghamton",
    "neutral": false,
    "pick": "Delaware State",
-   "pick_line": "Delaware State +1.0",
-   "spread_home": 1.0,
-   "book": "Odds feed (4 books)",
-   "edge": 0.23,
+   "pick_line": "Delaware State +1.5",
+   "spread_home": 1.5,
+   "book": "Draft Kings",
+   "edge": 0.24,
    "tier": "lean",
    "tempo_flag": false,
    "stake": 0,
-   "locked_at": "2026-12-08T02:31:08.858583Z",
+   "locked_at": "2026-12-08T12:38:11.578640Z",
    "recorded_at": "2026-12-08T02:31:47.441936+00:00",
    "first_spread_home": 1.0,
    "first_edge": 0.23,
@@ -40289,6 +40374,11 @@
      "at": "2026-12-08T02:31:08.858583Z",
      "spread_home": 1.0,
      "edge": 0.23
+    },
+    {
+     "at": "2026-12-08T12:38:11.578640Z",
+     "spread_home": 1.5,
+     "edge": 0.24
     }
    ]
   },
@@ -40306,7 +40396,7 @@
    "tier": "lean",
    "tempo_flag": false,
    "stake": 0,
-   "locked_at": "2026-12-08T02:31:08.858583Z",
+   "locked_at": "2026-12-08T12:38:11.578640Z",
    "recorded_at": "2026-12-08T02:31:47.441936+00:00",
    "first_spread_home": -32.5,
    "first_edge": 0.47,
@@ -40327,14 +40417,14 @@
    "away": "Bryant",
    "neutral": false,
    "pick": "Bryant",
-   "pick_line": "Bryant +25.5",
-   "spread_home": -25.5,
-   "book": "Odds feed (4 books)",
-   "edge": 0.92,
+   "pick_line": "Bryant +24.5",
+   "spread_home": -24.5,
+   "book": "Draft Kings",
+   "edge": 0.89,
    "tier": "lean",
    "tempo_flag": true,
    "stake": 0,
-   "locked_at": "2026-12-08T02:31:08.858583Z",
+   "locked_at": "2026-12-08T12:38:11.578640Z",
    "recorded_at": "2026-12-08T02:31:47.441936+00:00",
    "first_spread_home": -25.5,
    "first_edge": 0.92,
@@ -40345,6 +40435,11 @@
      "at": "2026-12-08T02:31:08.858583Z",
      "spread_home": -25.5,
      "edge": 0.92
+    },
+    {
+     "at": "2026-12-08T12:38:11.578640Z",
+     "spread_home": -24.5,
+     "edge": 0.89
     }
    ]
   },
@@ -40355,14 +40450,14 @@
    "away": "Jackson State",
    "neutral": false,
    "pick": "Texas",
-   "pick_line": "Texas -40.0",
-   "spread_home": -40.0,
-   "book": "Odds feed (4 books)",
-   "edge": 1.68,
+   "pick_line": "Texas -39.5",
+   "spread_home": -39.5,
+   "book": "Draft Kings",
+   "edge": 1.7,
    "tier": "play",
    "tempo_flag": false,
    "stake": 1,
-   "locked_at": "2026-12-08T02:31:08.858583Z",
+   "locked_at": "2026-12-08T12:38:11.578640Z",
    "recorded_at": "2026-12-08T02:31:47.441936+00:00",
    "first_spread_home": -40.0,
    "first_edge": 1.68,
@@ -40373,6 +40468,11 @@
      "at": "2026-12-08T02:31:08.858583Z",
      "spread_home": -40.0,
      "edge": 1.68
+    },
+    {
+     "at": "2026-12-08T12:38:11.578640Z",
+     "spread_home": -39.5,
+     "edge": 1.7
     }
    ]
   },
@@ -40383,14 +40483,14 @@
    "away": "Nebraska",
    "neutral": false,
    "pick": "Nebraska",
-   "pick_line": "Nebraska -7.5",
-   "spread_home": 7.5,
+   "pick_line": "Nebraska -8.5",
+   "spread_home": 8.5,
    "book": "Draft Kings",
-   "edge": 0.24,
+   "edge": 0.21,
    "tier": "lean",
    "tempo_flag": false,
    "stake": 0,
-   "locked_at": "2026-12-08T02:31:08.858583Z",
+   "locked_at": "2026-12-08T12:38:11.578640Z",
    "recorded_at": "2026-12-08T02:31:47.441936+00:00",
    "first_spread_home": 7.5,
    "first_edge": 0.24,
@@ -40401,6 +40501,11 @@
      "at": "2026-12-08T02:31:08.858583Z",
      "spread_home": 7.5,
      "edge": 0.24
+    },
+    {
+     "at": "2026-12-08T12:38:11.578640Z",
+     "spread_home": 8.5,
+     "edge": 0.21
     }
    ]
   },
@@ -40418,7 +40523,7 @@
    "tier": "lean",
    "tempo_flag": false,
    "stake": 0,
-   "locked_at": "2026-12-08T02:31:08.858583Z",
+   "locked_at": "2026-12-08T12:38:11.578640Z",
    "recorded_at": "2026-12-08T02:31:47.441936+00:00",
    "first_spread_home": -5.5,
    "first_edge": 0.51,
@@ -40446,7 +40551,7 @@
    "tier": "lean",
    "tempo_flag": false,
    "stake": 0,
-   "locked_at": "2026-12-08T02:31:08.858583Z",
+   "locked_at": "2026-12-08T12:38:11.578640Z",
    "recorded_at": "2026-12-08T02:31:47.441936+00:00",
    "first_spread_home": -1.5,
    "first_edge": 0.22,
@@ -40467,14 +40572,14 @@
    "away": "UT Rio Grande Valley",
    "neutral": false,
    "pick": "UT Rio Grande Valley",
-   "pick_line": "UT Rio Grande Valley +13.0",
-   "spread_home": -13.0,
-   "book": "Odds feed (4 books)",
-   "edge": 1.39,
+   "pick_line": "UT Rio Grande Valley +13.5",
+   "spread_home": -13.5,
+   "book": "Draft Kings",
+   "edge": 1.41,
    "tier": "play",
    "tempo_flag": false,
    "stake": 1,
-   "locked_at": "2026-12-08T02:31:08.858583Z",
+   "locked_at": "2026-12-08T12:38:11.578640Z",
    "recorded_at": "2026-12-08T02:31:47.441936+00:00",
    "first_spread_home": -13.0,
    "first_edge": 1.39,
@@ -40485,6 +40590,11 @@
      "at": "2026-12-08T02:31:08.858583Z",
      "spread_home": -13.0,
      "edge": 1.39
+    },
+    {
+     "at": "2026-12-08T12:38:11.578640Z",
+     "spread_home": -13.5,
+     "edge": 1.41
     }
    ]
   },
@@ -40495,14 +40605,14 @@
    "away": "Alabama State",
    "neutral": false,
    "pick": "TCU",
-   "pick_line": "TCU -31.0",
-   "spread_home": -31.0,
-   "book": "Odds feed (4 books)",
-   "edge": 0.67,
+   "pick_line": "TCU -31.5",
+   "spread_home": -31.5,
+   "book": "Draft Kings",
+   "edge": 0.55,
    "tier": "lean",
    "tempo_flag": false,
    "stake": 0,
-   "locked_at": "2026-12-08T02:31:08.858583Z",
+   "locked_at": "2026-12-08T12:38:11.578640Z",
    "recorded_at": "2026-12-08T02:31:47.441936+00:00",
    "first_spread_home": -31.0,
    "first_edge": 0.67,
@@ -40513,6 +40623,11 @@
      "at": "2026-12-08T02:31:08.858583Z",
      "spread_home": -31.0,
      "edge": 0.67
+    },
+    {
+     "at": "2026-12-08T12:38:11.578640Z",
+     "spread_home": -31.5,
+     "edge": 0.55
     }
    ]
   },
@@ -40530,7 +40645,7 @@
    "tier": "lean",
    "tempo_flag": false,
    "stake": 0,
-   "locked_at": "2026-12-08T02:31:08.858583Z",
+   "locked_at": "2026-12-08T12:38:11.578640Z",
    "recorded_at": "2026-12-08T02:31:47.441936+00:00",
    "first_spread_home": -18.5,
    "first_edge": 0.53,
@@ -40553,12 +40668,12 @@
    "pick": "DePaul",
    "pick_line": "DePaul -29.5",
    "spread_home": -29.5,
-   "book": "Odds feed (4 books)",
+   "book": "Draft Kings",
    "edge": 2.18,
    "tier": "strong",
    "tempo_flag": false,
    "stake": 2,
-   "locked_at": "2026-12-08T02:31:08.858583Z",
+   "locked_at": "2026-12-08T12:38:11.578640Z",
    "recorded_at": "2026-12-08T02:31:47.441936+00:00",
    "first_spread_home": -29.5,
    "first_edge": 2.18,
@@ -40586,7 +40701,7 @@
    "tier": "lean",
    "tempo_flag": false,
    "stake": 0,
-   "locked_at": "2026-12-08T02:31:08.858583Z",
+   "locked_at": "2026-12-08T12:38:11.578640Z",
    "recorded_at": "2026-12-08T02:31:47.441936+00:00",
    "first_spread_home": 11.5,
    "first_edge": 0.02,
@@ -40607,14 +40722,14 @@
    "away": "Oakland",
    "neutral": false,
    "pick": "Arkansas",
-   "pick_line": "Arkansas -25.5",
-   "spread_home": -25.5,
+   "pick_line": "Arkansas -24.5",
+   "spread_home": -24.5,
    "book": "Draft Kings",
-   "edge": 0.58,
+   "edge": 0.62,
    "tier": "lean",
    "tempo_flag": false,
    "stake": 0,
-   "locked_at": "2026-12-08T02:31:08.858583Z",
+   "locked_at": "2026-12-08T12:38:11.578640Z",
    "recorded_at": "2026-12-08T02:31:47.441936+00:00",
    "first_spread_home": -25.5,
    "first_edge": 0.58,
@@ -40625,6 +40740,11 @@
      "at": "2026-12-08T02:31:08.858583Z",
      "spread_home": -25.5,
      "edge": 0.58
+    },
+    {
+     "at": "2026-12-08T12:38:11.578640Z",
+     "spread_home": -24.5,
+     "edge": 0.62
     }
    ]
   },
@@ -40642,7 +40762,7 @@
    "tier": "lean",
    "tempo_flag": false,
    "stake": 0,
-   "locked_at": "2026-12-08T02:31:08.858583Z",
+   "locked_at": "2026-12-08T12:38:11.578640Z",
    "recorded_at": "2026-12-08T02:31:47.441936+00:00",
    "first_spread_home": -1.5,
    "first_edge": 0.91,
@@ -40663,14 +40783,14 @@
    "away": "Queens University",
    "neutral": false,
    "pick": "Colorado State",
-   "pick_line": "Colorado State -11.0",
-   "spread_home": -11.0,
-   "book": "Odds feed (4 books)",
-   "edge": 0.16,
+   "pick_line": "Colorado State -11.5",
+   "spread_home": -11.5,
+   "book": "Draft Kings",
+   "edge": 0.15,
    "tier": "lean",
    "tempo_flag": false,
    "stake": 0,
-   "locked_at": "2026-12-08T02:31:08.858583Z",
+   "locked_at": "2026-12-08T12:38:11.578640Z",
    "recorded_at": "2026-12-08T02:31:47.441936+00:00",
    "first_spread_home": -11.0,
    "first_edge": 0.16,
@@ -40681,6 +40801,11 @@
      "at": "2026-12-08T02:31:08.858583Z",
      "spread_home": -11.0,
      "edge": 0.16
+    },
+    {
+     "at": "2026-12-08T12:38:11.578640Z",
+     "spread_home": -11.5,
+     "edge": 0.15
     }
    ]
   },
@@ -40691,14 +40816,14 @@
    "away": "South Dakota",
    "neutral": false,
    "pick": "South Dakota",
-   "pick_line": "South Dakota +4.5",
-   "spread_home": -4.5,
+   "pick_line": "South Dakota +3.5",
+   "spread_home": -3.5,
    "book": "Draft Kings",
-   "edge": 0.31,
+   "edge": 0.28,
    "tier": "lean",
    "tempo_flag": false,
    "stake": 0,
-   "locked_at": "2026-12-08T02:31:08.858583Z",
+   "locked_at": "2026-12-08T12:38:11.578640Z",
    "recorded_at": "2026-12-08T02:31:47.441936+00:00",
    "first_spread_home": -4.5,
    "first_edge": 0.31,
@@ -40709,6 +40834,11 @@
      "at": "2026-12-08T02:31:08.858583Z",
      "spread_home": -4.5,
      "edge": 0.31
+    },
+    {
+     "at": "2026-12-08T12:38:11.578640Z",
+     "spread_home": -3.5,
+     "edge": 0.28
     }
    ]
   },
@@ -40726,7 +40856,7 @@
    "tier": "lean",
    "tempo_flag": false,
    "stake": 0,
-   "locked_at": "2026-12-08T02:31:08.858583Z",
+   "locked_at": "2026-12-08T12:38:11.578640Z",
    "recorded_at": "2026-12-08T02:31:47.441936+00:00",
    "first_spread_home": -2.5,
    "first_edge": 0.92,
@@ -40747,14 +40877,14 @@
    "away": "Northwestern State",
    "neutral": false,
    "pick": "Grand Canyon",
-   "pick_line": "Grand Canyon -25.0",
-   "spread_home": -25.0,
-   "book": "Odds feed (4 books)",
-   "edge": 0.49,
+   "pick_line": "Grand Canyon -24.5",
+   "spread_home": -24.5,
+   "book": "Draft Kings",
+   "edge": 0.5,
    "tier": "lean",
    "tempo_flag": true,
    "stake": 0,
-   "locked_at": "2026-12-08T02:31:08.858583Z",
+   "locked_at": "2026-12-08T12:38:11.578640Z",
    "recorded_at": "2026-12-08T02:31:47.441936+00:00",
    "first_spread_home": -25.0,
    "first_edge": 0.49,
@@ -40765,6 +40895,11 @@
      "at": "2026-12-08T02:31:08.858583Z",
      "spread_home": -25.0,
      "edge": 0.49
+    },
+    {
+     "at": "2026-12-08T12:38:11.578640Z",
+     "spread_home": -24.5,
+     "edge": 0.5
     }
    ]
   },
@@ -40782,7 +40917,7 @@
    "tier": "lean",
    "tempo_flag": false,
    "stake": 0,
-   "locked_at": "2026-12-08T02:31:08.858583Z",
+   "locked_at": "2026-12-08T12:38:11.578640Z",
    "recorded_at": "2026-12-08T02:31:47.441936+00:00",
    "first_spread_home": -15.5,
    "first_edge": 0.45,
@@ -40810,7 +40945,7 @@
    "tier": "lean",
    "tempo_flag": true,
    "stake": 0,
-   "locked_at": "2026-12-08T02:31:08.858583Z",
+   "locked_at": "2026-12-08T12:38:11.578640Z",
    "recorded_at": "2026-12-08T02:31:47.441936+00:00",
    "first_spread_home": 10.5,
    "first_edge": 0.46,
@@ -40831,14 +40966,14 @@
    "away": "Long Beach State",
    "neutral": false,
    "pick": "San Jos\u00e9 State",
-   "pick_line": "San Jos\u00e9 State -10.5",
-   "spread_home": -10.5,
+   "pick_line": "San Jos\u00e9 State -9.5",
+   "spread_home": -9.5,
    "book": "Draft Kings",
-   "edge": 0.71,
+   "edge": 0.74,
    "tier": "lean",
    "tempo_flag": false,
    "stake": 0,
-   "locked_at": "2026-12-08T02:31:08.858583Z",
+   "locked_at": "2026-12-08T12:38:11.578640Z",
    "recorded_at": "2026-12-08T02:31:47.441936+00:00",
    "first_spread_home": -10.5,
    "first_edge": 0.71,
@@ -40849,6 +40984,11 @@
      "at": "2026-12-08T02:31:08.858583Z",
      "spread_home": -10.5,
      "edge": 0.71
+    },
+    {
+     "at": "2026-12-08T12:38:11.578640Z",
+     "spread_home": -9.5,
+     "edge": 0.74
     }
    ]
   },
@@ -40866,7 +41006,7 @@
    "tier": "lean",
    "tempo_flag": false,
    "stake": 0,
-   "locked_at": "2026-12-08T02:31:08.858583Z",
+   "locked_at": "2026-12-08T12:38:11.578640Z",
    "recorded_at": "2026-12-08T02:31:47.441936+00:00",
    "first_spread_home": -19.5,
    "first_edge": 0.85,
@@ -40894,7 +41034,7 @@
    "tier": "lean",
    "tempo_flag": false,
    "stake": 0,
-   "locked_at": "2026-12-08T02:31:08.858583Z",
+   "locked_at": "2026-12-08T12:38:11.578640Z",
    "recorded_at": "2026-12-08T02:31:47.441936+00:00",
    "first_spread_home": -19.5,
    "first_edge": 0.72,
@@ -40907,7 +41047,63 @@
      "edge": 0.72
     }
    ]
+  },
+  "375726": {
+   "gameId": 375726,
+   "date": "2026-12-09T00:00:00.000Z",
+   "home": "Notre Dame",
+   "away": "Long Island University",
+   "neutral": false,
+   "pick": "Long Island University",
+   "pick_line": "Long Island University +26.5",
+   "spread_home": -26.5,
+   "book": "Draft Kings",
+   "edge": 0.02,
+   "tier": "lean",
+   "tempo_flag": false,
+   "stake": 0,
+   "locked_at": "2026-12-08T12:38:11.578640Z",
+   "recorded_at": "2026-12-08T12:38:52.332445+00:00",
+   "first_spread_home": -26.5,
+   "first_edge": 0.02,
+   "first_at": "2026-12-08T12:38:11.578640Z",
+   "first_pick_line": "Long Island University +26.5",
+   "line_history": [
+    {
+     "at": "2026-12-08T12:38:11.578640Z",
+     "spread_home": -26.5,
+     "edge": 0.02
+    }
+   ]
+  },
+  "375717": {
+   "gameId": 375717,
+   "date": "2026-12-09T00:00:00.000Z",
+   "home": "Manhattan",
+   "away": "Loyola Maryland",
+   "neutral": false,
+   "pick": "Loyola Maryland",
+   "pick_line": "Loyola Maryland +5.5",
+   "spread_home": -5.5,
+   "book": "Draft Kings",
+   "edge": 0.31,
+   "tier": "lean",
+   "tempo_flag": false,
+   "stake": 0,
+   "locked_at": "2026-12-08T12:38:11.578640Z",
+   "recorded_at": "2026-12-08T12:38:52.332445+00:00",
+   "first_spread_home": -5.5,
+   "first_edge": 0.31,
+   "first_at": "2026-12-08T12:38:11.578640Z",
+   "first_pick_line": "Loyola Maryland +5.5",
+   "line_history": [
+    {
+     "at": "2026-12-08T12:38:11.578640Z",
+     "spread_home": -5.5,
+     "edge": 0.31
+    }
+   ]
   }
  },
- "updated": "2026-12-08T02:31:47.445195+00:00"
+ "updated": "2026-12-08T12:38:52.336922+00:00"
 }
