@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-08T23:52:57.364609+00:00",
-  "ourladsUpdatedAt": "2026-12-08T23:52:57.364609+00:00",
+  "generatedAt": "2026-12-12T06:26:33.550273+00:00",
+  "ourladsUpdatedAt": "2026-12-12T06:26:33.550273+00:00",
   "madden27UpdatedAt": "2026-12-02T16:09:51.012352+00:00",
   "pffUpdatedAt": "2026-09-03T03:39:31.345612+00:00",
   "team": "Kansas City Chiefs",
@@ -1000,22 +1000,6 @@
       "pffTied": false
     },
     {
-      "position": "CB",
-      "player": "L'Jarius Sneed",
-      "jersey": "38",
-      "code": "",
-      "isAcquired": false,
-      "isReserve": true,
-      "reserveStatus": "IR",
-      "pffGrade": 50.4,
-      "madden27Rating": 79,
-      "madden27Dev": "Star",
-      "pffPositionRank": 110,
-      "pffPositionTotal": 122,
-      "pffPositionLabel": "CB",
-      "pffTied": false
-    },
-    {
       "position": "RB",
       "player": "Brashard Smith",
       "jersey": "24",
@@ -1141,6 +1125,22 @@
       "pffPositionRank": null,
       "pffPositionTotal": null,
       "pffPositionLabel": "ED",
+      "pffTied": false
+    },
+    {
+      "position": "CB",
+      "player": "L'Jarius Sneed",
+      "jersey": "38",
+      "code": "",
+      "isAcquired": false,
+      "isReserve": true,
+      "reserveStatus": "DFR",
+      "pffGrade": 50.4,
+      "madden27Rating": 79,
+      "madden27Dev": "Star",
+      "pffPositionRank": 110,
+      "pffPositionTotal": 122,
+      "pffPositionLabel": "CB",
       "pffTied": false
     }
   ]

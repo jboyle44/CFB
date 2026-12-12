@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-08T23:52:46.308936+00:00",
-  "ourladsUpdatedAt": "2026-12-08T23:52:46.308936+00:00",
+  "generatedAt": "2026-12-12T06:26:24.033344+00:00",
+  "ourladsUpdatedAt": "2026-12-12T06:26:24.033344+00:00",
   "madden27UpdatedAt": "2026-12-02T16:09:51.008159+00:00",
   "pffUpdatedAt": "2026-09-03T03:39:31.345612+00:00",
   "team": "Houston Texans",
@@ -393,22 +393,6 @@
     },
     {
       "position": "RB",
-      "player": "David Montgomery",
-      "jersey": "32",
-      "code": "T/Det",
-      "isAcquired": true,
-      "isReserve": false,
-      "reserveStatus": null,
-      "pffGrade": 75.2,
-      "madden27Rating": 81,
-      "madden27Dev": "Star",
-      "pffPositionRank": 22,
-      "pffPositionTotal": 73,
-      "pffPositionLabel": "HB",
-      "pffTied": false
-    },
-    {
-      "position": "RB",
       "player": "Woody Marks",
       "jersey": "4",
       "code": "25/4",
@@ -625,7 +609,11 @@
       "reserveStatus": null,
       "pffGrade": null,
       "madden27Rating": null,
-      "madden27Dev": null
+      "madden27Dev": null,
+      "pffPositionRank": null,
+      "pffPositionTotal": null,
+      "pffPositionLabel": null,
+      "pffTied": null
     },
     {
       "position": "MLB",
@@ -658,6 +646,18 @@
       "pffPositionTotal": null,
       "pffPositionLabel": null,
       "pffTied": null
+    },
+    {
+      "position": "MLB",
+      "player": "Caleb Johnson",
+      "jersey": "47",
+      "code": "U/Mia",
+      "isAcquired": true,
+      "isReserve": false,
+      "reserveStatus": null,
+      "pffGrade": null,
+      "madden27Rating": null,
+      "madden27Dev": null
     },
     {
       "position": "LCB",
@@ -1044,6 +1044,22 @@
       "pffTied": null
     },
     {
+      "position": "RB",
+      "player": "David Montgomery",
+      "jersey": "32",
+      "code": "",
+      "isAcquired": false,
+      "isReserve": true,
+      "reserveStatus": "IR",
+      "pffGrade": 75.2,
+      "madden27Rating": 81,
+      "madden27Dev": "Star",
+      "pffPositionRank": 22,
+      "pffPositionTotal": 73,
+      "pffPositionLabel": "HB",
+      "pffTied": false
+    },
+    {
       "position": "WR",
       "player": "Jaylin Noel",
       "jersey": "13",
@@ -1175,22 +1191,6 @@
       "position": "RB",
       "player": "Noah Whittington",
       "jersey": "26",
-      "code": "",
-      "isAcquired": false,
-      "isReserve": true,
-      "reserveStatus": "PS/IR",
-      "pffGrade": null,
-      "madden27Rating": null,
-      "madden27Dev": null,
-      "pffPositionRank": null,
-      "pffPositionTotal": null,
-      "pffPositionLabel": null,
-      "pffTied": null
-    },
-    {
-      "position": "RB",
-      "player": "Jawhar Jordan",
-      "jersey": "25",
       "code": "",
       "isAcquired": false,
       "isReserve": true,

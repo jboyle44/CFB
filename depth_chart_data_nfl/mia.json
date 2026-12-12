@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-08T23:52:22.040554+00:00",
-  "ourladsUpdatedAt": "2026-12-08T23:52:22.040554+00:00",
+  "generatedAt": "2026-12-12T06:26:02.799184+00:00",
+  "ourladsUpdatedAt": "2026-12-12T06:26:02.799184+00:00",
   "madden27UpdatedAt": "2026-12-02T16:09:51.017606+00:00",
   "pffUpdatedAt": "2026-09-03T03:39:31.345612+00:00",
   "team": "Miami Dolphins",
@@ -297,22 +297,6 @@
     },
     {
       "position": "TE",
-      "player": "Seydou Traore",
-      "jersey": "83",
-      "code": "26/5",
-      "isAcquired": false,
-      "isReserve": false,
-      "reserveStatus": null,
-      "pffGrade": null,
-      "madden27Rating": 63,
-      "madden27Dev": "Normal",
-      "pffPositionRank": null,
-      "pffPositionTotal": null,
-      "pffPositionLabel": null,
-      "pffTied": null
-    },
-    {
-      "position": "TE",
       "player": "Justin Joly",
       "jersey": "80",
       "code": "W/Den",
@@ -441,22 +425,6 @@
     },
     {
       "position": "LDE",
-      "player": "Rodney McGraw",
-      "jersey": "59",
-      "code": "CF26",
-      "isAcquired": false,
-      "isReserve": false,
-      "reserveStatus": null,
-      "pffGrade": null,
-      "madden27Rating": 66,
-      "madden27Dev": "Normal",
-      "pffPositionRank": null,
-      "pffPositionTotal": null,
-      "pffPositionLabel": null,
-      "pffTied": null
-    },
-    {
-      "position": "LDE",
       "player": "Eric Watts",
       "jersey": "95",
       "code": "SF26",
@@ -470,6 +438,18 @@
       "pffPositionTotal": null,
       "pffPositionLabel": null,
       "pffTied": null
+    },
+    {
+      "position": "LDE",
+      "player": "Max Llewellyn",
+      "jersey": "57",
+      "code": "26/7",
+      "isAcquired": false,
+      "isReserve": false,
+      "reserveStatus": null,
+      "pffGrade": null,
+      "madden27Rating": null,
+      "madden27Dev": null
     },
     {
       "position": "LDT",
@@ -616,6 +596,18 @@
       "pffTied": null
     },
     {
+      "position": "MLB",
+      "player": "Liam Anderson",
+      "jersey": "50",
+      "code": "SF26",
+      "isAcquired": false,
+      "isReserve": false,
+      "reserveStatus": null,
+      "pffGrade": null,
+      "madden27Rating": null,
+      "madden27Dev": null
+    },
+    {
       "position": "LCB",
       "player": "JuJu Brents",
       "jersey": "8",
@@ -649,19 +641,15 @@
     },
     {
       "position": "LCB",
-      "player": "Marcellas Dial Jr.",
-      "jersey": "24",
-      "code": "W/NE",
-      "isAcquired": true,
+      "player": "Tyrique Stevenson Sr.",
+      "jersey": "",
+      "code": "SF26",
+      "isAcquired": false,
       "isReserve": false,
       "reserveStatus": null,
       "pffGrade": null,
-      "madden27Rating": 66,
-      "madden27Dev": "Normal",
-      "pffPositionRank": null,
-      "pffPositionTotal": null,
-      "pffPositionLabel": null,
-      "pffTied": null
+      "madden27Rating": null,
+      "madden27Dev": null
     },
     {
       "position": "SS",
@@ -745,31 +733,15 @@
     },
     {
       "position": "RCB",
-      "player": "Jaylin Simpson",
-      "jersey": "32",
-      "code": "SF26",
-      "isAcquired": false,
+      "player": "Marcellas Dial Jr.",
+      "jersey": "24",
+      "code": "W/NE",
+      "isAcquired": true,
       "isReserve": false,
       "reserveStatus": null,
       "pffGrade": null,
-      "madden27Rating": 68,
+      "madden27Rating": 66,
       "madden27Dev": "Normal",
-      "pffPositionRank": null,
-      "pffPositionTotal": null,
-      "pffPositionLabel": null,
-      "pffTied": null
-    },
-    {
-      "position": "NB",
-      "player": "Chris Johnson",
-      "jersey": "3",
-      "code": "26/1",
-      "isAcquired": false,
-      "isReserve": false,
-      "reserveStatus": null,
-      "pffGrade": null,
-      "madden27Rating": 77,
-      "madden27Dev": "Star",
       "pffPositionRank": null,
       "pffPositionTotal": null,
       "pffPositionLabel": null,
@@ -792,20 +764,20 @@
       "pffTied": null
     },
     {
-      "position": "PT",
-      "player": "Bradley Pinion",
-      "jersey": "48",
-      "code": "U/Atl",
-      "isAcquired": true,
+      "position": "NB",
+      "player": "Jaylin Simpson",
+      "jersey": "32",
+      "code": "SF26",
+      "isAcquired": false,
       "isReserve": false,
       "reserveStatus": null,
-      "pffGrade": 75.9,
-      "madden27Rating": 77,
+      "pffGrade": null,
+      "madden27Rating": 68,
       "madden27Dev": "Normal",
-      "pffPositionRank": 11,
-      "pffPositionTotal": 36,
-      "pffPositionLabel": "P",
-      "pffTied": false
+      "pffPositionRank": null,
+      "pffPositionTotal": null,
+      "pffPositionLabel": null,
+      "pffTied": null
     },
     {
       "position": "PT",
@@ -833,7 +805,11 @@
       "reserveStatus": null,
       "pffGrade": null,
       "madden27Rating": null,
-      "madden27Dev": null
+      "madden27Dev": null,
+      "pffPositionRank": null,
+      "pffPositionTotal": null,
+      "pffPositionLabel": null,
+      "pffTied": null
     },
     {
       "position": "LS",
@@ -850,22 +826,6 @@
       "pffPositionTotal": null,
       "pffPositionLabel": null,
       "pffTied": null
-    },
-    {
-      "position": "H",
-      "player": "Bradley Pinion",
-      "jersey": "48",
-      "code": "U/Atl",
-      "isAcquired": true,
-      "isReserve": false,
-      "reserveStatus": null,
-      "pffGrade": 75.9,
-      "madden27Rating": 77,
-      "madden27Dev": "Normal",
-      "pffPositionRank": 11,
-      "pffPositionTotal": 36,
-      "pffPositionLabel": "P",
-      "pffTied": false
     },
     {
       "position": "H",
@@ -893,7 +853,11 @@
       "reserveStatus": null,
       "pffGrade": null,
       "madden27Rating": null,
-      "madden27Dev": null
+      "madden27Dev": null,
+      "pffPositionRank": null,
+      "pffPositionTotal": null,
+      "pffPositionLabel": null,
+      "pffTied": null
     },
     {
       "position": "PR",
@@ -960,6 +924,54 @@
       "pffTied": null
     },
     {
+      "position": "PT",
+      "player": "Bradley Pinion",
+      "jersey": "48",
+      "code": "",
+      "isAcquired": false,
+      "isReserve": true,
+      "reserveStatus": "IR",
+      "pffGrade": 75.9,
+      "madden27Rating": 77,
+      "madden27Dev": "Normal",
+      "pffPositionRank": 11,
+      "pffPositionTotal": 36,
+      "pffPositionLabel": "P",
+      "pffTied": false
+    },
+    {
+      "position": "TE",
+      "player": "Seydou Traore",
+      "jersey": "83",
+      "code": "",
+      "isAcquired": false,
+      "isReserve": true,
+      "reserveStatus": "IR",
+      "pffGrade": null,
+      "madden27Rating": 63,
+      "madden27Dev": "Normal",
+      "pffPositionRank": null,
+      "pffPositionTotal": null,
+      "pffPositionLabel": null,
+      "pffTied": null
+    },
+    {
+      "position": "DE",
+      "player": "Rodney McGraw",
+      "jersey": "59",
+      "code": "",
+      "isAcquired": false,
+      "isReserve": true,
+      "reserveStatus": "IR",
+      "pffGrade": null,
+      "madden27Rating": 66,
+      "madden27Dev": "Normal",
+      "pffPositionRank": null,
+      "pffPositionTotal": null,
+      "pffPositionLabel": null,
+      "pffTied": null
+    },
+    {
       "position": "LB",
       "player": "Ronnie Harrison Jr.",
       "jersey": "56",
@@ -976,16 +988,16 @@
       "pffTied": true
     },
     {
-      "position": "LB",
-      "player": "Trey Moore",
-      "jersey": "17",
+      "position": "CB",
+      "player": "Chris Johnson",
+      "jersey": "3",
       "code": "",
       "isAcquired": false,
       "isReserve": true,
       "reserveStatus": "IR",
       "pffGrade": null,
-      "madden27Rating": 72,
-      "madden27Dev": "Normal",
+      "madden27Rating": 77,
+      "madden27Dev": "Star",
       "pffPositionRank": null,
       "pffPositionTotal": null,
       "pffPositionLabel": null,
@@ -1118,6 +1130,22 @@
       "pffPositionTotal": null,
       "pffPositionLabel": "QB",
       "pffTied": false
+    },
+    {
+      "position": "LB",
+      "player": "Trey Moore",
+      "jersey": "17",
+      "code": "",
+      "isAcquired": false,
+      "isReserve": true,
+      "reserveStatus": "DFR",
+      "pffGrade": null,
+      "madden27Rating": 72,
+      "madden27Dev": "Normal",
+      "pffPositionRank": null,
+      "pffPositionTotal": null,
+      "pffPositionLabel": null,
+      "pffTied": null
     }
   ]
 }

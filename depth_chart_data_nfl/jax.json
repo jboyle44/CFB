@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-08T23:52:50.757066+00:00",
-  "ourladsUpdatedAt": "2026-12-08T23:52:50.757066+00:00",
+  "generatedAt": "2026-12-12T06:26:27.835851+00:00",
+  "ourladsUpdatedAt": "2026-12-12T06:26:27.835851+00:00",
   "madden27UpdatedAt": "2026-12-02T16:09:51.010987+00:00",
   "pffUpdatedAt": "2026-09-03T03:39:31.345612+00:00",
   "team": "Jacksonville Jaguars",
@@ -120,6 +120,22 @@
       "pffTied": false
     },
     {
+      "position": "LT",
+      "player": "Patrick Mekari",
+      "jersey": "65",
+      "code": "U/Bal",
+      "isAcquired": true,
+      "isReserve": false,
+      "reserveStatus": null,
+      "pffGrade": null,
+      "madden27Rating": 73,
+      "madden27Dev": "Normal",
+      "pffPositionRank": null,
+      "pffPositionTotal": null,
+      "pffPositionLabel": null,
+      "pffTied": null
+    },
+    {
       "position": "LG",
       "player": "Emmanuel Pregnon",
       "jersey": "75",
@@ -182,22 +198,6 @@
       "pffPositionTotal": 87,
       "pffPositionLabel": "G",
       "pffTied": true
-    },
-    {
-      "position": "RG",
-      "player": "Patrick Mekari",
-      "jersey": "65",
-      "code": "U/Bal",
-      "isAcquired": true,
-      "isReserve": false,
-      "reserveStatus": null,
-      "pffGrade": null,
-      "madden27Rating": 73,
-      "madden27Dev": "Normal",
-      "pffPositionRank": null,
-      "pffPositionTotal": null,
-      "pffPositionLabel": null,
-      "pffTied": null
     },
     {
       "position": "RT",
@@ -394,14 +394,18 @@
     {
       "position": "RB",
       "player": "J.K. Dobbins",
-      "jersey": "",
+      "jersey": "17",
       "code": "SF26",
       "isAcquired": false,
       "isReserve": false,
       "reserveStatus": null,
       "pffGrade": null,
       "madden27Rating": null,
-      "madden27Dev": null
+      "madden27Dev": null,
+      "pffPositionRank": null,
+      "pffPositionTotal": null,
+      "pffPositionLabel": null,
+      "pffTied": null
     },
     {
       "position": "LDE",

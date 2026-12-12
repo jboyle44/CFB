@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-08T23:52:35.252797+00:00",
-  "ourladsUpdatedAt": "2026-12-08T23:52:35.252797+00:00",
+  "generatedAt": "2026-12-12T06:26:14.338115+00:00",
+  "ourladsUpdatedAt": "2026-12-12T06:26:14.338115+00:00",
   "madden27UpdatedAt": "2026-12-02T16:09:51.026645+00:00",
   "pffUpdatedAt": "2026-09-03T03:39:31.345612+00:00",
   "team": "Pittsburgh Steelers",
@@ -552,22 +552,6 @@
       "pffTied": false
     },
     {
-      "position": "LOLB",
-      "player": "Kj Henry",
-      "jersey": "57",
-      "code": "SF26",
-      "isAcquired": false,
-      "isReserve": false,
-      "reserveStatus": null,
-      "pffGrade": null,
-      "madden27Rating": 65,
-      "madden27Dev": "Normal",
-      "pffPositionRank": null,
-      "pffPositionTotal": null,
-      "pffPositionLabel": null,
-      "pffTied": null
-    },
-    {
       "position": "LILB",
       "player": "Patrick Queen",
       "jersey": "6",
@@ -726,6 +710,18 @@
       "pffPositionTotal": 107,
       "pffPositionLabel": "S",
       "pffTied": false
+    },
+    {
+      "position": "SS",
+      "player": "Sebastian Castro",
+      "jersey": "49",
+      "code": "W/TB",
+      "isAcquired": true,
+      "isReserve": false,
+      "reserveStatus": null,
+      "pffGrade": null,
+      "madden27Rating": null,
+      "madden27Dev": null
     },
     {
       "position": "FS",
@@ -1150,7 +1146,7 @@
       "code": "",
       "isAcquired": false,
       "isReserve": true,
-      "reserveStatus": "PUP",
+      "reserveStatus": "DFR",
       "pffGrade": null,
       "madden27Rating": 68,
       "madden27Dev": "Normal",

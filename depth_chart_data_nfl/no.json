@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-08T23:53:08.470393+00:00",
-  "ourladsUpdatedAt": "2026-12-08T23:53:08.470393+00:00",
+  "generatedAt": "2026-12-12T06:26:43.062431+00:00",
+  "ourladsUpdatedAt": "2026-12-12T06:26:43.062431+00:00",
   "madden27UpdatedAt": "2026-12-02T16:09:51.021431+00:00",
   "pffUpdatedAt": "2026-09-03T03:39:31.345612+00:00",
   "team": "New Orleans Saints",
@@ -22,6 +22,18 @@
       "pffPositionTotal": 143,
       "pffPositionLabel": "WR",
       "pffTied": false
+    },
+    {
+      "position": "LWR",
+      "player": "Cedric Tillman",
+      "jersey": "13",
+      "code": "SF26",
+      "isAcquired": false,
+      "isReserve": false,
+      "reserveStatus": null,
+      "pffGrade": null,
+      "madden27Rating": null,
+      "madden27Dev": null
     },
     {
       "position": "RWR",
@@ -376,22 +388,6 @@
       "pffTied": false
     },
     {
-      "position": "RB",
-      "player": "Cj Donaldson",
-      "jersey": "43",
-      "code": "CF26",
-      "isAcquired": false,
-      "isReserve": false,
-      "reserveStatus": null,
-      "pffGrade": null,
-      "madden27Rating": 63,
-      "madden27Dev": "Normal",
-      "pffPositionRank": null,
-      "pffPositionTotal": null,
-      "pffPositionLabel": null,
-      "pffTied": null
-    },
-    {
       "position": "LDE",
       "player": "Vernon Broughton",
       "jersey": "91",
@@ -682,14 +678,18 @@
     {
       "position": "LCB",
       "player": "Christian Braswell",
-      "jersey": "",
+      "jersey": "21",
       "code": "P/Phi",
       "isAcquired": true,
       "isReserve": false,
       "reserveStatus": null,
       "pffGrade": null,
       "madden27Rating": null,
-      "madden27Dev": null
+      "madden27Dev": null,
+      "pffPositionRank": null,
+      "pffPositionTotal": null,
+      "pffPositionLabel": null,
+      "pffTied": null
     },
     {
       "position": "SS",
@@ -958,6 +958,22 @@
       "pffGrade": null,
       "madden27Rating": 75,
       "madden27Dev": "Star",
+      "pffPositionRank": null,
+      "pffPositionTotal": null,
+      "pffPositionLabel": null,
+      "pffTied": null
+    },
+    {
+      "position": "RB",
+      "player": "Cj Donaldson",
+      "jersey": "43",
+      "code": "",
+      "isAcquired": false,
+      "isReserve": true,
+      "reserveStatus": "IR",
+      "pffGrade": null,
+      "madden27Rating": 63,
+      "madden27Dev": "Normal",
       "pffPositionRank": null,
       "pffPositionTotal": null,
       "pffPositionLabel": null,

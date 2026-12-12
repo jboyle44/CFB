@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-08T23:52:41.901966+00:00",
-  "ourladsUpdatedAt": "2026-12-08T23:52:41.901966+00:00",
+  "generatedAt": "2026-12-12T06:26:20.194173+00:00",
+  "ourladsUpdatedAt": "2026-12-12T06:26:20.194173+00:00",
   "madden27UpdatedAt": "2026-12-02T16:09:51.006704+00:00",
   "pffUpdatedAt": "2026-09-03T03:39:31.345612+00:00",
   "team": "Green Bay Packers",
@@ -262,22 +262,6 @@
       "pffPositionTotal": 87,
       "pffPositionLabel": "G",
       "pffTied": false
-    },
-    {
-      "position": "RT",
-      "player": "Mekhi Becton Sr.",
-      "jersey": "74",
-      "code": "CC/LAC",
-      "isAcquired": true,
-      "isReserve": false,
-      "reserveStatus": null,
-      "pffGrade": null,
-      "madden27Rating": 73,
-      "madden27Dev": "Normal",
-      "pffPositionRank": null,
-      "pffPositionTotal": null,
-      "pffPositionLabel": null,
-      "pffTied": null
     },
     {
       "position": "TE",
@@ -968,22 +952,6 @@
       "pffTied": false
     },
     {
-      "position": "OG",
-      "player": "Jacob Monk",
-      "jersey": "62",
-      "code": "",
-      "isAcquired": false,
-      "isReserve": true,
-      "reserveStatus": "IR",
-      "pffGrade": 73.7,
-      "madden27Rating": 66,
-      "madden27Dev": "Normal",
-      "pffPositionRank": null,
-      "pffPositionTotal": null,
-      "pffPositionLabel": "C",
-      "pffTied": false
-    },
-    {
       "position": "DT",
       "player": "Javon Hargrave",
       "jersey": "98",
@@ -1014,22 +982,6 @@
       "pffPositionTotal": 146,
       "pffPositionLabel": "DI",
       "pffTied": false
-    },
-    {
-      "position": "OLB",
-      "player": "Collin Oliver",
-      "jersey": "45",
-      "code": "",
-      "isAcquired": false,
-      "isReserve": true,
-      "reserveStatus": "IR",
-      "pffGrade": null,
-      "madden27Rating": 70,
-      "madden27Dev": "Normal",
-      "pffPositionRank": null,
-      "pffPositionTotal": null,
-      "pffPositionLabel": null,
-      "pffTied": null
     },
     {
       "position": "ILB",
@@ -1142,6 +1094,38 @@
       "pffPositionTotal": null,
       "pffPositionLabel": "DI",
       "pffTied": false
+    },
+    {
+      "position": "OG",
+      "player": "Jacob Monk",
+      "jersey": "62",
+      "code": "",
+      "isAcquired": false,
+      "isReserve": true,
+      "reserveStatus": "DFR",
+      "pffGrade": 73.7,
+      "madden27Rating": 66,
+      "madden27Dev": "Normal",
+      "pffPositionRank": null,
+      "pffPositionTotal": null,
+      "pffPositionLabel": "C",
+      "pffTied": false
+    },
+    {
+      "position": "OLB",
+      "player": "Collin Oliver",
+      "jersey": "45",
+      "code": "",
+      "isAcquired": false,
+      "isReserve": true,
+      "reserveStatus": "DFR",
+      "pffGrade": null,
+      "madden27Rating": 70,
+      "madden27Dev": "Normal",
+      "pffPositionRank": null,
+      "pffPositionTotal": null,
+      "pffPositionLabel": null,
+      "pffTied": null
     }
   ]
 }

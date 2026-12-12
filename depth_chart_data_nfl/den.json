@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-08T23:52:55.158678+00:00",
-  "ourladsUpdatedAt": "2026-12-08T23:52:55.158678+00:00",
+  "generatedAt": "2026-12-12T06:26:31.638578+00:00",
+  "ourladsUpdatedAt": "2026-12-12T06:26:31.638578+00:00",
   "madden27UpdatedAt": "2026-12-02T16:09:51.003857+00:00",
   "pffUpdatedAt": "2026-09-03T03:39:31.345612+00:00",
   "team": "Denver Broncos",
@@ -22,22 +22,6 @@
       "pffPositionTotal": 143,
       "pffPositionLabel": "WR",
       "pffTied": true
-    },
-    {
-      "position": "LWR",
-      "player": "Lil'Jordan Humphrey",
-      "jersey": "5",
-      "code": "P/NYG",
-      "isAcquired": true,
-      "isReserve": false,
-      "reserveStatus": null,
-      "pffGrade": 57.3,
-      "madden27Rating": 69,
-      "madden27Dev": "Normal",
-      "pffPositionRank": 112,
-      "pffPositionTotal": 143,
-      "pffPositionLabel": "WR",
-      "pffTied": false
     },
     {
       "position": "RWR",
@@ -968,22 +952,6 @@
       "pffTied": false
     },
     {
-      "position": "DT",
-      "player": "Eyioma Uwazurike",
-      "jersey": "96",
-      "code": "",
-      "isAcquired": false,
-      "isReserve": true,
-      "reserveStatus": "IR",
-      "pffGrade": 58.7,
-      "madden27Rating": 70,
-      "madden27Dev": "Normal",
-      "pffPositionRank": 63,
-      "pffPositionTotal": 146,
-      "pffPositionLabel": "DI",
-      "pffTied": true
-    },
-    {
       "position": "OLB",
       "player": "Jonah Elliss",
       "jersey": "52",
@@ -1009,6 +977,22 @@
       "reserveStatus": "IR",
       "pffGrade": null,
       "madden27Rating": 64,
+      "madden27Dev": "Normal",
+      "pffPositionRank": null,
+      "pffPositionTotal": null,
+      "pffPositionLabel": null,
+      "pffTied": null
+    },
+    {
+      "position": "TE",
+      "player": "Caleb Lohner",
+      "jersey": "84",
+      "code": "",
+      "isAcquired": false,
+      "isReserve": true,
+      "reserveStatus": "IR",
+      "pffGrade": null,
+      "madden27Rating": 60,
       "madden27Dev": "Normal",
       "pffPositionRank": null,
       "pffPositionTotal": null,
@@ -1080,20 +1064,20 @@
       "pffTied": null
     },
     {
-      "position": "TE",
-      "player": "Caleb Lohner",
-      "jersey": "84",
+      "position": "DT",
+      "player": "Eyioma Uwazurike",
+      "jersey": "96",
       "code": "",
       "isAcquired": false,
       "isReserve": true,
       "reserveStatus": "DFR",
-      "pffGrade": null,
-      "madden27Rating": 60,
+      "pffGrade": 58.7,
+      "madden27Rating": 70,
       "madden27Dev": "Normal",
-      "pffPositionRank": null,
-      "pffPositionTotal": null,
-      "pffPositionLabel": null,
-      "pffTied": null
+      "pffPositionRank": 63,
+      "pffPositionTotal": 146,
+      "pffPositionLabel": "DI",
+      "pffTied": true
     }
   ]
 }

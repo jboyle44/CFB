@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-08T23:53:06.262753+00:00",
-  "ourladsUpdatedAt": "2026-12-08T23:53:06.262753+00:00",
+  "generatedAt": "2026-12-12T06:26:41.157515+00:00",
+  "ourladsUpdatedAt": "2026-12-12T06:26:41.157515+00:00",
   "madden27UpdatedAt": "2026-12-02T16:09:50.997075+00:00",
   "pffUpdatedAt": "2026-09-03T03:39:31.345612+00:00",
   "team": "Carolina Panthers",
@@ -369,7 +369,11 @@
       "reserveStatus": null,
       "pffGrade": null,
       "madden27Rating": null,
-      "madden27Dev": null
+      "madden27Dev": null,
+      "pffPositionRank": null,
+      "pffPositionTotal": null,
+      "pffPositionLabel": null,
+      "pffTied": null
     },
     {
       "position": "RB",
@@ -1114,7 +1118,7 @@
       "code": "",
       "isAcquired": false,
       "isReserve": true,
-      "reserveStatus": "NFI",
+      "reserveStatus": "DFR",
       "pffGrade": null,
       "madden27Rating": 80,
       "madden27Dev": "Star",

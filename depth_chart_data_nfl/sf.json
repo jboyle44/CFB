@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-08T23:53:17.315572+00:00",
-  "ourladsUpdatedAt": "2026-12-08T23:53:17.315572+00:00",
+  "generatedAt": "2026-12-12T06:26:50.677840+00:00",
+  "ourladsUpdatedAt": "2026-12-12T06:26:50.677840+00:00",
   "madden27UpdatedAt": "2026-12-02T16:09:51.028035+00:00",
   "pffUpdatedAt": "2026-09-03T03:39:31.345612+00:00",
   "team": "San Francisco 49ers",
@@ -38,6 +38,18 @@
       "pffPositionTotal": 143,
       "pffPositionLabel": "WR",
       "pffTied": true
+    },
+    {
+      "position": "LWR",
+      "player": "Brandin Cooks",
+      "jersey": "84",
+      "code": "U/Buf",
+      "isAcquired": true,
+      "isReserve": false,
+      "reserveStatus": null,
+      "pffGrade": null,
+      "madden27Rating": null,
+      "madden27Dev": null
     },
     {
       "position": "RWR",
@@ -472,6 +484,18 @@
       "pffTied": null
     },
     {
+      "position": "LDT",
+      "player": "McKinnley Jackson",
+      "jersey": "65",
+      "code": "SF26",
+      "isAcquired": false,
+      "isReserve": false,
+      "reserveStatus": null,
+      "pffGrade": null,
+      "madden27Rating": null,
+      "madden27Dev": null
+    },
+    {
       "position": "RDT",
       "player": "Deforest Buckner",
       "jersey": "99",
@@ -486,22 +510,6 @@
       "pffPositionTotal": null,
       "pffPositionLabel": null,
       "pffTied": null
-    },
-    {
-      "position": "RDT",
-      "player": "C.J. West",
-      "jersey": "90",
-      "code": "25/4",
-      "isAcquired": false,
-      "isReserve": false,
-      "reserveStatus": null,
-      "pffGrade": 39.7,
-      "madden27Rating": 69,
-      "madden27Dev": "Normal",
-      "pffPositionRank": 139,
-      "pffPositionTotal": 146,
-      "pffPositionLabel": "DI",
-      "pffTied": false
     },
     {
       "position": "RDT",
@@ -694,22 +702,6 @@
       "pffPositionTotal": 107,
       "pffPositionLabel": "S",
       "pffTied": false
-    },
-    {
-      "position": "SS",
-      "player": "Malik Mustapha",
-      "jersey": "6",
-      "code": "24/4",
-      "isAcquired": false,
-      "isReserve": false,
-      "reserveStatus": null,
-      "pffGrade": 64.5,
-      "madden27Rating": 78,
-      "madden27Dev": "Normal",
-      "pffPositionRank": 50,
-      "pffPositionTotal": 107,
-      "pffPositionLabel": "S",
-      "pffTied": true
     },
     {
       "position": "FS",
@@ -968,6 +960,22 @@
       "pffTied": null
     },
     {
+      "position": "DT",
+      "player": "C.J. West",
+      "jersey": "90",
+      "code": "",
+      "isAcquired": false,
+      "isReserve": true,
+      "reserveStatus": "IR",
+      "pffGrade": 39.7,
+      "madden27Rating": 69,
+      "madden27Dev": "Normal",
+      "pffPositionRank": 139,
+      "pffPositionTotal": 146,
+      "pffPositionLabel": "DI",
+      "pffTied": false
+    },
+    {
       "position": "WR",
       "player": "Christian Kirk",
       "jersey": "3",
@@ -1061,6 +1069,22 @@
       "pffPositionRank": 79,
       "pffPositionTotal": 129,
       "pffPositionLabel": "ED",
+      "pffTied": true
+    },
+    {
+      "position": "S",
+      "player": "Malik Mustapha",
+      "jersey": "6",
+      "code": "",
+      "isAcquired": false,
+      "isReserve": true,
+      "reserveStatus": "IR",
+      "pffGrade": 64.5,
+      "madden27Rating": 78,
+      "madden27Dev": "Normal",
+      "pffPositionRank": 50,
+      "pffPositionTotal": 107,
+      "pffPositionLabel": "S",
       "pffTied": true
     },
     {

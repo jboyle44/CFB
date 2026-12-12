@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-08T23:53:10.711966+00:00",
-  "ourladsUpdatedAt": "2026-12-08T23:53:10.711966+00:00",
+  "generatedAt": "2026-12-12T06:26:44.947495+00:00",
+  "ourladsUpdatedAt": "2026-12-12T06:26:44.947495+00:00",
   "madden27UpdatedAt": "2026-12-02T16:09:51.030701+00:00",
   "pffUpdatedAt": "2026-09-03T03:39:31.345612+00:00",
   "team": "Tampa Bay Buccaneers",
@@ -392,6 +392,18 @@
       "pffTied": null
     },
     {
+      "position": "RB",
+      "player": "Josh Williams",
+      "jersey": "18",
+      "code": "CF25",
+      "isAcquired": false,
+      "isReserve": false,
+      "reserveStatus": null,
+      "pffGrade": null,
+      "madden27Rating": null,
+      "madden27Dev": null
+    },
+    {
       "position": "LDE",
       "player": "Calijah Kancey",
       "jersey": "94",
@@ -758,22 +770,6 @@
       "pffPositionTotal": 122,
       "pffPositionLabel": "CB",
       "pffTied": false
-    },
-    {
-      "position": "RCB",
-      "player": "Josh Hayes",
-      "jersey": "32",
-      "code": "23/6",
-      "isAcquired": false,
-      "isReserve": false,
-      "reserveStatus": null,
-      "pffGrade": null,
-      "madden27Rating": 69,
-      "madden27Dev": "Normal",
-      "pffPositionRank": null,
-      "pffPositionTotal": null,
-      "pffPositionLabel": null,
-      "pffTied": null
     },
     {
       "position": "NB",

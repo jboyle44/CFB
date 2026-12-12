@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-08T23:53:04.058332+00:00",
-  "ourladsUpdatedAt": "2026-12-08T23:53:04.058332+00:00",
+  "generatedAt": "2026-12-12T06:26:39.229952+00:00",
+  "ourladsUpdatedAt": "2026-12-12T06:26:39.229952+00:00",
   "madden27UpdatedAt": "2026-12-02T16:09:50.992831+00:00",
   "pffUpdatedAt": "2026-09-03T03:39:31.345612+00:00",
   "team": "Atlanta Falcons",
@@ -313,22 +313,6 @@
     },
     {
       "position": "QB",
-      "player": "Michael Penix Jr.",
-      "jersey": "9",
-      "code": "24/1",
-      "isAcquired": false,
-      "isReserve": false,
-      "reserveStatus": null,
-      "pffGrade": 58.0,
-      "madden27Rating": 74,
-      "madden27Dev": "Star",
-      "pffPositionRank": 39,
-      "pffPositionTotal": 45,
-      "pffPositionLabel": "QB",
-      "pffTied": false
-    },
-    {
-      "position": "QB",
       "player": "Andy Dalton",
       "jersey": "13",
       "code": "SF26",
@@ -401,7 +385,11 @@
       "reserveStatus": null,
       "pffGrade": null,
       "madden27Rating": null,
-      "madden27Dev": null
+      "madden27Dev": null,
+      "pffPositionRank": null,
+      "pffPositionTotal": null,
+      "pffPositionLabel": null,
+      "pffTied": null
     },
     {
       "position": "DE",
@@ -533,19 +521,27 @@
     },
     {
       "position": "WLB",
-      "player": "Josh Woods",
-      "jersey": "46",
-      "code": "U/Arz",
+      "player": "Brian Asamoah II",
+      "jersey": "41",
+      "code": "U/Cin",
       "isAcquired": true,
       "isReserve": false,
       "reserveStatus": null,
-      "pffGrade": 63.9,
-      "madden27Rating": 61,
-      "madden27Dev": "Normal",
-      "pffPositionRank": null,
-      "pffPositionTotal": null,
-      "pffPositionLabel": "LB",
-      "pffTied": false
+      "pffGrade": null,
+      "madden27Rating": null,
+      "madden27Dev": null
+    },
+    {
+      "position": "WLB",
+      "player": "Jamal Hill",
+      "jersey": "45",
+      "code": "P/Jax",
+      "isAcquired": true,
+      "isReserve": false,
+      "reserveStatus": null,
+      "pffGrade": null,
+      "madden27Rating": null,
+      "madden27Dev": null
     },
     {
       "position": "MLB",
@@ -562,6 +558,22 @@
       "pffPositionTotal": null,
       "pffPositionLabel": null,
       "pffTied": null
+    },
+    {
+      "position": "MLB",
+      "player": "Josh Woods",
+      "jersey": "42",
+      "code": "U/Arz",
+      "isAcquired": true,
+      "isReserve": false,
+      "reserveStatus": null,
+      "pffGrade": 63.9,
+      "madden27Rating": 61,
+      "madden27Dev": "Normal",
+      "pffPositionRank": null,
+      "pffPositionTotal": null,
+      "pffPositionLabel": "LB",
+      "pffTied": false
     },
     {
       "position": "ROLB",
@@ -948,6 +960,22 @@
       "pffTied": null
     },
     {
+      "position": "QB",
+      "player": "Michael Penix Jr.",
+      "jersey": "9",
+      "code": "",
+      "isAcquired": false,
+      "isReserve": true,
+      "reserveStatus": "IR",
+      "pffGrade": 58.0,
+      "madden27Rating": 74,
+      "madden27Dev": "Star",
+      "pffPositionRank": 39,
+      "pffPositionTotal": 45,
+      "pffPositionLabel": "QB",
+      "pffTied": false
+    },
+    {
       "position": "ILB",
       "player": "Divine Deablo",
       "jersey": "0",
@@ -994,22 +1022,6 @@
       "pffPositionTotal": null,
       "pffPositionLabel": null,
       "pffTied": null
-    },
-    {
-      "position": "OLB",
-      "player": "Samson Ebukam",
-      "jersey": "52",
-      "code": "",
-      "isAcquired": false,
-      "isReserve": true,
-      "reserveStatus": "IR",
-      "pffGrade": 64.1,
-      "madden27Rating": 76,
-      "madden27Dev": "Normal",
-      "pffPositionRank": 69,
-      "pffPositionTotal": 129,
-      "pffPositionLabel": "ED",
-      "pffTied": true
     },
     {
       "position": "OT",
@@ -1138,6 +1150,22 @@
       "pffPositionTotal": null,
       "pffPositionLabel": null,
       "pffTied": null
+    },
+    {
+      "position": "OLB",
+      "player": "Samson Ebukam",
+      "jersey": "52",
+      "code": "",
+      "isAcquired": false,
+      "isReserve": true,
+      "reserveStatus": "DFR",
+      "pffGrade": 64.1,
+      "madden27Rating": 76,
+      "madden27Dev": "Normal",
+      "pffPositionRank": 69,
+      "pffPositionTotal": 129,
+      "pffPositionLabel": "ED",
+      "pffTied": true
     }
   ]
 }
