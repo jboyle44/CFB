@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-12T06:26:50.677840+00:00",
-  "ourladsUpdatedAt": "2026-12-12T06:26:50.677840+00:00",
+  "generatedAt": "2026-12-16T06:15:07.809558+00:00",
+  "ourladsUpdatedAt": "2026-12-16T06:15:07.809558+00:00",
   "madden27UpdatedAt": "2026-12-02T16:09:51.028035+00:00",
   "pffUpdatedAt": "2026-09-03T03:39:31.345612+00:00",
   "team": "San Francisco 49ers",
@@ -49,7 +49,11 @@
       "reserveStatus": null,
       "pffGrade": null,
       "madden27Rating": null,
-      "madden27Dev": null
+      "madden27Dev": null,
+      "pffPositionRank": null,
+      "pffPositionTotal": null,
+      "pffPositionLabel": null,
+      "pffTied": null
     },
     {
       "position": "RWR",
@@ -493,7 +497,11 @@
       "reserveStatus": null,
       "pffGrade": null,
       "madden27Rating": null,
-      "madden27Dev": null
+      "madden27Dev": null,
+      "pffPositionRank": null,
+      "pffPositionTotal": null,
+      "pffPositionLabel": null,
+      "pffTied": null
     },
     {
       "position": "RDT",

@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-12T06:26:10.443046+00:00",
-  "ourladsUpdatedAt": "2026-12-12T06:26:10.443046+00:00",
+  "generatedAt": "2026-12-16T06:14:23.498909+00:00",
+  "ourladsUpdatedAt": "2026-12-16T06:14:23.498909+00:00",
   "madden27UpdatedAt": "2026-12-02T16:09:50.999788+00:00",
   "pffUpdatedAt": "2026-09-03T03:39:31.345612+00:00",
   "team": "Cincinnati Bengals",
@@ -777,22 +777,6 @@
     },
     {
       "position": "NB",
-      "player": "Jalen Davis",
-      "jersey": "35",
-      "code": "SF20",
-      "isAcquired": false,
-      "isReserve": false,
-      "reserveStatus": null,
-      "pffGrade": 65.5,
-      "madden27Rating": 66,
-      "madden27Dev": "Normal",
-      "pffPositionRank": 47,
-      "pffPositionTotal": 122,
-      "pffPositionLabel": "CB",
-      "pffTied": false
-    },
-    {
-      "position": "NB",
       "player": "Josh Newton",
       "jersey": "28",
       "code": "24/5",
@@ -806,6 +790,22 @@
       "pffPositionTotal": 122,
       "pffPositionLabel": "CB",
       "pffTied": true
+    },
+    {
+      "position": "NB",
+      "player": "Jalen Davis",
+      "jersey": "35",
+      "code": "SF20",
+      "isAcquired": false,
+      "isReserve": false,
+      "reserveStatus": null,
+      "pffGrade": 65.5,
+      "madden27Rating": 66,
+      "madden27Dev": "Normal",
+      "pffPositionRank": 47,
+      "pffPositionTotal": 122,
+      "pffPositionLabel": "CB",
+      "pffTied": false
     },
     {
       "position": "PT",

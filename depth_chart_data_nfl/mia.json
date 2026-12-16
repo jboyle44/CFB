@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-12T06:26:02.799184+00:00",
-  "ourladsUpdatedAt": "2026-12-12T06:26:02.799184+00:00",
+  "generatedAt": "2026-12-16T06:14:15.097708+00:00",
+  "ourladsUpdatedAt": "2026-12-16T06:14:15.097708+00:00",
   "madden27UpdatedAt": "2026-12-02T16:09:51.017606+00:00",
   "pffUpdatedAt": "2026-09-03T03:39:31.345612+00:00",
   "team": "Miami Dolphins",
@@ -50,22 +50,6 @@
       "pffGrade": null,
       "madden27Rating": 75,
       "madden27Dev": "Star",
-      "pffPositionRank": null,
-      "pffPositionTotal": null,
-      "pffPositionLabel": null,
-      "pffTied": null
-    },
-    {
-      "position": "RWR",
-      "player": "Jared Wayne",
-      "jersey": "86",
-      "code": "W/Hou",
-      "isAcquired": true,
-      "isReserve": false,
-      "reserveStatus": null,
-      "pffGrade": null,
-      "madden27Rating": 67,
-      "madden27Dev": "Normal",
       "pffPositionRank": null,
       "pffPositionTotal": null,
       "pffPositionLabel": null,
@@ -244,22 +228,6 @@
       "madden27Dev": "Normal",
       "pffPositionRank": 54,
       "pffPositionTotal": 95,
-      "pffPositionLabel": "T",
-      "pffTied": false
-    },
-    {
-      "position": "RT",
-      "player": "Chukwuebuka Godrick",
-      "jersey": "79",
-      "code": "W/KC",
-      "isAcquired": true,
-      "isReserve": false,
-      "reserveStatus": null,
-      "pffGrade": 58.0,
-      "madden27Rating": 67,
-      "madden27Dev": "Normal",
-      "pffPositionRank": null,
-      "pffPositionTotal": null,
       "pffPositionLabel": "T",
       "pffTied": false
     },
@@ -449,7 +417,11 @@
       "reserveStatus": null,
       "pffGrade": null,
       "madden27Rating": null,
-      "madden27Dev": null
+      "madden27Dev": null,
+      "pffPositionRank": null,
+      "pffPositionTotal": null,
+      "pffPositionLabel": null,
+      "pffTied": null
     },
     {
       "position": "LDT",
@@ -605,7 +577,11 @@
       "reserveStatus": null,
       "pffGrade": null,
       "madden27Rating": null,
-      "madden27Dev": null
+      "madden27Dev": null,
+      "pffPositionRank": null,
+      "pffPositionTotal": null,
+      "pffPositionLabel": null,
+      "pffTied": null
     },
     {
       "position": "LCB",
@@ -638,18 +614,6 @@
       "pffPositionTotal": null,
       "pffPositionLabel": null,
       "pffTied": null
-    },
-    {
-      "position": "LCB",
-      "player": "Tyrique Stevenson Sr.",
-      "jersey": "",
-      "code": "SF26",
-      "isAcquired": false,
-      "isReserve": false,
-      "reserveStatus": null,
-      "pffGrade": null,
-      "madden27Rating": null,
-      "madden27Dev": null
     },
     {
       "position": "SS",
@@ -1114,6 +1078,22 @@
       "pffPositionTotal": null,
       "pffPositionLabel": null,
       "pffTied": null
+    },
+    {
+      "position": "OT",
+      "player": "Chukwuebuka Godrick",
+      "jersey": "79",
+      "code": "",
+      "isAcquired": false,
+      "isReserve": true,
+      "reserveStatus": "IR",
+      "pffGrade": 58.0,
+      "madden27Rating": 67,
+      "madden27Dev": "Normal",
+      "pffPositionRank": null,
+      "pffPositionTotal": null,
+      "pffPositionLabel": "T",
+      "pffTied": false
     },
     {
       "position": "QB",

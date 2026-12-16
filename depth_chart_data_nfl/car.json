@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-12T06:26:41.157515+00:00",
-  "ourladsUpdatedAt": "2026-12-12T06:26:41.157515+00:00",
+  "generatedAt": "2026-12-16T06:14:57.154269+00:00",
+  "ourladsUpdatedAt": "2026-12-16T06:14:57.154269+00:00",
   "madden27UpdatedAt": "2026-12-02T16:09:50.997075+00:00",
   "pffUpdatedAt": "2026-09-03T03:39:31.345612+00:00",
   "team": "Carolina Panthers",
@@ -24,7 +24,7 @@
       "pffTied": false
     },
     {
-      "position": "LWR",
+      "position": "RWR",
       "player": "Brycen Tremayne",
       "jersey": "87",
       "code": "SF25",
@@ -40,7 +40,7 @@
       "pffTied": false
     },
     {
-      "position": "RWR",
+      "position": "SWR",
       "player": "Jalen Coker",
       "jersey": "18",
       "code": "CF24",
@@ -265,22 +265,6 @@
     },
     {
       "position": "TE",
-      "player": "Feleipe Franks",
-      "jersey": "81",
-      "code": "U/Atl",
-      "isAcquired": true,
-      "isReserve": false,
-      "reserveStatus": null,
-      "pffGrade": null,
-      "madden27Rating": 55,
-      "madden27Dev": "Normal",
-      "pffPositionRank": null,
-      "pffPositionTotal": null,
-      "pffPositionLabel": null,
-      "pffTied": null
-    },
-    {
-      "position": "TE",
       "player": "Ja'Tavion Sanders",
       "jersey": "0",
       "code": "24/4",
@@ -294,6 +278,22 @@
       "pffPositionTotal": 68,
       "pffPositionLabel": "TE",
       "pffTied": false
+    },
+    {
+      "position": "TE",
+      "player": "Feleipe Franks",
+      "jersey": "81",
+      "code": "U/Atl",
+      "isAcquired": true,
+      "isReserve": false,
+      "reserveStatus": null,
+      "pffGrade": null,
+      "madden27Rating": 55,
+      "madden27Dev": "Normal",
+      "pffPositionRank": null,
+      "pffPositionTotal": null,
+      "pffPositionLabel": null,
+      "pffTied": null
     },
     {
       "position": "QB",
@@ -521,35 +521,19 @@
     },
     {
       "position": "LOLB",
-      "player": "Princely Umanmielen",
-      "jersey": "3",
-      "code": "25/3",
-      "isAcquired": false,
+      "player": "Trevis Gipson",
+      "jersey": "52",
+      "code": "P/SF",
+      "isAcquired": true,
       "isReserve": false,
       "reserveStatus": null,
-      "pffGrade": 46.0,
-      "madden27Rating": 72,
+      "pffGrade": 57.6,
+      "madden27Rating": 71,
       "madden27Dev": "Normal",
-      "pffPositionRank": 124,
+      "pffPositionRank": 95,
       "pffPositionTotal": 129,
       "pffPositionLabel": "ED",
-      "pffTied": false
-    },
-    {
-      "position": "LOLB",
-      "player": "Thomas Incoom",
-      "jersey": "48",
-      "code": "SF24",
-      "isAcquired": false,
-      "isReserve": false,
-      "reserveStatus": null,
-      "pffGrade": 54.0,
-      "madden27Rating": 66,
-      "madden27Dev": "Normal",
-      "pffPositionRank": null,
-      "pffPositionTotal": null,
-      "pffPositionLabel": "ED",
-      "pffTied": false
+      "pffTied": true
     },
     {
       "position": "LILB",
@@ -649,19 +633,35 @@
     },
     {
       "position": "ROLB",
-      "player": "Trevis Gipson",
-      "jersey": "52",
-      "code": "P/SF",
-      "isAcquired": true,
+      "player": "Princely Umanmielen",
+      "jersey": "3",
+      "code": "25/3",
+      "isAcquired": false,
       "isReserve": false,
       "reserveStatus": null,
-      "pffGrade": 57.6,
-      "madden27Rating": 71,
+      "pffGrade": 46.0,
+      "madden27Rating": 72,
       "madden27Dev": "Normal",
-      "pffPositionRank": 95,
+      "pffPositionRank": 124,
       "pffPositionTotal": 129,
       "pffPositionLabel": "ED",
-      "pffTied": true
+      "pffTied": false
+    },
+    {
+      "position": "ROLB",
+      "player": "Thomas Incoom",
+      "jersey": "48",
+      "code": "SF24",
+      "isAcquired": false,
+      "isReserve": false,
+      "reserveStatus": null,
+      "pffGrade": 54.0,
+      "madden27Rating": 66,
+      "madden27Dev": "Normal",
+      "pffPositionRank": null,
+      "pffPositionTotal": null,
+      "pffPositionLabel": "ED",
+      "pffTied": false
     },
     {
       "position": "LCB",
@@ -1016,22 +1016,6 @@
       "pffTied": null
     },
     {
-      "position": "CB",
-      "player": "Jaycee Horn",
-      "jersey": "8",
-      "code": "",
-      "isAcquired": false,
-      "isReserve": true,
-      "reserveStatus": "IR",
-      "pffGrade": 57.9,
-      "madden27Rating": 87,
-      "madden27Dev": "Superstar",
-      "pffPositionRank": 81,
-      "pffPositionTotal": 122,
-      "pffPositionLabel": "CB",
-      "pffTied": true
-    },
-    {
       "position": "OG",
       "player": "Brady Christensen",
       "jersey": "70",
@@ -1126,6 +1110,22 @@
       "pffPositionTotal": null,
       "pffPositionLabel": null,
       "pffTied": null
+    },
+    {
+      "position": "CB",
+      "player": "Jaycee Horn",
+      "jersey": "8",
+      "code": "",
+      "isAcquired": false,
+      "isReserve": true,
+      "reserveStatus": "DFR",
+      "pffGrade": 57.9,
+      "madden27Rating": 87,
+      "madden27Dev": "Superstar",
+      "pffPositionRank": 81,
+      "pffPositionTotal": 122,
+      "pffPositionLabel": "CB",
+      "pffTied": true
     }
   ]
 }

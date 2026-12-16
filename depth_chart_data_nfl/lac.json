@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-12T06:26:37.340268+00:00",
-  "ourladsUpdatedAt": "2026-12-12T06:26:37.340268+00:00",
+  "generatedAt": "2026-12-16T06:14:52.975001+00:00",
+  "ourladsUpdatedAt": "2026-12-16T06:14:52.975001+00:00",
   "madden27UpdatedAt": "2026-12-02T16:09:51.014894+00:00",
   "pffUpdatedAt": "2026-09-03T03:39:31.345612+00:00",
   "team": "Los Angeles Chargers",
@@ -54,22 +54,6 @@
       "pffPositionTotal": 143,
       "pffPositionLabel": "WR",
       "pffTied": false
-    },
-    {
-      "position": "RWR",
-      "player": "Theo Wease Jr.",
-      "jersey": "82",
-      "code": "SF26",
-      "isAcquired": false,
-      "isReserve": false,
-      "reserveStatus": null,
-      "pffGrade": null,
-      "madden27Rating": null,
-      "madden27Dev": null,
-      "pffPositionRank": null,
-      "pffPositionTotal": null,
-      "pffPositionLabel": null,
-      "pffTied": null
     },
     {
       "position": "SWR",
@@ -408,6 +392,18 @@
       "pffTied": null
     },
     {
+      "position": "RB",
+      "player": "Gregory Desrosiers",
+      "jersey": "39",
+      "code": "W/NYG",
+      "isAcquired": true,
+      "isReserve": false,
+      "reserveStatus": null,
+      "pffGrade": null,
+      "madden27Rating": null,
+      "madden27Dev": null
+    },
+    {
       "position": "FB",
       "player": "Scott Matlock",
       "jersey": "44",
@@ -536,22 +532,6 @@
       "pffTied": null
     },
     {
-      "position": "LOLB",
-      "player": "Bud Dupree",
-      "jersey": "48",
-      "code": "U/Atl",
-      "isAcquired": true,
-      "isReserve": false,
-      "reserveStatus": null,
-      "pffGrade": 54.8,
-      "madden27Rating": 71,
-      "madden27Dev": "Normal",
-      "pffPositionRank": 104,
-      "pffPositionTotal": 129,
-      "pffPositionLabel": "ED",
-      "pffTied": true
-    },
-    {
       "position": "LILB",
       "player": "Del'Shawn Phillips",
       "jersey": "53",
@@ -616,22 +596,6 @@
       "pffTied": false
     },
     {
-      "position": "RILB",
-      "player": "Denzel Perryman",
-      "jersey": "6",
-      "code": "U/Hou",
-      "isAcquired": true,
-      "isReserve": false,
-      "reserveStatus": null,
-      "pffGrade": null,
-      "madden27Rating": 77,
-      "madden27Dev": "Normal",
-      "pffPositionRank": null,
-      "pffPositionTotal": null,
-      "pffPositionLabel": null,
-      "pffTied": null
-    },
-    {
       "position": "ROLB",
       "player": "Khalil Mack",
       "jersey": "52",
@@ -678,6 +642,18 @@
       "pffPositionTotal": 122,
       "pffPositionLabel": "CB",
       "pffTied": true
+    },
+    {
+      "position": "LCB",
+      "player": "Kyu Blu Kelly",
+      "jersey": "38",
+      "code": "U/LV",
+      "isAcquired": true,
+      "isReserve": false,
+      "reserveStatus": null,
+      "pffGrade": null,
+      "madden27Rating": null,
+      "madden27Dev": null
     },
     {
       "position": "SS",
@@ -774,6 +750,22 @@
       "pffPositionTotal": 122,
       "pffPositionLabel": "CB",
       "pffTied": true
+    },
+    {
+      "position": "RCB",
+      "player": "Isas Waxter",
+      "jersey": "37",
+      "code": "SF25",
+      "isAcquired": false,
+      "isReserve": false,
+      "reserveStatus": null,
+      "pffGrade": null,
+      "madden27Rating": 64,
+      "madden27Dev": "Normal",
+      "pffPositionRank": null,
+      "pffPositionTotal": null,
+      "pffPositionLabel": null,
+      "pffTied": null
     },
     {
       "position": "NB",
@@ -1048,22 +1040,6 @@
       "pffTied": null
     },
     {
-      "position": "S",
-      "player": "Derwin James Jr.",
-      "jersey": "3",
-      "code": "",
-      "isAcquired": false,
-      "isReserve": true,
-      "reserveStatus": "IR",
-      "pffGrade": 81.3,
-      "madden27Rating": 93,
-      "madden27Dev": "X-Factor",
-      "pffPositionRank": 8,
-      "pffPositionTotal": 107,
-      "pffPositionLabel": "S",
-      "pffTied": true
-    },
-    {
       "position": "FB",
       "player": "Alec Ingold",
       "jersey": "30",
@@ -1128,6 +1104,22 @@
       "pffTied": null
     },
     {
+      "position": "ILB",
+      "player": "Denzel Perryman",
+      "jersey": "6",
+      "code": "",
+      "isAcquired": false,
+      "isReserve": true,
+      "reserveStatus": "IR",
+      "pffGrade": null,
+      "madden27Rating": 77,
+      "madden27Dev": "Normal",
+      "pffPositionRank": null,
+      "pffPositionTotal": null,
+      "pffPositionLabel": null,
+      "pffTied": null
+    },
+    {
       "position": "C",
       "player": "Tyler Biadasz",
       "jersey": "63",
@@ -1160,20 +1152,20 @@
       "pffTied": null
     },
     {
-      "position": "CB",
-      "player": "Isas Waxter",
-      "jersey": "37",
+      "position": "S",
+      "player": "Derwin James Jr.",
+      "jersey": "3",
       "code": "",
       "isAcquired": false,
       "isReserve": true,
-      "reserveStatus": "SUS",
-      "pffGrade": null,
-      "madden27Rating": 64,
-      "madden27Dev": "Normal",
-      "pffPositionRank": null,
-      "pffPositionTotal": null,
-      "pffPositionLabel": null,
-      "pffTied": null
+      "reserveStatus": "DFR",
+      "pffGrade": 81.3,
+      "madden27Rating": 93,
+      "madden27Dev": "X-Factor",
+      "pffPositionRank": 8,
+      "pffPositionTotal": 107,
+      "pffPositionLabel": "S",
+      "pffTied": true
     }
   ]
 }

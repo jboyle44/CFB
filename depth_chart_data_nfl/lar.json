@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-12T06:26:48.781012+00:00",
-  "ourladsUpdatedAt": "2026-12-12T06:26:48.781012+00:00",
+  "generatedAt": "2026-12-16T06:15:05.676669+00:00",
+  "ourladsUpdatedAt": "2026-12-16T06:15:05.676669+00:00",
   "madden27UpdatedAt": "2026-12-02T16:09:51.016234+00:00",
   "pffUpdatedAt": "2026-09-03T03:39:31.345612+00:00",
   "team": "Los Angeles Rams",
@@ -649,6 +649,22 @@
     },
     {
       "position": "LCB",
+      "player": "Josh Wallace",
+      "jersey": "30",
+      "code": "CF24",
+      "isAcquired": false,
+      "isReserve": false,
+      "reserveStatus": null,
+      "pffGrade": 71.8,
+      "madden27Rating": 71,
+      "madden27Dev": "Normal",
+      "pffPositionRank": 21,
+      "pffPositionTotal": 107,
+      "pffPositionLabel": "S",
+      "pffTied": true
+    },
+    {
+      "position": "LCB",
       "player": "Emmanuel Forbes Jr.",
       "jersey": "1",
       "code": "W/Was",
@@ -664,36 +680,20 @@
       "pffTied": false
     },
     {
-      "position": "LCB",
-      "player": "Cam Lampkin",
-      "jersey": "21",
-      "code": "CF24",
-      "isAcquired": false,
+      "position": "SS",
+      "player": "Kam Curl",
+      "jersey": "3",
+      "code": "U/Was",
+      "isAcquired": true,
       "isReserve": false,
       "reserveStatus": null,
       "pffGrade": null,
-      "madden27Rating": 64,
-      "madden27Dev": "Normal",
+      "madden27Rating": 83,
+      "madden27Dev": "Star",
       "pffPositionRank": null,
       "pffPositionTotal": null,
       "pffPositionLabel": null,
       "pffTied": null
-    },
-    {
-      "position": "SS",
-      "player": "Quentin Lake",
-      "jersey": "37",
-      "code": "22/6",
-      "isAcquired": false,
-      "isReserve": false,
-      "reserveStatus": null,
-      "pffGrade": 75.1,
-      "madden27Rating": 84,
-      "madden27Dev": "Star",
-      "pffPositionRank": 13,
-      "pffPositionTotal": 107,
-      "pffPositionLabel": "S",
-      "pffTied": false
     },
     {
       "position": "SS",
@@ -710,22 +710,6 @@
       "pffPositionTotal": 107,
       "pffPositionLabel": "S",
       "pffTied": true
-    },
-    {
-      "position": "FS",
-      "player": "Kam Curl",
-      "jersey": "3",
-      "code": "U/Was",
-      "isAcquired": true,
-      "isReserve": false,
-      "reserveStatus": null,
-      "pffGrade": null,
-      "madden27Rating": 83,
-      "madden27Dev": "Star",
-      "pffPositionRank": null,
-      "pffPositionTotal": null,
-      "pffPositionLabel": null,
-      "pffTied": null
     },
     {
       "position": "FS",
@@ -776,20 +760,36 @@
       "pffTied": false
     },
     {
-      "position": "NB",
-      "player": "Josh Wallace",
-      "jersey": "30",
+      "position": "RCB",
+      "player": "Cam Lampkin",
+      "jersey": "21",
       "code": "CF24",
       "isAcquired": false,
       "isReserve": false,
       "reserveStatus": null,
-      "pffGrade": 71.8,
-      "madden27Rating": 71,
+      "pffGrade": null,
+      "madden27Rating": 64,
       "madden27Dev": "Normal",
-      "pffPositionRank": 21,
+      "pffPositionRank": null,
+      "pffPositionTotal": null,
+      "pffPositionLabel": null,
+      "pffTied": null
+    },
+    {
+      "position": "NB",
+      "player": "Quentin Lake",
+      "jersey": "37",
+      "code": "22/6",
+      "isAcquired": false,
+      "isReserve": false,
+      "reserveStatus": null,
+      "pffGrade": 75.1,
+      "madden27Rating": 84,
+      "madden27Dev": "Star",
+      "pffPositionRank": 13,
       "pffPositionTotal": 107,
       "pffPositionLabel": "S",
-      "pffTied": true
+      "pffTied": false
     },
     {
       "position": "PT",
@@ -1222,6 +1222,18 @@
       "pffPositionTotal": null,
       "pffPositionLabel": null,
       "pffTied": null
+    },
+    {
+      "position": "TE",
+      "player": "Dan Villari",
+      "jersey": "38",
+      "code": "",
+      "isAcquired": false,
+      "isReserve": true,
+      "reserveStatus": "PS/IR",
+      "pffGrade": null,
+      "madden27Rating": null,
+      "madden27Dev": null
     }
   ]
 }
