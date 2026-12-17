@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-17T12:38:07.147822Z",
+ "generated": "2026-12-17T18:01:57.600201Z",
  "games": [
   {
    "gameId": 375955,
@@ -8,12 +8,12 @@
    "away": "Illinois State",
    "neutral": false,
    "venue": "CFSB Center",
-   "spread_home": -9.5,
+   "spread_home": -8.5,
    "book": "Draft Kings",
    "proj_spread_home": -10.0,
    "pick": "Murray State",
-   "pick_line": "Murray State -9.5",
-   "edge": 0.18,
+   "pick_line": "Murray State -8.5",
+   "edge": 0.21,
    "tier": "lean",
    "stake": 0,
    "tempo_flag": true,
@@ -213,7 +213,7 @@
    "terms": [
     {
      "label": "Underdog / favorite adjustment",
-     "pts": -0.17
+     "pts": -0.14
     },
     {
      "label": "Neutral-site adjustment",
@@ -456,12 +456,12 @@
    "away": "Holy Cross",
    "neutral": false,
    "venue": "Reed Arena",
-   "spread_home": -41.5,
+   "spread_home": -43.5,
    "book": "Draft Kings",
    "proj_spread_home": -29.5,
    "pick": "Holy Cross",
-   "pick_line": "Holy Cross +41.5",
-   "edge": 0.41,
+   "pick_line": "Holy Cross +43.5",
+   "edge": 0.47,
    "tier": "lean",
    "stake": 0,
    "tempo_flag": true,
@@ -661,7 +661,7 @@
    "terms": [
     {
      "label": "Underdog / favorite adjustment",
-     "pts": 1.23
+     "pts": 1.3
     },
     {
      "label": "Neutral-site adjustment",
@@ -904,12 +904,12 @@
    "away": "Coppin State",
    "neutral": false,
    "venue": "Liberty Arena",
-   "spread_home": -21.5,
+   "spread_home": -20.5,
    "book": "Draft Kings",
    "proj_spread_home": -25.0,
    "pick": "Liberty",
-   "pick_line": "Liberty -21.5",
-   "edge": 1.88,
+   "pick_line": "Liberty -20.5",
+   "edge": 1.92,
    "tier": "play",
    "stake": 1,
    "tempo_flag": false,
@@ -1109,7 +1109,7 @@
    "terms": [
     {
      "label": "Underdog / favorite adjustment",
-     "pts": -0.57
+     "pts": -0.54
     },
     {
      "label": "Neutral-site adjustment",
@@ -2248,14 +2248,14 @@
    "away": "Jackson State",
    "neutral": false,
    "venue": "Lloyd Noble Center",
-   "spread_home": -26.5,
+   "spread_home": -24.5,
    "book": "Draft Kings",
    "proj_spread_home": -29.5,
    "pick": "Oklahoma",
-   "pick_line": "Oklahoma -26.5",
-   "edge": 1.19,
-   "tier": "lean",
-   "stake": 0,
+   "pick_line": "Oklahoma -24.5",
+   "edge": 1.25,
+   "tier": "play",
+   "stake": 1,
    "tempo_flag": false,
    "line_status": "posted",
    "model": "established",
@@ -2453,7 +2453,7 @@
    "terms": [
     {
      "label": "Underdog / favorite adjustment",
-     "pts": -0.73
+     "pts": -0.67
     },
     {
      "label": "Neutral-site adjustment",
@@ -2696,12 +2696,12 @@
    "away": "Bethune-Cookman",
    "neutral": false,
    "venue": "Carver-Hawkeye Arena",
-   "spread_home": -26.5,
+   "spread_home": -24.5,
    "book": "Draft Kings",
    "proj_spread_home": -24.5,
    "pick": "Iowa",
-   "pick_line": "Iowa -26.5",
-   "edge": 0.98,
+   "pick_line": "Iowa -24.5",
+   "edge": 1.05,
    "tier": "lean",
    "stake": 0,
    "tempo_flag": false,
@@ -2901,7 +2901,7 @@
    "terms": [
     {
      "label": "Underdog / favorite adjustment",
-     "pts": -0.73
+     "pts": -0.67
     },
     {
      "label": "Neutral-site adjustment",
@@ -2920,12 +2920,12 @@
    "away": "Cleveland State",
    "neutral": false,
    "venue": "Gill Coliseum",
-   "spread_home": -21.5,
+   "spread_home": -22.5,
    "book": "Draft Kings",
    "proj_spread_home": -19.5,
    "pick": "Cleveland State",
-   "pick_line": "Cleveland State +21.5",
-   "edge": 0.4,
+   "pick_line": "Cleveland State +22.5",
+   "edge": 0.44,
    "tier": "lean",
    "stake": 0,
    "tempo_flag": false,
@@ -3125,7 +3125,7 @@
    "terms": [
     {
      "label": "Underdog / favorite adjustment",
-     "pts": 0.57
+     "pts": 0.6
     },
     {
      "label": "Neutral-site adjustment",
@@ -4040,16 +4040,16 @@
    "away": "Missouri",
    "neutral": false,
    "venue": "Simon Skjodt Assembly Hall",
-   "spread_home": null,
-   "book": null,
+   "spread_home": -10.5,
+   "book": "Odds feed (1 books)",
    "proj_spread_home": -5.0,
    "pick": "Indiana",
-   "pick_line": "Indiana -5.0",
-   "edge": 0.3,
+   "pick_line": "Indiana -10.5",
+   "edge": 0.11,
    "tier": "lean",
    "stake": 0,
    "tempo_flag": false,
-   "line_status": "projected",
+   "line_status": "posted",
    "model": "established",
    "games_played": [
     11,
@@ -4245,7 +4245,7 @@
    "terms": [
     {
      "label": "Underdog / favorite adjustment",
-     "pts": -0.02
+     "pts": -0.2
     },
     {
      "label": "Neutral-site adjustment",
