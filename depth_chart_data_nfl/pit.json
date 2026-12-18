@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-16T06:14:27.694813+00:00",
-  "ourladsUpdatedAt": "2026-12-16T06:14:27.694813+00:00",
+  "generatedAt": "2026-12-18T18:00:43.970824+00:00",
+  "ourladsUpdatedAt": "2026-12-18T18:00:43.970824+00:00",
   "madden27UpdatedAt": "2026-12-02T16:09:51.026645+00:00",
   "pffUpdatedAt": "2026-09-03T03:39:31.345612+00:00",
   "team": "Pittsburgh Steelers",
@@ -377,22 +377,6 @@
     },
     {
       "position": "RB",
-      "player": "Travis Homer",
-      "jersey": "21",
-      "code": "U/Chi",
-      "isAcquired": true,
-      "isReserve": false,
-      "reserveStatus": null,
-      "pffGrade": null,
-      "madden27Rating": 68,
-      "madden27Dev": "Normal",
-      "pffPositionRank": null,
-      "pffPositionTotal": null,
-      "pffPositionLabel": null,
-      "pffTied": null
-    },
-    {
-      "position": "RB",
       "player": "Eli Heidenreich",
       "jersey": "29",
       "code": "26/7",
@@ -582,6 +566,18 @@
       "pffPositionTotal": null,
       "pffPositionLabel": "LB",
       "pffTied": false
+    },
+    {
+      "position": "LILB",
+      "player": "Jacoby Windmon",
+      "jersey": "53",
+      "code": "SF26",
+      "isAcquired": false,
+      "isReserve": false,
+      "reserveStatus": null,
+      "pffGrade": null,
+      "madden27Rating": null,
+      "madden27Dev": null
     },
     {
       "position": "RILB",
@@ -993,6 +989,22 @@
       "reserveStatus": null,
       "pffGrade": null,
       "madden27Rating": 69,
+      "madden27Dev": "Normal",
+      "pffPositionRank": null,
+      "pffPositionTotal": null,
+      "pffPositionLabel": null,
+      "pffTied": null
+    },
+    {
+      "position": "RB",
+      "player": "Travis Homer",
+      "jersey": "21",
+      "code": "",
+      "isAcquired": false,
+      "isReserve": true,
+      "reserveStatus": "IR",
+      "pffGrade": null,
+      "madden27Rating": 68,
       "madden27Dev": "Normal",
       "pffPositionRank": null,
       "pffPositionTotal": null,

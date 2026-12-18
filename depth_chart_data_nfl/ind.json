@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-16T06:14:40.346078+00:00",
-  "ourladsUpdatedAt": "2026-12-16T06:14:40.346078+00:00",
+  "generatedAt": "2026-12-18T18:00:57.039310+00:00",
+  "ourladsUpdatedAt": "2026-12-18T18:00:57.039310+00:00",
   "madden27UpdatedAt": "2026-12-02T16:09:51.009546+00:00",
   "pffUpdatedAt": "2026-09-03T03:39:31.345612+00:00",
   "team": "Indianapolis Colts",
@@ -310,6 +310,18 @@
       "pffPositionTotal": null,
       "pffPositionLabel": null,
       "pffTied": null
+    },
+    {
+      "position": "TE",
+      "player": "Harrison Bryant",
+      "jersey": "83",
+      "code": "SF26",
+      "isAcquired": false,
+      "isReserve": false,
+      "reserveStatus": null,
+      "pffGrade": null,
+      "madden27Rating": null,
+      "madden27Dev": null
     },
     {
       "position": "QB",
@@ -745,19 +757,19 @@
     },
     {
       "position": "RCB",
-      "player": "Sauce Gardner",
-      "jersey": "1",
-      "code": "T/NYJ",
+      "player": "Cam Taylor-Britt",
+      "jersey": "29",
+      "code": "U/Cin",
       "isAcquired": true,
       "isReserve": false,
       "reserveStatus": null,
-      "pffGrade": 76.9,
-      "madden27Rating": 88,
-      "madden27Dev": "Superstar",
-      "pffPositionRank": 9,
-      "pffPositionTotal": 122,
-      "pffPositionLabel": "CB",
-      "pffTied": false
+      "pffGrade": null,
+      "madden27Rating": 80,
+      "madden27Dev": "Star",
+      "pffPositionRank": null,
+      "pffPositionTotal": null,
+      "pffPositionLabel": null,
+      "pffTied": null
     },
     {
       "position": "NB",
@@ -770,22 +782,6 @@
       "pffGrade": null,
       "madden27Rating": 74,
       "madden27Dev": "Normal",
-      "pffPositionRank": null,
-      "pffPositionTotal": null,
-      "pffPositionLabel": null,
-      "pffTied": null
-    },
-    {
-      "position": "NB",
-      "player": "Cam Taylor-Britt",
-      "jersey": "29",
-      "code": "U/Cin",
-      "isAcquired": true,
-      "isReserve": false,
-      "reserveStatus": null,
-      "pffGrade": null,
-      "madden27Rating": 80,
-      "madden27Dev": "Star",
       "pffPositionRank": null,
       "pffPositionTotal": null,
       "pffPositionLabel": null,
@@ -1110,6 +1106,22 @@
       "pffPositionTotal": null,
       "pffPositionLabel": null,
       "pffTied": null
+    },
+    {
+      "position": "CB",
+      "player": "Sauce Gardner",
+      "jersey": "1",
+      "code": "",
+      "isAcquired": false,
+      "isReserve": true,
+      "reserveStatus": "IR",
+      "pffGrade": 76.9,
+      "madden27Rating": 88,
+      "madden27Dev": "Superstar",
+      "pffPositionRank": 9,
+      "pffPositionTotal": 122,
+      "pffPositionLabel": "CB",
+      "pffTied": false
     },
     {
       "position": "DE",

@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-16T06:15:05.676669+00:00",
-  "ourladsUpdatedAt": "2026-12-16T06:15:05.676669+00:00",
+  "generatedAt": "2026-12-18T18:01:23.381726+00:00",
+  "ourladsUpdatedAt": "2026-12-18T18:01:23.381726+00:00",
   "madden27UpdatedAt": "2026-12-02T16:09:51.016234+00:00",
   "pffUpdatedAt": "2026-09-03T03:39:31.345612+00:00",
   "team": "Los Angeles Rams",
@@ -104,22 +104,6 @@
       "pffTied": false
     },
     {
-      "position": "LT",
-      "player": "David Quessenberry",
-      "jersey": "68",
-      "code": "U/Min",
-      "isAcquired": true,
-      "isReserve": false,
-      "reserveStatus": null,
-      "pffGrade": 59.0,
-      "madden27Rating": 69,
-      "madden27Dev": "Normal",
-      "pffPositionRank": null,
-      "pffPositionTotal": null,
-      "pffPositionLabel": "T",
-      "pffTied": false
-    },
-    {
       "position": "LG",
       "player": "Steve Avila",
       "jersey": "73",
@@ -201,19 +185,19 @@
     },
     {
       "position": "RT",
-      "player": "Warren McClendon Jr.",
-      "jersey": "71",
-      "code": "23/5",
-      "isAcquired": false,
+      "player": "David Quessenberry",
+      "jersey": "68",
+      "code": "U/Min",
+      "isAcquired": true,
       "isReserve": false,
       "reserveStatus": null,
-      "pffGrade": 83.5,
-      "madden27Rating": 73,
+      "pffGrade": 59.0,
+      "madden27Rating": 69,
       "madden27Dev": "Normal",
-      "pffPositionRank": 8,
-      "pffPositionTotal": 95,
+      "pffPositionRank": null,
+      "pffPositionTotal": null,
       "pffPositionLabel": "T",
-      "pffTied": true
+      "pffTied": false
     },
     {
       "position": "RT",
@@ -792,6 +776,18 @@
       "pffTied": false
     },
     {
+      "position": "NB",
+      "player": "Damarion Williams",
+      "jersey": "26",
+      "code": "SF26",
+      "isAcquired": false,
+      "isReserve": false,
+      "reserveStatus": null,
+      "pffGrade": null,
+      "madden27Rating": null,
+      "madden27Dev": null
+    },
+    {
       "position": "PT",
       "player": "Bryce Baringer",
       "jersey": "38",
@@ -1224,6 +1220,22 @@
       "pffTied": null
     },
     {
+      "position": "OT",
+      "player": "Warren McClendon Jr.",
+      "jersey": "71",
+      "code": "",
+      "isAcquired": false,
+      "isReserve": true,
+      "reserveStatus": "IR",
+      "pffGrade": 83.5,
+      "madden27Rating": 73,
+      "madden27Dev": "Normal",
+      "pffPositionRank": 8,
+      "pffPositionTotal": 95,
+      "pffPositionLabel": "T",
+      "pffTied": true
+    },
+    {
       "position": "TE",
       "player": "Dan Villari",
       "jersey": "38",
@@ -1233,7 +1245,11 @@
       "reserveStatus": "PS/IR",
       "pffGrade": null,
       "madden27Rating": null,
-      "madden27Dev": null
+      "madden27Dev": null,
+      "pffPositionRank": null,
+      "pffPositionTotal": null,
+      "pffPositionLabel": null,
+      "pffTied": null
     }
   ]
 }

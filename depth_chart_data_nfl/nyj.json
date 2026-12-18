@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-16T06:14:19.321657+00:00",
-  "ourladsUpdatedAt": "2026-12-16T06:14:19.321657+00:00",
+  "generatedAt": "2026-12-18T18:00:35.275214+00:00",
+  "ourladsUpdatedAt": "2026-12-18T18:00:35.275214+00:00",
   "madden27UpdatedAt": "2026-12-02T16:09:51.024046+00:00",
   "pffUpdatedAt": "2026-09-03T03:39:31.345612+00:00",
   "team": "New York Jets",
@@ -936,22 +936,6 @@
       "pffTied": null
     },
     {
-      "position": "OT",
-      "player": "Max Mitchell",
-      "jersey": "61",
-      "code": "",
-      "isAcquired": false,
-      "isReserve": true,
-      "reserveStatus": "IR",
-      "pffGrade": 69.6,
-      "madden27Rating": 66,
-      "madden27Dev": "Normal",
-      "pffPositionRank": null,
-      "pffPositionTotal": null,
-      "pffPositionLabel": "T",
-      "pffTied": false
-    },
-    {
       "position": "ILB",
       "player": "Kiko Mauigoa",
       "jersey": "51",
@@ -1048,22 +1032,6 @@
       "pffTied": null
     },
     {
-      "position": "OLB",
-      "player": "Tyler Baron",
-      "jersey": "94",
-      "code": "",
-      "isAcquired": false,
-      "isReserve": true,
-      "reserveStatus": "PUP",
-      "pffGrade": null,
-      "madden27Rating": 69,
-      "madden27Dev": "Normal",
-      "pffPositionRank": null,
-      "pffPositionTotal": null,
-      "pffPositionLabel": null,
-      "pffTied": null
-    },
-    {
       "position": "OG",
       "player": "Anez Cooper",
       "jersey": "72",
@@ -1094,6 +1062,38 @@
       "pffPositionTotal": null,
       "pffPositionLabel": "LB",
       "pffTied": false
+    },
+    {
+      "position": "OT",
+      "player": "Max Mitchell",
+      "jersey": "61",
+      "code": "",
+      "isAcquired": false,
+      "isReserve": true,
+      "reserveStatus": "DFR",
+      "pffGrade": 69.6,
+      "madden27Rating": 66,
+      "madden27Dev": "Normal",
+      "pffPositionRank": null,
+      "pffPositionTotal": null,
+      "pffPositionLabel": "T",
+      "pffTied": false
+    },
+    {
+      "position": "OLB",
+      "player": "Tyler Baron",
+      "jersey": "94",
+      "code": "",
+      "isAcquired": false,
+      "isReserve": true,
+      "reserveStatus": "DFR",
+      "pffGrade": null,
+      "madden27Rating": 69,
+      "madden27Dev": "Normal",
+      "pffPositionRank": null,
+      "pffPositionTotal": null,
+      "pffPositionLabel": null,
+      "pffTied": null
     }
   ]
 }

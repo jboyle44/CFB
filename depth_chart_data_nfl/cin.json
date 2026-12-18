@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-16T06:14:23.498909+00:00",
-  "ourladsUpdatedAt": "2026-12-16T06:14:23.498909+00:00",
+  "generatedAt": "2026-12-18T18:00:39.644501+00:00",
+  "ourladsUpdatedAt": "2026-12-18T18:00:39.644501+00:00",
   "madden27UpdatedAt": "2026-12-02T16:09:50.999788+00:00",
   "pffUpdatedAt": "2026-09-03T03:39:31.345612+00:00",
   "team": "Cincinnati Bengals",
@@ -968,22 +968,6 @@
       "pffTied": null
     },
     {
-      "position": "LB",
-      "player": "Oren Burks",
-      "jersey": "42",
-      "code": "",
-      "isAcquired": false,
-      "isReserve": true,
-      "reserveStatus": "IR",
-      "pffGrade": 30.3,
-      "madden27Rating": 69,
-      "madden27Dev": "Normal",
-      "pffPositionRank": 94,
-      "pffPositionTotal": 94,
-      "pffPositionLabel": "LB",
-      "pffTied": false
-    },
-    {
       "position": "DE",
       "player": "Cashius Howell",
       "jersey": "55",
@@ -1046,6 +1030,22 @@
       "pffPositionTotal": null,
       "pffPositionLabel": null,
       "pffTied": null
+    },
+    {
+      "position": "LB",
+      "player": "Oren Burks",
+      "jersey": "42",
+      "code": "",
+      "isAcquired": false,
+      "isReserve": true,
+      "reserveStatus": "DFR",
+      "pffGrade": 30.3,
+      "madden27Rating": 69,
+      "madden27Dev": "Normal",
+      "pffPositionRank": 94,
+      "pffPositionTotal": 94,
+      "pffPositionLabel": "LB",
+      "pffTied": false
     }
   ]
 }

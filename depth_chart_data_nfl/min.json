@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-16T06:14:36.094473+00:00",
-  "ourladsUpdatedAt": "2026-12-16T06:14:36.094473+00:00",
+  "generatedAt": "2026-12-18T18:00:52.747165+00:00",
+  "ourladsUpdatedAt": "2026-12-18T18:00:52.747165+00:00",
   "madden27UpdatedAt": "2026-12-02T16:09:51.018863+00:00",
   "pffUpdatedAt": "2026-09-03T03:39:31.345612+00:00",
   "team": "Minnesota Vikings",
@@ -262,6 +262,18 @@
       "pffPositionTotal": null,
       "pffPositionLabel": null,
       "pffTied": null
+    },
+    {
+      "position": "TE",
+      "player": "Devin Culp",
+      "jersey": "83",
+      "code": "SF26",
+      "isAcquired": false,
+      "isReserve": false,
+      "reserveStatus": null,
+      "pffGrade": null,
+      "madden27Rating": null,
+      "madden27Dev": null
     },
     {
       "position": "QB",
@@ -593,7 +605,11 @@
       "reserveStatus": null,
       "pffGrade": null,
       "madden27Rating": null,
-      "madden27Dev": null
+      "madden27Dev": null,
+      "pffPositionRank": null,
+      "pffPositionTotal": null,
+      "pffPositionLabel": null,
+      "pffTied": null
     },
     {
       "position": "ROLB",

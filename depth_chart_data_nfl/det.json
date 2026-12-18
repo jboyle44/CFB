@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-16T06:14:31.912841+00:00",
-  "ourladsUpdatedAt": "2026-12-16T06:14:31.912841+00:00",
+  "generatedAt": "2026-12-18T18:00:48.441298+00:00",
+  "ourladsUpdatedAt": "2026-12-18T18:00:48.441298+00:00",
   "madden27UpdatedAt": "2026-12-02T16:09:51.005301+00:00",
   "pffUpdatedAt": "2026-09-03T03:39:31.345612+00:00",
   "team": "Detroit Lions",
@@ -104,6 +104,22 @@
       "pffTied": true
     },
     {
+      "position": "LT",
+      "player": "Devin Cochran",
+      "jersey": "77",
+      "code": "SF25",
+      "isAcquired": false,
+      "isReserve": false,
+      "reserveStatus": null,
+      "pffGrade": null,
+      "madden27Rating": null,
+      "madden27Dev": null,
+      "pffPositionRank": null,
+      "pffPositionTotal": null,
+      "pffPositionLabel": null,
+      "pffTied": null
+    },
+    {
       "position": "LG",
       "player": "Christian Mahogany",
       "jersey": "73",
@@ -201,19 +217,27 @@
     },
     {
       "position": "RT",
-      "player": "Devin Cochran",
-      "jersey": "77",
-      "code": "SF25",
-      "isAcquired": false,
+      "player": "Kelvin Beachum",
+      "jersey": "68",
+      "code": "U/Arz",
+      "isAcquired": true,
       "isReserve": false,
       "reserveStatus": null,
       "pffGrade": null,
       "madden27Rating": null,
-      "madden27Dev": null,
-      "pffPositionRank": null,
-      "pffPositionTotal": null,
-      "pffPositionLabel": null,
-      "pffTied": null
+      "madden27Dev": null
+    },
+    {
+      "position": "RT",
+      "player": "Chris Hubbard",
+      "jersey": "75",
+      "code": "U/NYG",
+      "isAcquired": true,
+      "isReserve": false,
+      "reserveStatus": null,
+      "pffGrade": null,
+      "madden27Rating": null,
+      "madden27Dev": null
     },
     {
       "position": "TE",
@@ -1001,22 +1025,6 @@
     },
     {
       "position": "S",
-      "player": "Thomas Harper",
-      "jersey": "12",
-      "code": "",
-      "isAcquired": false,
-      "isReserve": true,
-      "reserveStatus": "IR",
-      "pffGrade": 78.0,
-      "madden27Rating": 70,
-      "madden27Dev": "Normal",
-      "pffPositionRank": 11,
-      "pffPositionTotal": 107,
-      "pffPositionLabel": "S",
-      "pffTied": false
-    },
-    {
-      "position": "S",
       "player": "Avonte Maddox",
       "jersey": "29",
       "code": "",
@@ -1080,6 +1088,22 @@
       "pffTied": null
     },
     {
+      "position": "LB",
+      "player": "Damone Clark",
+      "jersey": "11",
+      "code": "",
+      "isAcquired": false,
+      "isReserve": true,
+      "reserveStatus": "IR",
+      "pffGrade": null,
+      "madden27Rating": 71,
+      "madden27Dev": "Normal",
+      "pffPositionRank": null,
+      "pffPositionTotal": null,
+      "pffPositionLabel": null,
+      "pffTied": null
+    },
+    {
       "position": "WR",
       "player": "Tom Kennedy",
       "jersey": "85",
@@ -1128,22 +1152,6 @@
       "pffTied": null
     },
     {
-      "position": "LB",
-      "player": "Damone Clark",
-      "jersey": "11",
-      "code": "",
-      "isAcquired": false,
-      "isReserve": true,
-      "reserveStatus": "IR",
-      "pffGrade": null,
-      "madden27Rating": 71,
-      "madden27Dev": "Normal",
-      "pffPositionRank": null,
-      "pffPositionTotal": null,
-      "pffPositionLabel": null,
-      "pffTied": null
-    },
-    {
       "position": "OG",
       "player": "Mason Miller",
       "jersey": "63",
@@ -1176,22 +1184,6 @@
       "pffTied": null
     },
     {
-      "position": "OT",
-      "player": "Giovanni Manu",
-      "jersey": "59",
-      "code": "",
-      "isAcquired": false,
-      "isReserve": true,
-      "reserveStatus": "NFI",
-      "pffGrade": null,
-      "madden27Rating": 67,
-      "madden27Dev": "Normal",
-      "pffPositionRank": null,
-      "pffPositionTotal": null,
-      "pffPositionLabel": null,
-      "pffTied": null
-    },
-    {
       "position": "S",
       "player": "Chuck Clark",
       "jersey": "36",
@@ -1206,6 +1198,38 @@
       "pffPositionTotal": 107,
       "pffPositionLabel": "S",
       "pffTied": true
+    },
+    {
+      "position": "S",
+      "player": "Thomas Harper",
+      "jersey": "12",
+      "code": "",
+      "isAcquired": false,
+      "isReserve": true,
+      "reserveStatus": "DFR",
+      "pffGrade": 78.0,
+      "madden27Rating": 70,
+      "madden27Dev": "Normal",
+      "pffPositionRank": 11,
+      "pffPositionTotal": 107,
+      "pffPositionLabel": "S",
+      "pffTied": false
+    },
+    {
+      "position": "OT",
+      "player": "Giovanni Manu",
+      "jersey": "59",
+      "code": "",
+      "isAcquired": false,
+      "isReserve": true,
+      "reserveStatus": "DFR",
+      "pffGrade": null,
+      "madden27Rating": 67,
+      "madden27Dev": "Normal",
+      "pffPositionRank": null,
+      "pffPositionTotal": null,
+      "pffPositionLabel": null,
+      "pffTied": null
     }
   ]
 }

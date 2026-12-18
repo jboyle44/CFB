@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-16T06:14:06.606531+00:00",
-  "ourladsUpdatedAt": "2026-12-16T06:14:06.606531+00:00",
+  "generatedAt": "2026-12-18T18:00:22.269066+00:00",
+  "ourladsUpdatedAt": "2026-12-18T18:00:22.269066+00:00",
   "madden27UpdatedAt": "2026-12-02T16:09:51.022721+00:00",
   "pffUpdatedAt": "2026-09-03T03:39:31.345612+00:00",
   "team": "New York Giants",
@@ -153,22 +153,6 @@
     },
     {
       "position": "C",
-      "player": "Bryan Hudson",
-      "jersey": "60",
-      "code": "SF24",
-      "isAcquired": false,
-      "isReserve": false,
-      "reserveStatus": null,
-      "pffGrade": 60.0,
-      "madden27Rating": 66,
-      "madden27Dev": "Normal",
-      "pffPositionRank": null,
-      "pffPositionTotal": null,
-      "pffPositionLabel": "C",
-      "pffTied": false
-    },
-    {
-      "position": "C",
       "player": "John Michael Schmitz Jr.",
       "jersey": "61",
       "code": "23/2",
@@ -182,6 +166,18 @@
       "pffPositionTotal": 41,
       "pffPositionLabel": "C",
       "pffTied": false
+    },
+    {
+      "position": "C",
+      "player": "Kendrick Green",
+      "jersey": "73",
+      "code": "SF26",
+      "isAcquired": false,
+      "isReserve": false,
+      "reserveStatus": null,
+      "pffGrade": null,
+      "madden27Rating": null,
+      "madden27Dev": null
     },
     {
       "position": "RG",
@@ -984,6 +980,22 @@
       "pffTied": null
     },
     {
+      "position": "C",
+      "player": "Bryan Hudson",
+      "jersey": "60",
+      "code": "",
+      "isAcquired": false,
+      "isReserve": true,
+      "reserveStatus": "IR",
+      "pffGrade": 60.0,
+      "madden27Rating": 66,
+      "madden27Dev": "Normal",
+      "pffPositionRank": null,
+      "pffPositionTotal": null,
+      "pffPositionLabel": "C",
+      "pffTied": false
+    },
+    {
       "position": "ILB",
       "player": "Tremaine Edmunds",
       "jersey": "49",
@@ -1169,7 +1181,11 @@
       "reserveStatus": "PS/IR",
       "pffGrade": null,
       "madden27Rating": null,
-      "madden27Dev": null
+      "madden27Dev": null,
+      "pffPositionRank": null,
+      "pffPositionTotal": null,
+      "pffPositionLabel": null,
+      "pffTied": null
     },
     {
       "position": "CB",

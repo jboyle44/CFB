@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-16T06:14:52.975001+00:00",
-  "ourladsUpdatedAt": "2026-12-16T06:14:52.975001+00:00",
+  "generatedAt": "2026-12-18T18:01:10.202928+00:00",
+  "ourladsUpdatedAt": "2026-12-18T18:01:10.202928+00:00",
   "madden27UpdatedAt": "2026-12-02T16:09:51.014894+00:00",
   "pffUpdatedAt": "2026-09-03T03:39:31.345612+00:00",
   "team": "Los Angeles Chargers",
@@ -377,22 +377,6 @@
     },
     {
       "position": "RB",
-      "player": "Jaleel McLaughlin",
-      "jersey": "42",
-      "code": "W/Cle",
-      "isAcquired": true,
-      "isReserve": false,
-      "reserveStatus": null,
-      "pffGrade": null,
-      "madden27Rating": 73,
-      "madden27Dev": "Normal",
-      "pffPositionRank": null,
-      "pffPositionTotal": null,
-      "pffPositionLabel": null,
-      "pffTied": null
-    },
-    {
-      "position": "RB",
       "player": "Gregory Desrosiers",
       "jersey": "39",
       "code": "W/NYG",
@@ -401,7 +385,11 @@
       "reserveStatus": null,
       "pffGrade": null,
       "madden27Rating": null,
-      "madden27Dev": null
+      "madden27Dev": null,
+      "pffPositionRank": null,
+      "pffPositionTotal": null,
+      "pffPositionLabel": null,
+      "pffTied": null
     },
     {
       "position": "FB",
@@ -629,6 +617,22 @@
     },
     {
       "position": "LCB",
+      "player": "Tarheeb Still",
+      "jersey": "4",
+      "code": "24/5",
+      "isAcquired": false,
+      "isReserve": false,
+      "reserveStatus": null,
+      "pffGrade": 69.3,
+      "madden27Rating": 81,
+      "madden27Dev": "Star",
+      "pffPositionRank": 27,
+      "pffPositionTotal": 122,
+      "pffPositionLabel": "CB",
+      "pffTied": false
+    },
+    {
+      "position": "LCB",
       "player": "Donte Jackson",
       "jersey": "26",
       "code": "U/Pit",
@@ -653,7 +657,11 @@
       "reserveStatus": null,
       "pffGrade": null,
       "madden27Rating": null,
-      "madden27Dev": null
+      "madden27Dev": null,
+      "pffPositionRank": null,
+      "pffPositionTotal": null,
+      "pffPositionLabel": null,
+      "pffTied": null
     },
     {
       "position": "SS",
@@ -769,19 +777,19 @@
     },
     {
       "position": "NB",
-      "player": "Tarheeb Still",
-      "jersey": "4",
-      "code": "24/5",
+      "player": "Derwin James Jr.",
+      "jersey": "3",
+      "code": "18/1",
       "isAcquired": false,
       "isReserve": false,
       "reserveStatus": null,
-      "pffGrade": 69.3,
-      "madden27Rating": 81,
-      "madden27Dev": "Star",
-      "pffPositionRank": 27,
-      "pffPositionTotal": 122,
-      "pffPositionLabel": "CB",
-      "pffTied": false
+      "pffGrade": 81.3,
+      "madden27Rating": 93,
+      "madden27Dev": "X-Factor",
+      "pffPositionRank": 8,
+      "pffPositionTotal": 107,
+      "pffPositionLabel": "S",
+      "pffTied": true
     },
     {
       "position": "NB",
@@ -1150,22 +1158,6 @@
       "pffPositionTotal": null,
       "pffPositionLabel": null,
       "pffTied": null
-    },
-    {
-      "position": "S",
-      "player": "Derwin James Jr.",
-      "jersey": "3",
-      "code": "",
-      "isAcquired": false,
-      "isReserve": true,
-      "reserveStatus": "DFR",
-      "pffGrade": 81.3,
-      "madden27Rating": 93,
-      "madden27Dev": "X-Factor",
-      "pffPositionRank": 8,
-      "pffPositionTotal": 107,
-      "pffPositionLabel": "S",
-      "pffTied": true
     }
   ]
 }

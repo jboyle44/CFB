@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-16T06:14:29.803018+00:00",
-  "ourladsUpdatedAt": "2026-12-16T06:14:29.803018+00:00",
+  "generatedAt": "2026-12-18T18:00:46.194406+00:00",
+  "ourladsUpdatedAt": "2026-12-18T18:00:46.194406+00:00",
   "madden27UpdatedAt": "2026-12-02T16:09:50.998389+00:00",
   "pffUpdatedAt": "2026-09-03T03:39:31.345612+00:00",
   "team": "Chicago Bears",
@@ -273,7 +273,11 @@
       "reserveStatus": null,
       "pffGrade": null,
       "madden27Rating": null,
-      "madden27Dev": null
+      "madden27Dev": null,
+      "pffPositionRank": null,
+      "pffPositionTotal": null,
+      "pffPositionLabel": null,
+      "pffTied": null
     },
     {
       "position": "QB",
@@ -637,7 +641,11 @@
       "reserveStatus": null,
       "pffGrade": null,
       "madden27Rating": null,
-      "madden27Dev": null
+      "madden27Dev": null,
+      "pffPositionRank": null,
+      "pffPositionTotal": null,
+      "pffPositionLabel": null,
+      "pffTied": null
     },
     {
       "position": "LCB",
@@ -1024,22 +1032,6 @@
       "pffTied": false
     },
     {
-      "position": "S",
-      "player": "Coby Bryant",
-      "jersey": "2",
-      "code": "",
-      "isAcquired": false,
-      "isReserve": true,
-      "reserveStatus": "IR",
-      "pffGrade": null,
-      "madden27Rating": 77,
-      "madden27Dev": "Normal",
-      "pffPositionRank": null,
-      "pffPositionTotal": null,
-      "pffPositionLabel": null,
-      "pffTied": null
-    },
-    {
       "position": "LB",
       "player": "Devin Bush",
       "jersey": "12",
@@ -1086,6 +1078,22 @@
       "pffPositionTotal": 68,
       "pffPositionLabel": "TE",
       "pffTied": false
+    },
+    {
+      "position": "TE",
+      "player": "Nikola Kalinic",
+      "jersey": "86",
+      "code": "",
+      "isAcquired": false,
+      "isReserve": true,
+      "reserveStatus": "IR",
+      "pffGrade": null,
+      "madden27Rating": null,
+      "madden27Dev": null,
+      "pffPositionRank": null,
+      "pffPositionTotal": null,
+      "pffPositionLabel": null,
+      "pffTied": null
     },
     {
       "position": "LB",
@@ -1152,22 +1160,6 @@
       "pffTied": null
     },
     {
-      "position": "TE",
-      "player": "Nikola Kalinic",
-      "jersey": "86",
-      "code": "",
-      "isAcquired": false,
-      "isReserve": true,
-      "reserveStatus": "IR",
-      "pffGrade": null,
-      "madden27Rating": null,
-      "madden27Dev": null,
-      "pffPositionRank": null,
-      "pffPositionTotal": null,
-      "pffPositionLabel": null,
-      "pffTied": null
-    },
-    {
       "position": "LB",
       "player": "Nephi Sewell",
       "jersey": "46",
@@ -1209,6 +1201,22 @@
       "reserveStatus": "DFR",
       "pffGrade": null,
       "madden27Rating": 57,
+      "madden27Dev": "Normal",
+      "pffPositionRank": null,
+      "pffPositionTotal": null,
+      "pffPositionLabel": null,
+      "pffTied": null
+    },
+    {
+      "position": "S",
+      "player": "Coby Bryant",
+      "jersey": "2",
+      "code": "",
+      "isAcquired": false,
+      "isReserve": true,
+      "reserveStatus": "DFR",
+      "pffGrade": null,
+      "madden27Rating": 77,
       "madden27Dev": "Normal",
       "pffPositionRank": null,
       "pffPositionTotal": null,

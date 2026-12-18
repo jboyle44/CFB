@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-16T06:14:34.009728+00:00",
-  "ourladsUpdatedAt": "2026-12-16T06:14:34.009728+00:00",
+  "generatedAt": "2026-12-18T18:00:50.592462+00:00",
+  "ourladsUpdatedAt": "2026-12-18T18:00:50.592462+00:00",
   "madden27UpdatedAt": "2026-12-02T16:09:51.006704+00:00",
   "pffUpdatedAt": "2026-09-03T03:39:31.345612+00:00",
   "team": "Green Bay Packers",
@@ -281,16 +281,16 @@
     },
     {
       "position": "TE",
-      "player": "Tucker Kraft",
-      "jersey": "85",
-      "code": "23/3",
-      "isAcquired": false,
+      "player": "Jonnu Smith",
+      "jersey": "18",
+      "code": "CC/Pit",
+      "isAcquired": true,
       "isReserve": false,
       "reserveStatus": null,
-      "pffGrade": 78.1,
-      "madden27Rating": 87,
-      "madden27Dev": "Star",
-      "pffPositionRank": 8,
+      "pffGrade": 46.9,
+      "madden27Rating": 73,
+      "madden27Dev": "Normal",
+      "pffPositionRank": 68,
       "pffPositionTotal": 68,
       "pffPositionLabel": "TE",
       "pffTied": false
@@ -313,19 +313,15 @@
     },
     {
       "position": "TE",
-      "player": "Jonnu Smith",
-      "jersey": "18",
-      "code": "CC/Pit",
+      "player": "Tanner Arkin",
+      "jersey": "84",
+      "code": "P/NE",
       "isAcquired": true,
       "isReserve": false,
       "reserveStatus": null,
-      "pffGrade": 46.9,
-      "madden27Rating": 73,
-      "madden27Dev": "Normal",
-      "pffPositionRank": 68,
-      "pffPositionTotal": 68,
-      "pffPositionLabel": "TE",
-      "pffTied": false
+      "pffGrade": null,
+      "madden27Rating": null,
+      "madden27Dev": null
     },
     {
       "position": "QB",
@@ -984,19 +980,19 @@
       "pffTied": false
     },
     {
-      "position": "DE",
-      "player": "Warren Brinson",
-      "jersey": "91",
+      "position": "TE",
+      "player": "Tucker Kraft",
+      "jersey": "85",
       "code": "",
       "isAcquired": false,
       "isReserve": true,
       "reserveStatus": "IR",
-      "pffGrade": 42.8,
-      "madden27Rating": 66,
-      "madden27Dev": "Normal",
-      "pffPositionRank": 130,
-      "pffPositionTotal": 146,
-      "pffPositionLabel": "DI",
+      "pffGrade": 78.1,
+      "madden27Rating": 87,
+      "madden27Dev": "Star",
+      "pffPositionRank": 8,
+      "pffPositionTotal": 68,
+      "pffPositionLabel": "TE",
       "pffTied": false
     },
     {
@@ -1110,6 +1106,22 @@
       "pffPositionTotal": null,
       "pffPositionLabel": null,
       "pffTied": null
+    },
+    {
+      "position": "DE",
+      "player": "Warren Brinson",
+      "jersey": "91",
+      "code": "",
+      "isAcquired": false,
+      "isReserve": true,
+      "reserveStatus": "DFR",
+      "pffGrade": 42.8,
+      "madden27Rating": 66,
+      "madden27Dev": "Normal",
+      "pffPositionRank": 130,
+      "pffPositionTotal": 146,
+      "pffPositionLabel": "DI",
+      "pffTied": false
     }
   ]
 }
