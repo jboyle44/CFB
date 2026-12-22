@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-18T18:01:01.460257+00:00",
-  "ourladsUpdatedAt": "2026-12-18T18:01:01.460257+00:00",
+  "generatedAt": "2026-12-22T19:46:16.960405+00:00",
+  "ourladsUpdatedAt": "2026-12-22T19:46:16.960405+00:00",
   "madden27UpdatedAt": "2026-12-02T16:09:51.031938+00:00",
   "pffUpdatedAt": "2026-09-03T03:39:31.345612+00:00",
   "team": "Tennessee Titans",
@@ -72,6 +72,18 @@
       "pffTied": null
     },
     {
+      "position": "SWR",
+      "player": "K.J. Osborn",
+      "jersey": "8",
+      "code": "SF26",
+      "isAcquired": false,
+      "isReserve": false,
+      "reserveStatus": null,
+      "pffGrade": null,
+      "madden27Rating": null,
+      "madden27Dev": null
+    },
+    {
       "position": "LT",
       "player": "Dan Moore Jr.",
       "jersey": "75",
@@ -105,6 +117,22 @@
     },
     {
       "position": "LG",
+      "player": "Peter Skoronski",
+      "jersey": "77",
+      "code": "23/1",
+      "isAcquired": false,
+      "isReserve": false,
+      "reserveStatus": null,
+      "pffGrade": 79.0,
+      "madden27Rating": 84,
+      "madden27Dev": "Star",
+      "pffPositionRank": 6,
+      "pffPositionTotal": 87,
+      "pffPositionLabel": "G",
+      "pffTied": false
+    },
+    {
+      "position": "LG",
       "player": "Atonio Mafi",
       "jersey": "70",
       "code": "W/LV",
@@ -118,22 +146,6 @@
       "pffPositionTotal": null,
       "pffPositionLabel": null,
       "pffTied": null
-    },
-    {
-      "position": "LG",
-      "player": "Garrett Dellinger",
-      "jersey": "71",
-      "code": "W/Cle",
-      "isAcquired": true,
-      "isReserve": false,
-      "reserveStatus": null,
-      "pffGrade": 67.0,
-      "madden27Rating": 64,
-      "madden27Dev": "Normal",
-      "pffPositionRank": null,
-      "pffPositionTotal": null,
-      "pffPositionLabel": "G",
-      "pffTied": false
     },
     {
       "position": "C",
@@ -569,6 +581,22 @@
     },
     {
       "position": "WLB",
+      "player": "Dorian Mausi",
+      "jersey": "54",
+      "code": "W/Min",
+      "isAcquired": true,
+      "isReserve": false,
+      "reserveStatus": null,
+      "pffGrade": null,
+      "madden27Rating": 64,
+      "madden27Dev": "Normal",
+      "pffPositionRank": null,
+      "pffPositionTotal": null,
+      "pffPositionLabel": null,
+      "pffTied": null
+    },
+    {
+      "position": "WLB",
       "player": "Tatum Bethune",
       "jersey": "48",
       "code": "W/SF",
@@ -614,22 +642,6 @@
       "pffPositionTotal": 94,
       "pffPositionLabel": "LB",
       "pffTied": true
-    },
-    {
-      "position": "MLB",
-      "player": "Dorian Mausi",
-      "jersey": "54",
-      "code": "W/Min",
-      "isAcquired": true,
-      "isReserve": false,
-      "reserveStatus": null,
-      "pffGrade": null,
-      "madden27Rating": 64,
-      "madden27Dev": "Normal",
-      "pffPositionRank": null,
-      "pffPositionTotal": null,
-      "pffPositionLabel": null,
-      "pffTied": null
     },
     {
       "position": "LCB",
@@ -792,22 +804,6 @@
       "pffTied": false
     },
     {
-      "position": "NB",
-      "player": "Erick Hallett II",
-      "jersey": "41",
-      "code": "P/Det",
-      "isAcquired": true,
-      "isReserve": false,
-      "reserveStatus": null,
-      "pffGrade": null,
-      "madden27Rating": null,
-      "madden27Dev": null,
-      "pffPositionRank": null,
-      "pffPositionTotal": null,
-      "pffPositionLabel": null,
-      "pffTied": null
-    },
-    {
       "position": "PT",
       "player": "Thomas Morstead",
       "jersey": "13",
@@ -889,19 +885,15 @@
     },
     {
       "position": "PR",
-      "player": "Micah Robinson",
-      "jersey": "21",
-      "code": "P/GB",
-      "isAcquired": true,
+      "player": "K.J. Osborn",
+      "jersey": "8",
+      "code": "SF26",
+      "isAcquired": false,
       "isReserve": false,
       "reserveStatus": null,
-      "pffGrade": 70.6,
-      "madden27Rating": 67,
-      "madden27Dev": "Normal",
-      "pffPositionRank": null,
-      "pffPositionTotal": null,
-      "pffPositionLabel": "CB",
-      "pffTied": false
+      "pffGrade": null,
+      "madden27Rating": null,
+      "madden27Dev": null
     },
     {
       "position": "KR",
@@ -1032,19 +1024,19 @@
       "pffTied": false
     },
     {
-      "position": "OG",
-      "player": "Peter Skoronski",
-      "jersey": "77",
+      "position": "PT",
+      "player": "Tommy Townsend",
+      "jersey": "3",
       "code": "",
       "isAcquired": false,
       "isReserve": true,
       "reserveStatus": "DFR",
-      "pffGrade": 79.0,
-      "madden27Rating": 84,
-      "madden27Dev": "Star",
-      "pffPositionRank": 6,
-      "pffPositionTotal": 87,
-      "pffPositionLabel": "G",
+      "pffGrade": 80.2,
+      "madden27Rating": 78,
+      "madden27Dev": "Normal",
+      "pffPositionRank": 7,
+      "pffPositionTotal": 36,
+      "pffPositionLabel": "P",
       "pffTied": false
     },
     {
@@ -1061,22 +1053,6 @@
       "pffPositionRank": null,
       "pffPositionTotal": null,
       "pffPositionLabel": "LB",
-      "pffTied": false
-    },
-    {
-      "position": "PT",
-      "player": "Tommy Townsend",
-      "jersey": "3",
-      "code": "",
-      "isAcquired": false,
-      "isReserve": true,
-      "reserveStatus": "DFR",
-      "pffGrade": 80.2,
-      "madden27Rating": 78,
-      "madden27Dev": "Normal",
-      "pffPositionRank": 7,
-      "pffPositionTotal": 36,
-      "pffPositionLabel": "P",
       "pffTied": false
     }
   ]

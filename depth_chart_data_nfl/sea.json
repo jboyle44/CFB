@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-18T18:01:27.692741+00:00",
-  "ourladsUpdatedAt": "2026-12-18T18:01:27.692741+00:00",
+  "generatedAt": "2026-12-22T19:46:42.439483+00:00",
+  "ourladsUpdatedAt": "2026-12-22T19:46:42.439483+00:00",
   "madden27UpdatedAt": "2026-12-02T16:09:51.029452+00:00",
   "pffUpdatedAt": "2026-09-03T03:39:31.345612+00:00",
   "team": "Seattle Seahawks",
@@ -984,22 +984,6 @@
       "pffTied": null
     },
     {
-      "position": "CB",
-      "player": "Julian Neal",
-      "jersey": "1",
-      "code": "",
-      "isAcquired": false,
-      "isReserve": true,
-      "reserveStatus": "IR",
-      "pffGrade": null,
-      "madden27Rating": 71,
-      "madden27Dev": "Normal",
-      "pffPositionRank": null,
-      "pffPositionTotal": null,
-      "pffPositionLabel": null,
-      "pffTied": null
-    },
-    {
       "position": "OG",
       "player": "Anthony Bradford",
       "jersey": "75",
@@ -1046,6 +1030,22 @@
       "pffPositionTotal": null,
       "pffPositionLabel": "QB",
       "pffTied": false
+    },
+    {
+      "position": "OG",
+      "player": "Mason Richman",
+      "jersey": "78",
+      "code": "",
+      "isAcquired": false,
+      "isReserve": true,
+      "reserveStatus": "IR",
+      "pffGrade": null,
+      "madden27Rating": 63,
+      "madden27Dev": "Normal",
+      "pffPositionRank": null,
+      "pffPositionTotal": null,
+      "pffPositionLabel": null,
+      "pffTied": null
     },
     {
       "position": "TE",
@@ -1112,22 +1112,6 @@
       "pffTied": null
     },
     {
-      "position": "OG",
-      "player": "Mason Richman",
-      "jersey": "78",
-      "code": "",
-      "isAcquired": false,
-      "isReserve": true,
-      "reserveStatus": "IR",
-      "pffGrade": null,
-      "madden27Rating": 63,
-      "madden27Dev": "Normal",
-      "pffPositionRank": null,
-      "pffPositionTotal": null,
-      "pffPositionLabel": null,
-      "pffTied": null
-    },
-    {
       "position": "RB",
       "player": "Jacardia Wright",
       "jersey": "31",
@@ -1154,6 +1138,22 @@
       "pffGrade": null,
       "madden27Rating": 76,
       "madden27Dev": "Star",
+      "pffPositionRank": null,
+      "pffPositionTotal": null,
+      "pffPositionLabel": null,
+      "pffTied": null
+    },
+    {
+      "position": "CB",
+      "player": "Julian Neal",
+      "jersey": "1",
+      "code": "",
+      "isAcquired": false,
+      "isReserve": true,
+      "reserveStatus": "DFR",
+      "pffGrade": null,
+      "madden27Rating": 71,
+      "madden27Dev": "Normal",
       "pffPositionRank": null,
       "pffPositionTotal": null,
       "pffPositionLabel": null,

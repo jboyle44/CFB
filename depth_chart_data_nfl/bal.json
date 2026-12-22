@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-18T18:00:37.427609+00:00",
-  "ourladsUpdatedAt": "2026-12-18T18:00:37.427609+00:00",
+  "generatedAt": "2026-12-22T19:45:53.448146+00:00",
+  "ourladsUpdatedAt": "2026-12-22T19:45:53.448146+00:00",
   "madden27UpdatedAt": "2026-12-02T16:09:50.994291+00:00",
   "pffUpdatedAt": "2026-09-03T03:39:31.345612+00:00",
   "team": "Baltimore Ravens",
@@ -24,7 +24,7 @@
       "pffTied": null
     },
     {
-      "position": "LWR",
+      "position": "RWR",
       "player": "Elijah Sarratt",
       "jersey": "13",
       "code": "26/4",
@@ -38,38 +38,6 @@
       "pffPositionTotal": null,
       "pffPositionLabel": null,
       "pffTied": null
-    },
-    {
-      "position": "RWR",
-      "player": "Rashod Bateman",
-      "jersey": "7",
-      "code": "21/1",
-      "isAcquired": false,
-      "isReserve": false,
-      "reserveStatus": null,
-      "pffGrade": 55.5,
-      "madden27Rating": 77,
-      "madden27Dev": "Normal",
-      "pffPositionRank": 122,
-      "pffPositionTotal": 143,
-      "pffPositionLabel": "WR",
-      "pffTied": true
-    },
-    {
-      "position": "RWR",
-      "player": "Devontez Walker",
-      "jersey": "81",
-      "code": "24/4",
-      "isAcquired": false,
-      "isReserve": false,
-      "reserveStatus": null,
-      "pffGrade": 76.3,
-      "madden27Rating": 71,
-      "madden27Dev": "Normal",
-      "pffPositionRank": null,
-      "pffPositionTotal": null,
-      "pffPositionLabel": "WR",
-      "pffTied": false
     },
     {
       "position": "SWR",
@@ -89,19 +57,15 @@
     },
     {
       "position": "SWR",
-      "player": "Gage Larvadain",
-      "jersey": "82",
+      "player": "Devin Duvernay",
+      "jersey": "18",
       "code": "SF26",
       "isAcquired": false,
       "isReserve": false,
       "reserveStatus": null,
       "pffGrade": null,
       "madden27Rating": null,
-      "madden27Dev": null,
-      "pffPositionRank": null,
-      "pffPositionTotal": null,
-      "pffPositionLabel": null,
-      "pffTied": null
+      "madden27Dev": null
     },
     {
       "position": "LT",
@@ -521,22 +485,6 @@
     },
     {
       "position": "RUSH",
-      "player": "Trey Hendrickson",
-      "jersey": "91",
-      "code": "U/Cin",
-      "isAcquired": true,
-      "isReserve": false,
-      "reserveStatus": null,
-      "pffGrade": 82.8,
-      "madden27Rating": 88,
-      "madden27Dev": "Superstar",
-      "pffPositionRank": 16,
-      "pffPositionTotal": 129,
-      "pffPositionLabel": "ED",
-      "pffTied": false
-    },
-    {
-      "position": "RUSH",
       "player": "Zion Young",
       "jersey": "9",
       "code": "26/2",
@@ -550,6 +498,18 @@
       "pffPositionTotal": null,
       "pffPositionLabel": null,
       "pffTied": null
+    },
+    {
+      "position": "RUSH",
+      "player": "Adisa Isaac",
+      "jersey": "50",
+      "code": "24/3",
+      "isAcquired": false,
+      "isReserve": false,
+      "reserveStatus": null,
+      "pffGrade": null,
+      "madden27Rating": null,
+      "madden27Dev": null
     },
     {
       "position": "WLB",
@@ -728,6 +688,18 @@
       "pffTied": false
     },
     {
+      "position": "FS",
+      "player": "Rayshawn Jenkins",
+      "jersey": "36",
+      "code": "SF26",
+      "isAcquired": false,
+      "isReserve": false,
+      "reserveStatus": null,
+      "pffGrade": null,
+      "madden27Rating": null,
+      "madden27Dev": null
+    },
+    {
       "position": "RCB",
       "player": "Marlon Humphrey",
       "jersey": "44",
@@ -825,19 +797,19 @@
     },
     {
       "position": "PK",
-      "player": "Riley Patterson",
-      "jersey": "35",
-      "code": "SF26",
+      "player": "Tyler Loop",
+      "jersey": "33",
+      "code": "25/6",
       "isAcquired": false,
       "isReserve": false,
       "reserveStatus": null,
-      "pffGrade": null,
-      "madden27Rating": 72,
+      "pffGrade": 59.1,
+      "madden27Rating": 79,
       "madden27Dev": "Normal",
-      "pffPositionRank": null,
-      "pffPositionTotal": null,
-      "pffPositionLabel": null,
-      "pffTied": null
+      "pffPositionRank": 37,
+      "pffPositionTotal": 42,
+      "pffPositionLabel": "K",
+      "pffTied": false
     },
     {
       "position": "LS",
@@ -873,35 +845,31 @@
     },
     {
       "position": "KO",
-      "player": "Riley Patterson",
-      "jersey": "35",
-      "code": "SF26",
+      "player": "Tyler Loop",
+      "jersey": "33",
+      "code": "25/6",
       "isAcquired": false,
       "isReserve": false,
       "reserveStatus": null,
-      "pffGrade": null,
-      "madden27Rating": 72,
+      "pffGrade": 59.1,
+      "madden27Rating": 79,
       "madden27Dev": "Normal",
-      "pffPositionRank": null,
-      "pffPositionTotal": null,
-      "pffPositionLabel": null,
-      "pffTied": null
+      "pffPositionRank": 37,
+      "pffPositionTotal": 42,
+      "pffPositionLabel": "K",
+      "pffTied": false
     },
     {
       "position": "PR",
-      "player": "Gage Larvadain",
-      "jersey": "82",
+      "player": "Devin Duvernay",
+      "jersey": "18",
       "code": "SF26",
       "isAcquired": false,
       "isReserve": false,
       "reserveStatus": null,
       "pffGrade": null,
       "madden27Rating": null,
-      "madden27Dev": null,
-      "pffPositionRank": null,
-      "pffPositionTotal": null,
-      "pffPositionLabel": null,
-      "pffTied": null
+      "madden27Dev": null
     },
     {
       "position": "PR",
@@ -937,19 +905,15 @@
     },
     {
       "position": "KR",
-      "player": "Devontez Walker",
-      "jersey": "81",
-      "code": "24/4",
+      "player": "Devin Duvernay",
+      "jersey": "18",
+      "code": "SF26",
       "isAcquired": false,
       "isReserve": false,
       "reserveStatus": null,
-      "pffGrade": 76.3,
-      "madden27Rating": 71,
-      "madden27Dev": "Normal",
-      "pffPositionRank": null,
-      "pffPositionTotal": null,
-      "pffPositionLabel": "WR",
-      "pffTied": false
+      "pffGrade": null,
+      "madden27Rating": null,
+      "madden27Dev": null
     },
     {
       "position": "KR",
@@ -1048,6 +1012,22 @@
       "pffTied": false
     },
     {
+      "position": "OLB",
+      "player": "Trey Hendrickson",
+      "jersey": "91",
+      "code": "",
+      "isAcquired": false,
+      "isReserve": true,
+      "reserveStatus": "IR",
+      "pffGrade": 82.8,
+      "madden27Rating": 88,
+      "madden27Dev": "Superstar",
+      "pffPositionRank": 16,
+      "pffPositionTotal": 129,
+      "pffPositionLabel": "ED",
+      "pffTied": false
+    },
+    {
       "position": "QB",
       "player": "Tyler Huntley",
       "jersey": "5",
@@ -1128,6 +1108,22 @@
       "pffTied": null
     },
     {
+      "position": "WR",
+      "player": "Devontez Walker",
+      "jersey": "81",
+      "code": "",
+      "isAcquired": false,
+      "isReserve": true,
+      "reserveStatus": "IR",
+      "pffGrade": 76.3,
+      "madden27Rating": 71,
+      "madden27Dev": "Normal",
+      "pffPositionRank": null,
+      "pffPositionTotal": null,
+      "pffPositionLabel": "WR",
+      "pffTied": false
+    },
+    {
       "position": "OT",
       "player": "Gerad Lichtenhan",
       "jersey": "78",
@@ -1144,20 +1140,20 @@
       "pffTied": null
     },
     {
-      "position": "PK",
-      "player": "Tyler Loop",
-      "jersey": "33",
+      "position": "WR",
+      "player": "Rashod Bateman",
+      "jersey": "7",
       "code": "",
       "isAcquired": false,
       "isReserve": true,
-      "reserveStatus": "DFR",
-      "pffGrade": 59.1,
-      "madden27Rating": 79,
+      "reserveStatus": "CE",
+      "pffGrade": 55.5,
+      "madden27Rating": 77,
       "madden27Dev": "Normal",
-      "pffPositionRank": 37,
-      "pffPositionTotal": 42,
-      "pffPositionLabel": "K",
-      "pffTied": false
+      "pffPositionRank": 122,
+      "pffPositionTotal": 143,
+      "pffPositionLabel": "WR",
+      "pffTied": true
     },
     {
       "position": "CB",

@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-18T18:00:57.039310+00:00",
-  "ourladsUpdatedAt": "2026-12-18T18:00:57.039310+00:00",
+  "generatedAt": "2026-12-22T19:46:12.682817+00:00",
+  "ourladsUpdatedAt": "2026-12-22T19:46:12.682817+00:00",
   "madden27UpdatedAt": "2026-12-02T16:09:51.009546+00:00",
   "pffUpdatedAt": "2026-09-03T03:39:31.345612+00:00",
   "team": "Indianapolis Colts",
@@ -281,22 +281,6 @@
     },
     {
       "position": "TE",
-      "player": "Will Mallory",
-      "jersey": "86",
-      "code": "23/5",
-      "isAcquired": false,
-      "isReserve": false,
-      "reserveStatus": null,
-      "pffGrade": 82.0,
-      "madden27Rating": 65,
-      "madden27Dev": "Normal",
-      "pffPositionRank": null,
-      "pffPositionTotal": null,
-      "pffPositionLabel": "TE",
-      "pffTied": false
-    },
-    {
-      "position": "TE",
       "player": "Pharaoh Brown",
       "jersey": "49",
       "code": "U/Arz",
@@ -321,7 +305,11 @@
       "reserveStatus": null,
       "pffGrade": null,
       "madden27Rating": null,
-      "madden27Dev": null
+      "madden27Dev": null,
+      "pffPositionRank": null,
+      "pffPositionTotal": null,
+      "pffPositionLabel": null,
+      "pffTied": null
     },
     {
       "position": "QB",
@@ -565,19 +553,19 @@
     },
     {
       "position": "RDE",
-      "player": "Carl Lawson",
-      "jersey": "96",
-      "code": "SF26",
-      "isAcquired": false,
+      "player": "Micheal Clemons",
+      "jersey": "72",
+      "code": "U/NYJ",
+      "isAcquired": true,
       "isReserve": false,
       "reserveStatus": null,
-      "pffGrade": null,
+      "pffGrade": 59.9,
       "madden27Rating": 71,
       "madden27Dev": "Normal",
-      "pffPositionRank": null,
-      "pffPositionTotal": null,
-      "pffPositionLabel": null,
-      "pffTied": null
+      "pffPositionRank": 86,
+      "pffPositionTotal": 129,
+      "pffPositionLabel": "ED",
+      "pffTied": false
     },
     {
       "position": "WLB",
@@ -770,6 +758,18 @@
       "pffPositionTotal": null,
       "pffPositionLabel": null,
       "pffTied": null
+    },
+    {
+      "position": "RCB",
+      "player": "Kenneth Harris",
+      "jersey": "33",
+      "code": "SF26",
+      "isAcquired": false,
+      "isReserve": false,
+      "reserveStatus": null,
+      "pffGrade": null,
+      "madden27Rating": null,
+      "madden27Dev": null
     },
     {
       "position": "NB",
@@ -1124,19 +1124,19 @@
       "pffTied": false
     },
     {
-      "position": "DE",
-      "player": "Micheal Clemons",
-      "jersey": "72",
+      "position": "TE",
+      "player": "Will Mallory",
+      "jersey": "86",
       "code": "",
       "isAcquired": false,
       "isReserve": true,
-      "reserveStatus": "DFR",
-      "pffGrade": 59.9,
-      "madden27Rating": 71,
+      "reserveStatus": "IR",
+      "pffGrade": 82.0,
+      "madden27Rating": 65,
       "madden27Dev": "Normal",
-      "pffPositionRank": 86,
-      "pffPositionTotal": 129,
-      "pffPositionLabel": "ED",
+      "pffPositionRank": null,
+      "pffPositionTotal": null,
+      "pffPositionLabel": "TE",
       "pffTied": false
     }
   ]

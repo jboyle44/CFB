@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-18T18:00:52.747165+00:00",
-  "ourladsUpdatedAt": "2026-12-18T18:00:52.747165+00:00",
+  "generatedAt": "2026-12-22T19:46:08.411704+00:00",
+  "ourladsUpdatedAt": "2026-12-22T19:46:08.411704+00:00",
   "madden27UpdatedAt": "2026-12-02T16:09:51.018863+00:00",
   "pffUpdatedAt": "2026-09-03T03:39:31.345612+00:00",
   "team": "Minnesota Vikings",
@@ -273,7 +273,11 @@
       "reserveStatus": null,
       "pffGrade": null,
       "madden27Rating": null,
-      "madden27Dev": null
+      "madden27Dev": null,
+      "pffPositionRank": null,
+      "pffPositionTotal": null,
+      "pffPositionLabel": null,
+      "pffTied": null
     },
     {
       "position": "QB",
@@ -610,22 +614,6 @@
       "pffPositionTotal": null,
       "pffPositionLabel": null,
       "pffTied": null
-    },
-    {
-      "position": "ROLB",
-      "player": "Andrew Van Ginkel",
-      "jersey": "43",
-      "code": "OLB",
-      "isAcquired": false,
-      "isReserve": false,
-      "reserveStatus": null,
-      "pffGrade": 70.5,
-      "madden27Rating": 85,
-      "madden27Dev": "Star",
-      "pffPositionRank": 46,
-      "pffPositionTotal": 129,
-      "pffPositionLabel": "ED",
-      "pffTied": true
     },
     {
       "position": "ROLB",

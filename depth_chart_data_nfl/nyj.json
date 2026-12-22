@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-18T18:00:35.275214+00:00",
-  "ourladsUpdatedAt": "2026-12-18T18:00:35.275214+00:00",
+  "generatedAt": "2026-12-22T19:45:51.251962+00:00",
+  "ourladsUpdatedAt": "2026-12-22T19:45:51.251962+00:00",
   "madden27UpdatedAt": "2026-12-02T16:09:51.024046+00:00",
   "pffUpdatedAt": "2026-09-03T03:39:31.345612+00:00",
   "team": "New York Jets",
@@ -118,6 +118,22 @@
       "pffPositionTotal": null,
       "pffPositionLabel": null,
       "pffTied": null
+    },
+    {
+      "position": "LT",
+      "player": "Max Mitchell",
+      "jersey": "61",
+      "code": "22/4",
+      "isAcquired": false,
+      "isReserve": false,
+      "reserveStatus": null,
+      "pffGrade": 69.6,
+      "madden27Rating": 66,
+      "madden27Dev": "Normal",
+      "pffPositionRank": null,
+      "pffPositionTotal": null,
+      "pffPositionLabel": "T",
+      "pffTied": false
     },
     {
       "position": "LG",
@@ -537,19 +553,19 @@
     },
     {
       "position": "WLB",
-      "player": "Troy Reeder",
-      "jersey": "50",
-      "code": "SF26",
+      "player": "Marcelino McCrary-Ball",
+      "jersey": "41",
+      "code": "SF23",
       "isAcquired": false,
       "isReserve": false,
       "reserveStatus": null,
-      "pffGrade": null,
-      "madden27Rating": 69,
+      "pffGrade": 47.0,
+      "madden27Rating": 64,
       "madden27Dev": "Normal",
       "pffPositionRank": null,
       "pffPositionTotal": null,
-      "pffPositionLabel": null,
-      "pffTied": null
+      "pffPositionLabel": "LB",
+      "pffTied": false
     },
     {
       "position": "WLB",
@@ -582,6 +598,22 @@
       "pffPositionTotal": 94,
       "pffPositionLabel": "LB",
       "pffTied": false
+    },
+    {
+      "position": "MLB",
+      "player": "Troy Reeder",
+      "jersey": "50",
+      "code": "SF26",
+      "isAcquired": false,
+      "isReserve": false,
+      "reserveStatus": null,
+      "pffGrade": null,
+      "madden27Rating": 69,
+      "madden27Dev": "Normal",
+      "pffPositionRank": null,
+      "pffPositionTotal": null,
+      "pffPositionLabel": null,
+      "pffTied": null
     },
     {
       "position": "MLB",
@@ -1046,38 +1078,6 @@
       "pffPositionTotal": null,
       "pffPositionLabel": null,
       "pffTied": null
-    },
-    {
-      "position": "ILB",
-      "player": "Marcelino McCrary-Ball",
-      "jersey": "41",
-      "code": "",
-      "isAcquired": false,
-      "isReserve": true,
-      "reserveStatus": "DFR",
-      "pffGrade": 47.0,
-      "madden27Rating": 64,
-      "madden27Dev": "Normal",
-      "pffPositionRank": null,
-      "pffPositionTotal": null,
-      "pffPositionLabel": "LB",
-      "pffTied": false
-    },
-    {
-      "position": "OT",
-      "player": "Max Mitchell",
-      "jersey": "61",
-      "code": "",
-      "isAcquired": false,
-      "isReserve": true,
-      "reserveStatus": "DFR",
-      "pffGrade": 69.6,
-      "madden27Rating": 66,
-      "madden27Dev": "Normal",
-      "pffPositionRank": null,
-      "pffPositionTotal": null,
-      "pffPositionLabel": "T",
-      "pffTied": false
     },
     {
       "position": "OLB",

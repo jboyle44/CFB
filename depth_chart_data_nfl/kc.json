@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-18T18:01:05.818225+00:00",
-  "ourladsUpdatedAt": "2026-12-18T18:01:05.818225+00:00",
+  "generatedAt": "2026-12-22T19:46:21.203978+00:00",
+  "ourladsUpdatedAt": "2026-12-22T19:46:21.203978+00:00",
   "madden27UpdatedAt": "2026-12-02T16:09:51.012352+00:00",
   "pffUpdatedAt": "2026-09-03T03:39:31.345612+00:00",
   "team": "Kansas City Chiefs",
@@ -290,22 +290,6 @@
       "pffGrade": null,
       "madden27Rating": 63,
       "madden27Dev": "Normal",
-      "pffPositionRank": null,
-      "pffPositionTotal": null,
-      "pffPositionLabel": null,
-      "pffTied": null
-    },
-    {
-      "position": "TE",
-      "player": "John FitzPatrick",
-      "jersey": "82",
-      "code": "SF26",
-      "isAcquired": false,
-      "isReserve": false,
-      "reserveStatus": null,
-      "pffGrade": null,
-      "madden27Rating": null,
-      "madden27Dev": null,
       "pffPositionRank": null,
       "pffPositionTotal": null,
       "pffPositionLabel": null,
@@ -617,22 +601,6 @@
     },
     {
       "position": "MLB",
-      "player": "Jeffrey Bassa",
-      "jersey": "31",
-      "code": "25/5",
-      "isAcquired": false,
-      "isReserve": false,
-      "reserveStatus": null,
-      "pffGrade": 85.7,
-      "madden27Rating": 67,
-      "madden27Dev": "Normal",
-      "pffPositionRank": null,
-      "pffPositionTotal": null,
-      "pffPositionLabel": "LB",
-      "pffTied": false
-    },
-    {
-      "position": "MLB",
       "player": "Cooper McDonald",
       "jersey": "44",
       "code": "CF25",
@@ -646,6 +614,22 @@
       "pffPositionTotal": null,
       "pffPositionLabel": null,
       "pffTied": null
+    },
+    {
+      "position": "MLB",
+      "player": "Jeffrey Bassa",
+      "jersey": "31",
+      "code": "25/5",
+      "isAcquired": false,
+      "isReserve": false,
+      "reserveStatus": null,
+      "pffGrade": 85.7,
+      "madden27Rating": 67,
+      "madden27Dev": "Normal",
+      "pffPositionRank": null,
+      "pffPositionTotal": null,
+      "pffPositionLabel": "LB",
+      "pffTied": false
     },
     {
       "position": "LCB",
@@ -777,6 +761,22 @@
     },
     {
       "position": "NB",
+      "player": "L'Jarius Sneed",
+      "jersey": "38",
+      "code": "CC/Ten",
+      "isAcquired": true,
+      "isReserve": false,
+      "reserveStatus": null,
+      "pffGrade": 50.4,
+      "madden27Rating": 79,
+      "madden27Dev": "Star",
+      "pffPositionRank": 110,
+      "pffPositionTotal": 122,
+      "pffPositionLabel": "CB",
+      "pffTied": false
+    },
+    {
+      "position": "NB",
       "player": "Jadon Canady",
       "jersey": "22",
       "code": "26/4",
@@ -817,7 +817,11 @@
       "reserveStatus": null,
       "pffGrade": null,
       "madden27Rating": null,
-      "madden27Dev": null
+      "madden27Dev": null,
+      "pffPositionRank": null,
+      "pffPositionTotal": null,
+      "pffPositionLabel": null,
+      "pffTied": null
     },
     {
       "position": "PK",
@@ -877,7 +881,11 @@
       "reserveStatus": null,
       "pffGrade": null,
       "madden27Rating": null,
-      "madden27Dev": null
+      "madden27Dev": null,
+      "pffPositionRank": null,
+      "pffPositionTotal": null,
+      "pffPositionLabel": null,
+      "pffTied": null
     },
     {
       "position": "KO",
@@ -1149,22 +1157,6 @@
       "pffPositionRank": null,
       "pffPositionTotal": null,
       "pffPositionLabel": "ED",
-      "pffTied": false
-    },
-    {
-      "position": "CB",
-      "player": "L'Jarius Sneed",
-      "jersey": "38",
-      "code": "",
-      "isAcquired": false,
-      "isReserve": true,
-      "reserveStatus": "DFR",
-      "pffGrade": 50.4,
-      "madden27Rating": 79,
-      "madden27Dev": "Star",
-      "pffPositionRank": 110,
-      "pffPositionTotal": 122,
-      "pffPositionLabel": "CB",
       "pffTied": false
     }
   ]

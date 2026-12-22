@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-18T18:00:46.194406+00:00",
-  "ourladsUpdatedAt": "2026-12-18T18:00:46.194406+00:00",
+  "generatedAt": "2026-12-22T19:46:02.083754+00:00",
+  "ourladsUpdatedAt": "2026-12-22T19:46:02.083754+00:00",
   "madden27UpdatedAt": "2026-12-02T16:09:50.998389+00:00",
   "pffUpdatedAt": "2026-09-03T03:39:31.345612+00:00",
   "team": "Chicago Bears",
@@ -20,6 +20,22 @@
       "madden27Dev": "Star",
       "pffPositionRank": 43,
       "pffPositionTotal": 143,
+      "pffPositionLabel": "WR",
+      "pffTied": false
+    },
+    {
+      "position": "LWR",
+      "player": "Jahdae Walker",
+      "jersey": "9",
+      "code": "CF25",
+      "isAcquired": false,
+      "isReserve": false,
+      "reserveStatus": null,
+      "pffGrade": 67.3,
+      "madden27Rating": 69,
+      "madden27Dev": "Normal",
+      "pffPositionRank": null,
+      "pffPositionTotal": null,
       "pffPositionLabel": "WR",
       "pffTied": false
     },
@@ -72,22 +88,6 @@
       "pffTied": null
     },
     {
-      "position": "SWR",
-      "player": "Jahdae Walker",
-      "jersey": "9",
-      "code": "CF25",
-      "isAcquired": false,
-      "isReserve": false,
-      "reserveStatus": null,
-      "pffGrade": 67.3,
-      "madden27Rating": 69,
-      "madden27Dev": "Normal",
-      "pffPositionRank": null,
-      "pffPositionTotal": null,
-      "pffPositionLabel": "WR",
-      "pffTied": false
-    },
-    {
       "position": "LT",
       "player": "Theo Benedet",
       "jersey": "79",
@@ -102,22 +102,6 @@
       "pffPositionTotal": 95,
       "pffPositionLabel": "T",
       "pffTied": true
-    },
-    {
-      "position": "LT",
-      "player": "Ozzy Trapilo",
-      "jersey": "75",
-      "code": "25/2",
-      "isAcquired": false,
-      "isReserve": false,
-      "reserveStatus": null,
-      "pffGrade": 69.9,
-      "madden27Rating": 73,
-      "madden27Dev": "Normal",
-      "pffPositionRank": 40,
-      "pffPositionTotal": 95,
-      "pffPositionLabel": "T",
-      "pffTied": false
     },
     {
       "position": "LG",
@@ -280,6 +264,22 @@
       "pffTied": null
     },
     {
+      "position": "TE",
+      "player": "Hayden Large",
+      "jersey": "43",
+      "code": "CF26",
+      "isAcquired": false,
+      "isReserve": false,
+      "reserveStatus": null,
+      "pffGrade": null,
+      "madden27Rating": 57,
+      "madden27Dev": "Normal",
+      "pffPositionRank": null,
+      "pffPositionTotal": null,
+      "pffPositionLabel": null,
+      "pffTied": null
+    },
+    {
       "position": "QB",
       "player": "Caleb Williams",
       "jersey": "18",
@@ -361,22 +361,6 @@
     },
     {
       "position": "RB",
-      "player": "Salvon Ahmed",
-      "jersey": "36",
-      "code": "U/Ind",
-      "isAcquired": true,
-      "isReserve": false,
-      "reserveStatus": null,
-      "pffGrade": null,
-      "madden27Rating": null,
-      "madden27Dev": null,
-      "pffPositionRank": null,
-      "pffPositionTotal": null,
-      "pffPositionLabel": null,
-      "pffTied": null
-    },
-    {
-      "position": "RB",
       "player": "Roschon Johnson",
       "jersey": "23",
       "code": "23/4",
@@ -390,6 +374,22 @@
       "pffPositionTotal": null,
       "pffPositionLabel": "HB",
       "pffTied": false
+    },
+    {
+      "position": "RB",
+      "player": "Salvon Ahmed",
+      "jersey": "36",
+      "code": "U/Ind",
+      "isAcquired": true,
+      "isReserve": false,
+      "reserveStatus": null,
+      "pffGrade": null,
+      "madden27Rating": null,
+      "madden27Dev": null,
+      "pffPositionRank": null,
+      "pffPositionTotal": null,
+      "pffPositionLabel": null,
+      "pffTied": null
     },
     {
       "position": "LDE",
@@ -744,6 +744,18 @@
       "pffTied": null
     },
     {
+      "position": "FS",
+      "player": "Marlen Sewell",
+      "jersey": "27",
+      "code": "SF26",
+      "isAcquired": false,
+      "isReserve": false,
+      "reserveStatus": null,
+      "pffGrade": null,
+      "madden27Rating": null,
+      "madden27Dev": null
+    },
+    {
       "position": "RCB",
       "player": "Malik Muhammad II",
       "jersey": "24",
@@ -936,20 +948,20 @@
       "pffTied": false
     },
     {
-      "position": "KR",
-      "player": "Josh Blackwell",
-      "jersey": "39",
-      "code": "CB^",
+      "position": "OT",
+      "player": "Ozzy Trapilo",
+      "jersey": "75",
+      "code": "",
       "isAcquired": false,
-      "isReserve": false,
-      "reserveStatus": null,
-      "pffGrade": null,
-      "madden27Rating": 65,
+      "isReserve": true,
+      "reserveStatus": "IR",
+      "pffGrade": 69.9,
+      "madden27Rating": 73,
       "madden27Dev": "Normal",
-      "pffPositionRank": null,
-      "pffPositionTotal": null,
-      "pffPositionLabel": null,
-      "pffTied": null
+      "pffPositionRank": 40,
+      "pffPositionTotal": 95,
+      "pffPositionLabel": "T",
+      "pffTied": false
     },
     {
       "position": "CB",
@@ -1186,22 +1198,6 @@
       "pffGrade": null,
       "madden27Rating": null,
       "madden27Dev": null,
-      "pffPositionRank": null,
-      "pffPositionTotal": null,
-      "pffPositionLabel": null,
-      "pffTied": null
-    },
-    {
-      "position": "TE",
-      "player": "Hayden Large",
-      "jersey": "43",
-      "code": "",
-      "isAcquired": false,
-      "isReserve": true,
-      "reserveStatus": "DFR",
-      "pffGrade": null,
-      "madden27Rating": 57,
-      "madden27Dev": "Normal",
       "pffPositionRank": null,
       "pffPositionTotal": null,
       "pffPositionLabel": null,
