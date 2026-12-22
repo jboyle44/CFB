@@ -14,7 +14,7 @@ Wrote ../depth_chart_data/indiana.json
 exit_code=0
 === iowa ===
 Scraping Ourlads depth chart for Iowa...
-  71 depth chart rows
+  69 depth chart rows
 Skipping CFBD portal call this run (no new transfers needing portal data).
 Skipping CFBD recruiting call this run (no new players needing recruiting data).
 Wrote ../depth_chart_data/iowa.json
@@ -112,9 +112,11 @@ Wrote ../depth_chart_data/usc.json
 exit_code=0
 === washington ===
 Scraping Ourlads depth chart for Washington...
-  74 depth chart rows
+  78 depth chart rows
 Skipping CFBD portal call this run (no new transfers needing portal data).
-Skipping CFBD recruiting call this run (no new players needing recruiting data).
+Fetching CFBD recruiting data for 2 (school, year) pairs...
+  Washington 2025: 30 players
+  Washington 2026: 27 players
 Wrote ../depth_chart_data/washington.json
 exit_code=0
 === wisconsin ===
@@ -126,7 +128,7 @@ Wrote ../depth_chart_data/wisconsin.json
 exit_code=0
 === alabama ===
 Scraping Ourlads depth chart for Alabama...
-  80 depth chart rows
+  89 depth chart rows
 Skipping CFBD portal call this run (no new transfers needing portal data).
 Fetching CFBD recruiting data for 2 (school, year) pairs...
   Alabama 2025: 20 players
@@ -212,9 +214,11 @@ Wrote ../depth_chart_data/south-carolina.json
 exit_code=0
 === tennessee ===
 Scraping Ourlads depth chart for Tennessee...
-  89 depth chart rows
+  90 depth chart rows
 Skipping CFBD portal call this run (no new transfers needing portal data).
-Skipping CFBD recruiting call this run (no new players needing recruiting data).
+Fetching CFBD recruiting data for 2 (school, year) pairs...
+  Tennessee 2025: 25 players
+  Tennessee 2026: 32 players
 Wrote ../depth_chart_data/tennessee.json
 exit_code=0
 === texas ===
@@ -289,7 +293,7 @@ Wrote ../depth_chart_data/louisville.json
 exit_code=0
 === miami-fl ===
 Scraping Ourlads depth chart for Miami...
-  108 depth chart rows
+  107 depth chart rows
 Skipping CFBD portal call this run (no new transfers needing portal data).
 Skipping CFBD recruiting call this run (no new players needing recruiting data).
 Wrote ../depth_chart_data/miami-fl.json
@@ -373,9 +377,11 @@ Wrote ../depth_chart_data/arizona.json
 exit_code=0
 === arizona-state ===
 Scraping Ourlads depth chart for Arizona State...
-  104 depth chart rows
+  107 depth chart rows
 Skipping CFBD portal call this run (no new transfers needing portal data).
-Skipping CFBD recruiting call this run (no new players needing recruiting data).
+Fetching CFBD recruiting data for 2 (school, year) pairs...
+  Arizona State 2025: 22 players
+  Arizona State 2026: 17 players
 Wrote ../depth_chart_data/arizona-state.json
 exit_code=0
 === baylor ===
@@ -387,9 +393,11 @@ Wrote ../depth_chart_data/baylor.json
 exit_code=0
 === byu ===
 Scraping Ourlads depth chart for BYU...
-  80 depth chart rows
+  83 depth chart rows
 Skipping CFBD portal call this run (no new transfers needing portal data).
-Skipping CFBD recruiting call this run (no new players needing recruiting data).
+Fetching CFBD recruiting data for 2 (school, year) pairs...
+  BYU 2025: 24 players
+  BYU 2026: 21 players
 Wrote ../depth_chart_data/byu.json
 exit_code=0
 === ucf ===
@@ -403,9 +411,7 @@ exit_code=0
 Scraping Ourlads depth chart for Cincinnati...
   78 depth chart rows
 Skipping CFBD portal call this run (no new transfers needing portal data).
-Fetching CFBD recruiting data for 2 (school, year) pairs...
-  Cincinnati 2025: 20 players
-  Cincinnati 2026: 25 players
+Skipping CFBD recruiting call this run (no new players needing recruiting data).
 Wrote ../depth_chart_data/cincinnati.json
 exit_code=0
 === colorado ===
@@ -459,9 +465,11 @@ Wrote ../depth_chart_data/tcu.json
 exit_code=0
 === texas-tech ===
 Scraping Ourlads depth chart for Texas Tech...
-  84 depth chart rows
+  85 depth chart rows
 Skipping CFBD portal call this run (no new transfers needing portal data).
-Skipping CFBD recruiting call this run (no new players needing recruiting data).
+Fetching CFBD recruiting data for 2 (school, year) pairs...
+  Texas Tech 2025: 18 players
+  Texas Tech 2026: 22 players
 Wrote ../depth_chart_data/texas-tech.json
 exit_code=0
 === utah ===
