@@ -1,454 +1,6 @@
 {
- "generated": "2026-12-23T12:38:38.725826Z",
+ "generated": "2026-12-23T19:15:51.693310Z",
  "games": [
-  {
-   "gameId": 376166,
-   "date": "2026-12-23T18:00:00.000Z",
-   "home": "Wagner",
-   "away": "NJIT",
-   "neutral": false,
-   "venue": "Spiro Sports Center",
-   "spread_home": -2.5,
-   "book": "Draft Kings",
-   "proj_spread_home": -1.0,
-   "pick": "NJIT",
-   "pick_line": "NJIT +2.5",
-   "edge": 1.32,
-   "tier": "play",
-   "stake": 1,
-   "tempo_flag": false,
-   "line_status": "posted",
-   "model": "established",
-   "games_played": [
-    14,
-    10
-   ],
-   "reasons": [
-    {
-     "text": "Wagner turns it over more",
-     "pts": 0.56
-    },
-    {
-     "text": "Wagner gives up more transition",
-     "pts": 0.55
-    },
-    {
-     "text": "Wagner gives up more paint points",
-     "pts": 0.27
-    }
-   ],
-   "traits": [
-    {
-     "key": "pace",
-     "label": "Tempo (possessions per game)",
-     "group": "Tempo",
-     "kind": "num",
-     "away": 68.6,
-     "home": 65.6,
-     "pts": -0.16
-    },
-    {
-     "key": "o_3par",
-     "label": "3-point attempt rate",
-     "group": "Offense",
-     "kind": "pct",
-     "away": 40.8,
-     "home": 40.9,
-     "pts": -0.0
-    },
-    {
-     "key": "o_ftr",
-     "label": "Free-throw rate (FTA/FGA)",
-     "group": "Offense",
-     "kind": "pct",
-     "away": 34.4,
-     "home": 24.8,
-     "pts": 0.13
-    },
-    {
-     "key": "o_tov",
-     "label": "Turnover rate",
-     "group": "Offense",
-     "kind": "pct",
-     "away": 17.8,
-     "home": 26.4,
-     "pts": 0.56
-    },
-    {
-     "key": "o_orb",
-     "label": "Offensive rebound %",
-     "group": "Offense",
-     "kind": "pct",
-     "away": 27.9,
-     "home": 32.9,
-     "pts": -0.27
-    },
-    {
-     "key": "o_paint",
-     "label": "Paint share of points",
-     "group": "Offense",
-     "kind": "pct",
-     "away": 42.2,
-     "home": 40.4,
-     "pts": 0.08
-    },
-    {
-     "key": "o_fb",
-     "label": "Transition share of points",
-     "group": "Offense",
-     "kind": "pct",
-     "away": 16.4,
-     "home": 10.8,
-     "pts": 0.2
-    },
-    {
-     "key": "o_ast",
-     "label": "Assist rate (assisted FGM)",
-     "group": "Offense",
-     "kind": "pct",
-     "away": 50.8,
-     "home": 46.2,
-     "pts": 0.17
-    },
-    {
-     "key": "o_efg",
-     "label": "eFG% (shooting results)",
-     "group": "Offense",
-     "kind": "pct",
-     "away": 39.9,
-     "home": 40.8,
-     "pts": 0.04
-    },
-    {
-     "key": "d_3par",
-     "label": "Opp. 3-point attempt rate allowed",
-     "group": "Defense",
-     "kind": "pct",
-     "away": 42.5,
-     "home": 40.6,
-     "pts": -0.07
-    },
-    {
-     "key": "d_ftr",
-     "label": "Opp. free-throw rate allowed",
-     "group": "Defense",
-     "kind": "pct",
-     "away": 35.4,
-     "home": 43.8,
-     "pts": 0.07
-    },
-    {
-     "key": "d_tov",
-     "label": "Turnovers forced (per poss.)",
-     "group": "Defense",
-     "kind": "pct",
-     "away": 19.1,
-     "home": 18.7,
-     "pts": 0.03
-    },
-    {
-     "key": "d_orb",
-     "label": "Opp. offensive rebound % allowed",
-     "group": "Defense",
-     "kind": "pct",
-     "away": 35.2,
-     "home": 34.9,
-     "pts": -0.0
-    },
-    {
-     "key": "d_paint",
-     "label": "Opp. paint share allowed",
-     "group": "Defense",
-     "kind": "pct",
-     "away": 44.9,
-     "home": 48.3,
-     "pts": 0.27
-    },
-    {
-     "key": "d_fb",
-     "label": "Opp. transition share allowed",
-     "group": "Defense",
-     "kind": "pct",
-     "away": 13.3,
-     "home": 21.2,
-     "pts": 0.55
-    },
-    {
-     "key": "d_ast",
-     "label": "Opp. assist rate allowed",
-     "group": "Defense",
-     "kind": "pct",
-     "away": 57.0,
-     "home": 57.9,
-     "pts": 0.04
-    },
-    {
-     "key": "d_efg",
-     "label": "Opp. eFG% allowed (shooting results)",
-     "group": "Defense",
-     "kind": "pct",
-     "away": 52.3,
-     "home": 53.2,
-     "pts": -0.11
-    },
-    {
-     "key": "d_blk",
-     "label": "Block rate (per opp. 2PA)",
-     "group": "Defense",
-     "kind": "pct",
-     "away": 7.1,
-     "home": 10.6,
-     "pts": -0.21
-    },
-    {
-     "key": "d_stl",
-     "label": "Steal rate (per poss.)",
-     "group": "Defense",
-     "kind": "pct",
-     "away": 10.1,
-     "home": 10.8,
-     "pts": -0.02
-    }
-   ],
-   "terms": [
-    {
-     "label": "Underdog / favorite adjustment",
-     "pts": -0.06
-    },
-    {
-     "label": "Neutral-site adjustment",
-     "pts": 0.03
-    },
-    {
-     "label": "Baseline (home/away)",
-     "pts": 0.04
-    }
-   ]
-  },
-  {
-   "gameId": 378287,
-   "date": "2026-12-23T19:00:00.000Z",
-   "home": "Robert Morris",
-   "away": "Ohio",
-   "neutral": false,
-   "venue": "UPMC Events Center",
-   "spread_home": 6.5,
-   "book": "Draft Kings",
-   "proj_spread_home": 2.0,
-   "pick": "Ohio",
-   "pick_line": "Ohio -6.5",
-   "edge": 0.17,
-   "tier": "lean",
-   "stake": 0,
-   "tempo_flag": false,
-   "line_status": "posted",
-   "model": "established",
-   "games_played": [
-    9,
-    12
-   ],
-   "reasons": [
-    {
-     "text": "Robert Morris allows more assisted looks",
-     "pts": 0.64
-    },
-    {
-     "text": "Robert Morris gives up more offensive boards",
-     "pts": 0.51
-    },
-    {
-     "text": "Robert Morris gives up more transition",
-     "pts": 0.48
-    }
-   ],
-   "traits": [
-    {
-     "key": "pace",
-     "label": "Tempo (possessions per game)",
-     "group": "Tempo",
-     "kind": "num",
-     "away": 70.7,
-     "home": 67.3,
-     "pts": -0.18
-    },
-    {
-     "key": "o_3par",
-     "label": "3-point attempt rate",
-     "group": "Offense",
-     "kind": "pct",
-     "away": 36.1,
-     "home": 41.4,
-     "pts": -0.25
-    },
-    {
-     "key": "o_ftr",
-     "label": "Free-throw rate (FTA/FGA)",
-     "group": "Offense",
-     "kind": "pct",
-     "away": 43.3,
-     "home": 32.1,
-     "pts": 0.16
-    },
-    {
-     "key": "o_tov",
-     "label": "Turnover rate",
-     "group": "Offense",
-     "kind": "pct",
-     "away": 18.0,
-     "home": 23.6,
-     "pts": 0.37
-    },
-    {
-     "key": "o_orb",
-     "label": "Offensive rebound %",
-     "group": "Offense",
-     "kind": "pct",
-     "away": 31.5,
-     "home": 32.6,
-     "pts": -0.04
-    },
-    {
-     "key": "o_paint",
-     "label": "Paint share of points",
-     "group": "Offense",
-     "kind": "pct",
-     "away": 45.7,
-     "home": 44.3,
-     "pts": 0.06
-    },
-    {
-     "key": "o_fb",
-     "label": "Transition share of points",
-     "group": "Offense",
-     "kind": "pct",
-     "away": 9.6,
-     "home": 14.4,
-     "pts": -0.17
-    },
-    {
-     "key": "o_ast",
-     "label": "Assist rate (assisted FGM)",
-     "group": "Offense",
-     "kind": "pct",
-     "away": 50.8,
-     "home": 60.3,
-     "pts": -0.32
-    },
-    {
-     "key": "o_efg",
-     "label": "eFG% (shooting results)",
-     "group": "Offense",
-     "kind": "pct",
-     "away": 53.8,
-     "home": 44.0,
-     "pts": -0.74
-    },
-    {
-     "key": "d_3par",
-     "label": "Opp. 3-point attempt rate allowed",
-     "group": "Defense",
-     "kind": "pct",
-     "away": 38.8,
-     "home": 38.6,
-     "pts": -0.0
-    },
-    {
-     "key": "d_ftr",
-     "label": "Opp. free-throw rate allowed",
-     "group": "Defense",
-     "kind": "pct",
-     "away": 32.9,
-     "home": 33.9,
-     "pts": 0.01
-    },
-    {
-     "key": "d_tov",
-     "label": "Turnovers forced (per poss.)",
-     "group": "Defense",
-     "kind": "pct",
-     "away": 15.8,
-     "home": 17.9,
-     "pts": -0.11
-    },
-    {
-     "key": "d_orb",
-     "label": "Opp. offensive rebound % allowed",
-     "group": "Defense",
-     "kind": "pct",
-     "away": 27.0,
-     "home": 37.1,
-     "pts": 0.51
-    },
-    {
-     "key": "d_paint",
-     "label": "Opp. paint share allowed",
-     "group": "Defense",
-     "kind": "pct",
-     "away": 46.1,
-     "home": 46.4,
-     "pts": 0.04
-    },
-    {
-     "key": "d_fb",
-     "label": "Opp. transition share allowed",
-     "group": "Defense",
-     "kind": "pct",
-     "away": 11.0,
-     "home": 17.8,
-     "pts": 0.48
-    },
-    {
-     "key": "d_ast",
-     "label": "Opp. assist rate allowed",
-     "group": "Defense",
-     "kind": "pct",
-     "away": 44.7,
-     "home": 61.5,
-     "pts": 0.64
-    },
-    {
-     "key": "d_efg",
-     "label": "Opp. eFG% allowed (shooting results)",
-     "group": "Defense",
-     "kind": "pct",
-     "away": 52.5,
-     "home": 51.6,
-     "pts": 0.04
-    },
-    {
-     "key": "d_blk",
-     "label": "Block rate (per opp. 2PA)",
-     "group": "Defense",
-     "kind": "pct",
-     "away": 9.9,
-     "home": 9.5,
-     "pts": 0.04
-    },
-    {
-     "key": "d_stl",
-     "label": "Steal rate (per poss.)",
-     "group": "Defense",
-     "kind": "pct",
-     "away": 6.4,
-     "home": 9.5,
-     "pts": -0.07
-    }
-   ],
-   "terms": [
-    {
-     "label": "Underdog / favorite adjustment",
-     "pts": -0.36
-    },
-    {
-     "label": "Neutral-site adjustment",
-     "pts": 0.03
-    },
-    {
-     "label": "Baseline (home/away)",
-     "pts": 0.04
-    }
-   ]
-  },
   {
    "gameId": 376168,
    "date": "2026-12-23T20:00:00.000Z",
@@ -456,12 +8,12 @@
    "away": "Georgetown",
    "neutral": false,
    "venue": "XL Center",
-   "spread_home": -15.5,
+   "spread_home": -13.5,
    "book": "Draft Kings",
    "proj_spread_home": -12.0,
    "pick": "UConn",
-   "pick_line": "UConn -15.5",
-   "edge": 1.08,
+   "pick_line": "UConn -13.5",
+   "edge": 1.15,
    "tier": "lean",
    "stake": 0,
    "tempo_flag": false,
@@ -661,7 +213,7 @@
    "terms": [
     {
      "label": "Underdog / favorite adjustment",
-     "pts": -0.37
+     "pts": -0.3
     },
     {
      "label": "Neutral-site adjustment",
@@ -680,12 +232,12 @@
    "away": "New Mexico",
    "neutral": true,
    "venue": "Pavilion",
-   "spread_home": 2.5,
+   "spread_home": 3.5,
    "book": "Draft Kings",
    "proj_spread_home": 4.0,
    "pick": "New Mexico",
-   "pick_line": "New Mexico -2.5",
-   "edge": 0.21,
+   "pick_line": "New Mexico -3.5",
+   "edge": 0.18,
    "tier": "lean",
    "stake": 0,
    "tempo_flag": false,
@@ -885,7 +437,7 @@
    "terms": [
     {
      "label": "Underdog / favorite adjustment",
-     "pts": -0.23
+     "pts": -0.26
     },
     {
      "label": "Neutral-site adjustment",
@@ -1352,12 +904,12 @@
    "away": "SE Louisiana",
    "neutral": false,
    "venue": "UD Arena",
-   "spread_home": -17.5,
+   "spread_home": -16.5,
    "book": "Draft Kings",
    "proj_spread_home": -18.5,
    "pick": "Dayton",
-   "pick_line": "Dayton -17.5",
-   "edge": 0.38,
+   "pick_line": "Dayton -16.5",
+   "edge": 0.41,
    "tier": "lean",
    "stake": 0,
    "tempo_flag": false,
@@ -1557,7 +1109,7 @@
    "terms": [
     {
      "label": "Underdog / favorite adjustment",
-     "pts": -0.44
+     "pts": -0.4
     },
     {
      "label": "Neutral-site adjustment",
@@ -1800,15 +1352,15 @@
    "away": "St. John's",
    "neutral": false,
    "venue": "Prudential Center",
-   "spread_home": 8.5,
+   "spread_home": 7.5,
    "book": "Draft Kings",
    "proj_spread_home": 1.0,
    "pick": "St. John's",
-   "pick_line": "St. John's -8.5",
-   "edge": 1.1,
+   "pick_line": "St. John's -7.5",
+   "edge": 1.13,
    "tier": "lean",
    "stake": 0,
-   "tempo_flag": true,
+   "tempo_flag": false,
    "line_status": "posted",
    "model": "established",
    "games_played": [
@@ -2005,7 +1557,7 @@
    "terms": [
     {
      "label": "Underdog / favorite adjustment",
-     "pts": -0.43
+     "pts": -0.39
     },
     {
      "label": "Neutral-site adjustment",

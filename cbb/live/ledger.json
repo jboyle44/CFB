@@ -61194,14 +61194,14 @@
    "away": "Georgetown",
    "neutral": false,
    "pick": "UConn",
-   "pick_line": "UConn -15.5",
-   "spread_home": -15.5,
+   "pick_line": "UConn -13.5",
+   "spread_home": -13.5,
    "book": "Draft Kings",
-   "edge": 1.08,
+   "edge": 1.15,
    "tier": "lean",
    "tempo_flag": false,
    "stake": 0,
-   "locked_at": "2026-12-23T12:38:38.725826Z",
+   "locked_at": "2026-12-23T19:15:51.693310Z",
    "recorded_at": "2026-12-22T19:37:16.185878+00:00",
    "first_spread_home": -13.5,
    "first_edge": 1.15,
@@ -61217,6 +61217,11 @@
      "at": "2026-12-23T12:38:38.725826Z",
      "spread_home": -15.5,
      "edge": 1.08
+    },
+    {
+     "at": "2026-12-23T19:15:51.693310Z",
+     "spread_home": -13.5,
+     "edge": 1.15
     }
    ]
   },
@@ -61227,14 +61232,14 @@
    "away": "New Mexico",
    "neutral": true,
    "pick": "New Mexico",
-   "pick_line": "New Mexico -2.5",
-   "spread_home": 2.5,
+   "pick_line": "New Mexico -3.5",
+   "spread_home": 3.5,
    "book": "Draft Kings",
-   "edge": 0.21,
+   "edge": 0.18,
    "tier": "lean",
    "tempo_flag": false,
    "stake": 0,
-   "locked_at": "2026-12-23T12:38:38.725826Z",
+   "locked_at": "2026-12-23T19:15:51.693310Z",
    "recorded_at": "2026-12-22T19:37:16.185878+00:00",
    "first_spread_home": 2.5,
    "first_edge": 0.21,
@@ -61245,6 +61250,11 @@
      "at": "2026-12-22T19:36:24.382025Z",
      "spread_home": 2.5,
      "edge": 0.21
+    },
+    {
+     "at": "2026-12-23T19:15:51.693310Z",
+     "spread_home": 3.5,
+     "edge": 0.18
     }
    ]
   },
@@ -61262,7 +61272,7 @@
    "tier": "lean",
    "tempo_flag": false,
    "stake": 0,
-   "locked_at": "2026-12-23T12:38:38.725826Z",
+   "locked_at": "2026-12-23T19:15:51.693310Z",
    "recorded_at": "2026-12-22T19:37:16.185878+00:00",
    "first_spread_home": 6.5,
    "first_edge": 0.97,
@@ -61295,7 +61305,7 @@
    "tier": "lean",
    "tempo_flag": false,
    "stake": 0,
-   "locked_at": "2026-12-23T12:38:38.725826Z",
+   "locked_at": "2026-12-23T19:15:51.693310Z",
    "recorded_at": "2026-12-22T19:37:16.185878+00:00",
    "first_spread_home": -2.5,
    "first_edge": 0.5,
@@ -61316,14 +61326,14 @@
    "away": "St. John's",
    "neutral": false,
    "pick": "St. John's",
-   "pick_line": "St. John's -8.5",
-   "spread_home": 8.5,
+   "pick_line": "St. John's -7.5",
+   "spread_home": 7.5,
    "book": "Draft Kings",
-   "edge": 1.1,
+   "edge": 1.13,
    "tier": "lean",
-   "tempo_flag": true,
+   "tempo_flag": false,
    "stake": 0,
-   "locked_at": "2026-12-23T12:38:38.725826Z",
+   "locked_at": "2026-12-23T19:15:51.693310Z",
    "recorded_at": "2026-12-22T19:37:16.185878+00:00",
    "first_spread_home": 6.5,
    "first_edge": 1.16,
@@ -61339,6 +61349,11 @@
      "at": "2026-12-23T12:38:38.725826Z",
      "spread_home": 8.5,
      "edge": 1.1
+    },
+    {
+     "at": "2026-12-23T19:15:51.693310Z",
+     "spread_home": 7.5,
+     "edge": 1.13
     }
    ]
   },
@@ -61405,14 +61420,14 @@
    "away": "SE Louisiana",
    "neutral": false,
    "pick": "Dayton",
-   "pick_line": "Dayton -17.5",
-   "spread_home": -17.5,
+   "pick_line": "Dayton -16.5",
+   "spread_home": -16.5,
    "book": "Draft Kings",
-   "edge": 0.38,
+   "edge": 0.41,
    "tier": "lean",
    "tempo_flag": false,
    "stake": 0,
-   "locked_at": "2026-12-23T12:38:38.725826Z",
+   "locked_at": "2026-12-23T19:15:51.693310Z",
    "recorded_at": "2026-12-23T12:39:13.195903+00:00",
    "first_spread_home": -17.5,
    "first_edge": 0.38,
@@ -61423,6 +61438,11 @@
      "at": "2026-12-23T12:38:38.725826Z",
      "spread_home": -17.5,
      "edge": 0.38
+    },
+    {
+     "at": "2026-12-23T19:15:51.693310Z",
+     "spread_home": -16.5,
+     "edge": 0.41
     }
    ]
   },
@@ -61440,7 +61460,7 @@
    "tier": "play",
    "tempo_flag": false,
    "stake": 1,
-   "locked_at": "2026-12-23T12:38:38.725826Z",
+   "locked_at": "2026-12-23T19:15:51.693310Z",
    "recorded_at": "2026-12-23T12:39:13.195903+00:00",
    "first_spread_home": -21.5,
    "first_edge": 1.43,
@@ -61455,5 +61475,5 @@
    ]
   }
  },
- "updated": "2026-12-23T12:39:13.199413+00:00"
+ "updated": "2026-12-23T19:16:23.688630+00:00"
 }
