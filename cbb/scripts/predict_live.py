@@ -281,6 +281,10 @@ def main():
     json.dump({"generated": LIVE["fetched_at"], "games": out, "weights": wts(MB), "weights_established": wts(MR)},
               open("cbb/live/picks.json", "w"), indent=1)
     df = pd.DataFrame(out)
+    if df.empty:
+        print("0 games; 0 with lines; 0 on the established model (empty slate)")
+        shutil.rmtree(tmp)
+        return
     print(len(df), "games;", int(df.spread_home.notna().sum()), "with lines;", int((df.model == "established").sum()), "on the established model")
     print(df.groupby(["tier", "line_status"]).size().to_string())
     shutil.rmtree(tmp)
