@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-22T19:45:46.943336+00:00",
-  "ourladsUpdatedAt": "2026-12-22T19:45:46.943336+00:00",
+  "generatedAt": "2026-12-25T19:14:49.508769+00:00",
+  "ourladsUpdatedAt": "2026-12-25T19:14:49.508769+00:00",
   "madden27UpdatedAt": "2026-12-02T16:09:51.017606+00:00",
   "pffUpdatedAt": "2026-09-03T03:39:31.345612+00:00",
   "team": "Miami Dolphins",
@@ -232,6 +232,18 @@
       "pffTied": false
     },
     {
+      "position": "RT",
+      "player": "Alan Herron",
+      "jersey": "70",
+      "code": "P/NO",
+      "isAcquired": true,
+      "isReserve": false,
+      "reserveStatus": null,
+      "pffGrade": null,
+      "madden27Rating": null,
+      "madden27Dev": null
+    },
+    {
       "position": "TE",
       "player": "Greg Dulcich",
       "jersey": "85",
@@ -385,7 +397,11 @@
       "reserveStatus": null,
       "pffGrade": null,
       "madden27Rating": null,
-      "madden27Dev": null
+      "madden27Dev": null,
+      "pffPositionRank": null,
+      "pffPositionTotal": null,
+      "pffPositionLabel": null,
+      "pffTied": null
     },
     {
       "position": "FB",
@@ -590,22 +606,6 @@
       "pffGrade": null,
       "madden27Rating": 63,
       "madden27Dev": "Normal",
-      "pffPositionRank": null,
-      "pffPositionTotal": null,
-      "pffPositionLabel": null,
-      "pffTied": null
-    },
-    {
-      "position": "MLB",
-      "player": "Liam Anderson",
-      "jersey": "50",
-      "code": "SF26",
-      "isAcquired": false,
-      "isReserve": false,
-      "reserveStatus": null,
-      "pffGrade": null,
-      "madden27Rating": null,
-      "madden27Dev": null,
       "pffPositionRank": null,
       "pffPositionTotal": null,
       "pffPositionLabel": null,
@@ -909,7 +909,11 @@
       "reserveStatus": null,
       "pffGrade": null,
       "madden27Rating": null,
-      "madden27Dev": null
+      "madden27Dev": null,
+      "pffPositionRank": null,
+      "pffPositionTotal": null,
+      "pffPositionLabel": null,
+      "pffTied": null
     },
     {
       "position": "KR",

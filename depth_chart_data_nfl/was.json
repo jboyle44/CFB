@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-22T19:45:42.679078+00:00",
-  "ourladsUpdatedAt": "2026-12-22T19:45:42.679078+00:00",
+  "generatedAt": "2026-12-25T19:14:45.654247+00:00",
+  "ourladsUpdatedAt": "2026-12-25T19:14:45.654247+00:00",
   "madden27UpdatedAt": "2026-12-02T16:09:51.033307+00:00",
   "pffUpdatedAt": "2026-09-03T03:39:31.345612+00:00",
   "team": "Washington Commanders",
@@ -33,7 +33,11 @@
       "reserveStatus": null,
       "pffGrade": null,
       "madden27Rating": null,
-      "madden27Dev": null
+      "madden27Dev": null,
+      "pffPositionRank": null,
+      "pffPositionTotal": null,
+      "pffPositionLabel": null,
+      "pffTied": null
     },
     {
       "position": "RWR",
@@ -822,14 +826,18 @@
     {
       "position": "PK",
       "player": "Riley Patterson",
-      "jersey": "",
+      "jersey": "47",
       "code": "W/Bal",
       "isAcquired": true,
       "isReserve": false,
       "reserveStatus": null,
       "pffGrade": null,
       "madden27Rating": null,
-      "madden27Dev": null
+      "madden27Dev": null,
+      "pffPositionRank": null,
+      "pffPositionTotal": null,
+      "pffPositionLabel": null,
+      "pffTied": null
     },
     {
       "position": "LS",
@@ -866,14 +874,18 @@
     {
       "position": "KO",
       "player": "Riley Patterson",
-      "jersey": "",
+      "jersey": "47",
       "code": "W/Bal",
       "isAcquired": true,
       "isReserve": false,
       "reserveStatus": null,
       "pffGrade": null,
       "madden27Rating": null,
-      "madden27Dev": null
+      "madden27Dev": null,
+      "pffPositionRank": null,
+      "pffPositionTotal": null,
+      "pffPositionLabel": null,
+      "pffTied": null
     },
     {
       "position": "PR",

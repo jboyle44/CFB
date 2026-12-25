@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-22T19:45:59.971008+00:00",
-  "ourladsUpdatedAt": "2026-12-22T19:45:59.971008+00:00",
+  "generatedAt": "2026-12-25T19:15:01.061634+00:00",
+  "ourladsUpdatedAt": "2026-12-25T19:15:01.061634+00:00",
   "madden27UpdatedAt": "2026-12-02T16:09:51.026645+00:00",
   "pffUpdatedAt": "2026-09-03T03:39:31.345612+00:00",
   "team": "Pittsburgh Steelers",
@@ -409,19 +409,19 @@
     },
     {
       "position": "DE",
-      "player": "Keeanu Benton",
-      "jersey": "95",
-      "code": "23/2",
+      "player": "Cameron Heyward",
+      "jersey": "97",
+      "code": "11/1",
       "isAcquired": false,
       "isReserve": false,
       "reserveStatus": null,
-      "pffGrade": 58.7,
-      "madden27Rating": 77,
-      "madden27Dev": "Normal",
-      "pffPositionRank": 63,
+      "pffGrade": 90.4,
+      "madden27Rating": 94,
+      "madden27Dev": "X-Factor",
+      "pffPositionRank": 1,
       "pffPositionTotal": 146,
       "pffPositionLabel": "DI",
-      "pffTied": true
+      "pffTied": false
     },
     {
       "position": "DE",
@@ -457,6 +457,22 @@
     },
     {
       "position": "NT",
+      "player": "Esezi Otomewo",
+      "jersey": "93",
+      "code": "U/Jax",
+      "isAcquired": true,
+      "isReserve": false,
+      "reserveStatus": null,
+      "pffGrade": null,
+      "madden27Rating": null,
+      "madden27Dev": null,
+      "pffPositionRank": null,
+      "pffPositionTotal": null,
+      "pffPositionLabel": null,
+      "pffTied": null
+    },
+    {
+      "position": "DT",
       "player": "Gabriel Rubio",
       "jersey": "96",
       "code": "26/6",
@@ -473,35 +489,15 @@
     },
     {
       "position": "DT",
-      "player": "Cameron Heyward",
-      "jersey": "97",
-      "code": "11/1",
-      "isAcquired": false,
-      "isReserve": false,
-      "reserveStatus": null,
-      "pffGrade": 90.4,
-      "madden27Rating": 94,
-      "madden27Dev": "X-Factor",
-      "pffPositionRank": 1,
-      "pffPositionTotal": 146,
-      "pffPositionLabel": "DI",
-      "pffTied": false
-    },
-    {
-      "position": "DT",
-      "player": "Esezi Otomewo",
-      "jersey": "93",
-      "code": "U/Jax",
+      "player": "Dean Lowry",
+      "jersey": "78",
+      "code": "P/NYG",
       "isAcquired": true,
       "isReserve": false,
       "reserveStatus": null,
       "pffGrade": null,
       "madden27Rating": null,
-      "madden27Dev": null,
-      "pffPositionRank": null,
-      "pffPositionTotal": null,
-      "pffPositionLabel": null,
-      "pffTied": null
+      "madden27Dev": null
     },
     {
       "position": "LOLB",
@@ -1000,6 +996,22 @@
       "pffTied": null
     },
     {
+      "position": "DT",
+      "player": "Keeanu Benton",
+      "jersey": "95",
+      "code": "",
+      "isAcquired": false,
+      "isReserve": true,
+      "reserveStatus": "IR",
+      "pffGrade": 58.7,
+      "madden27Rating": 77,
+      "madden27Dev": "Normal",
+      "pffPositionRank": 63,
+      "pffPositionTotal": 146,
+      "pffPositionLabel": "DI",
+      "pffTied": true
+    },
+    {
       "position": "RB",
       "player": "Travis Homer",
       "jersey": "21",
@@ -1045,22 +1057,6 @@
       "pffPositionRank": null,
       "pffPositionTotal": null,
       "pffPositionLabel": "WR",
-      "pffTied": false
-    },
-    {
-      "position": "OG",
-      "player": "Mason McCormick",
-      "jersey": "66",
-      "code": "",
-      "isAcquired": false,
-      "isReserve": true,
-      "reserveStatus": "IR",
-      "pffGrade": 71.0,
-      "madden27Rating": 81,
-      "madden27Dev": "Normal",
-      "pffPositionRank": 22,
-      "pffPositionTotal": 87,
-      "pffPositionLabel": "G",
       "pffTied": false
     },
     {
@@ -1174,6 +1170,22 @@
       "pffPositionTotal": null,
       "pffPositionLabel": null,
       "pffTied": null
+    },
+    {
+      "position": "OG",
+      "player": "Mason McCormick",
+      "jersey": "66",
+      "code": "",
+      "isAcquired": false,
+      "isReserve": true,
+      "reserveStatus": "DFR",
+      "pffGrade": 71.0,
+      "madden27Rating": 81,
+      "madden27Dev": "Normal",
+      "pffPositionRank": 22,
+      "pffPositionTotal": 87,
+      "pffPositionLabel": "G",
+      "pffTied": false
     }
   ]
 }

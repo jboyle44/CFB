@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-22T19:46:06.293511+00:00",
-  "ourladsUpdatedAt": "2026-12-22T19:46:06.293511+00:00",
+  "generatedAt": "2026-12-25T19:15:06.852477+00:00",
+  "ourladsUpdatedAt": "2026-12-25T19:15:06.852477+00:00",
   "madden27UpdatedAt": "2026-12-02T16:09:51.006704+00:00",
   "pffUpdatedAt": "2026-09-03T03:39:31.345612+00:00",
   "team": "Green Bay Packers",
@@ -393,22 +393,6 @@
     },
     {
       "position": "RB",
-      "player": "Kaleb Johnson",
-      "jersey": "26",
-      "code": "T/Pit",
-      "isAcquired": true,
-      "isReserve": false,
-      "reserveStatus": null,
-      "pffGrade": 40.2,
-      "madden27Rating": 74,
-      "madden27Dev": "Star",
-      "pffPositionRank": null,
-      "pffPositionTotal": null,
-      "pffPositionLabel": "HB",
-      "pffTied": false
-    },
-    {
-      "position": "RB",
       "player": "MarShawn Lloyd",
       "jersey": "32",
       "code": "24/3",
@@ -422,6 +406,22 @@
       "pffPositionTotal": null,
       "pffPositionLabel": null,
       "pffTied": null
+    },
+    {
+      "position": "RB",
+      "player": "Kaleb Johnson",
+      "jersey": "26",
+      "code": "T/Pit",
+      "isAcquired": true,
+      "isReserve": false,
+      "reserveStatus": null,
+      "pffGrade": 40.2,
+      "madden27Rating": 74,
+      "madden27Dev": "Star",
+      "pffPositionRank": null,
+      "pffPositionTotal": null,
+      "pffPositionLabel": "HB",
+      "pffTied": false
     },
     {
       "position": "LDE",
@@ -457,19 +457,15 @@
     },
     {
       "position": "NT",
-      "player": "Jonathan Ford",
-      "jersey": "96",
-      "code": "W/Chi",
-      "isAcquired": true,
+      "player": "Mazi Smith",
+      "jersey": "63",
+      "code": "SF26",
+      "isAcquired": false,
       "isReserve": false,
       "reserveStatus": null,
-      "pffGrade": 39.6,
-      "madden27Rating": 63,
-      "madden27Dev": "Normal",
-      "pffPositionRank": null,
-      "pffPositionTotal": null,
-      "pffPositionLabel": "DI",
-      "pffTied": false
+      "pffGrade": null,
+      "madden27Rating": null,
+      "madden27Dev": null
     },
     {
       "position": "RDE",
@@ -486,6 +482,22 @@
       "pffPositionTotal": 146,
       "pffPositionLabel": "DI",
       "pffTied": true
+    },
+    {
+      "position": "RDE",
+      "player": "Warren Brinson",
+      "jersey": "91",
+      "code": "25/6",
+      "isAcquired": false,
+      "isReserve": false,
+      "reserveStatus": null,
+      "pffGrade": 42.8,
+      "madden27Rating": 66,
+      "madden27Dev": "Normal",
+      "pffPositionRank": 130,
+      "pffPositionTotal": 146,
+      "pffPositionLabel": "DI",
+      "pffTied": false
     },
     {
       "position": "LOLB",
@@ -726,6 +738,18 @@
       "pffPositionTotal": 107,
       "pffPositionLabel": "S",
       "pffTied": true
+    },
+    {
+      "position": "FS",
+      "player": "Jason Pinnock",
+      "jersey": "37",
+      "code": "SF26",
+      "isAcquired": false,
+      "isReserve": false,
+      "reserveStatus": null,
+      "pffGrade": null,
+      "madden27Rating": null,
+      "madden27Dev": null
     },
     {
       "position": "RCB",
@@ -1110,22 +1134,6 @@
       "pffPositionTotal": null,
       "pffPositionLabel": null,
       "pffTied": null
-    },
-    {
-      "position": "DE",
-      "player": "Warren Brinson",
-      "jersey": "91",
-      "code": "",
-      "isAcquired": false,
-      "isReserve": true,
-      "reserveStatus": "DFR",
-      "pffGrade": 42.8,
-      "madden27Rating": 66,
-      "madden27Dev": "Normal",
-      "pffPositionRank": 130,
-      "pffPositionTotal": 146,
-      "pffPositionLabel": "DI",
-      "pffTied": false
     }
   ]
 }

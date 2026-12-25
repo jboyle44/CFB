@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-22T19:46:33.987609+00:00",
-  "ourladsUpdatedAt": "2026-12-22T19:46:33.987609+00:00",
+  "generatedAt": "2026-12-25T19:15:31.704499+00:00",
+  "ourladsUpdatedAt": "2026-12-25T19:15:31.704499+00:00",
   "madden27UpdatedAt": "2026-12-02T16:09:51.030701+00:00",
   "pffUpdatedAt": "2026-09-03T03:39:31.345612+00:00",
   "team": "Tampa Bay Buccaneers",
@@ -56,22 +56,6 @@
       "pffTied": false
     },
     {
-      "position": "RWR",
-      "player": "Kameron Johnson",
-      "jersey": "19",
-      "code": "CF24",
-      "isAcquired": false,
-      "isReserve": false,
-      "reserveStatus": null,
-      "pffGrade": null,
-      "madden27Rating": 64,
-      "madden27Dev": "Normal",
-      "pffPositionRank": null,
-      "pffPositionTotal": null,
-      "pffPositionLabel": null,
-      "pffTied": null
-    },
-    {
       "position": "SWR",
       "player": "Chris Godwin Jr.",
       "jersey": "14",
@@ -105,19 +89,19 @@
     },
     {
       "position": "LT",
-      "player": "Tristan Wirfs",
-      "jersey": "78",
-      "code": "20/1",
+      "player": "Benjamin Chukwuma",
+      "jersey": "70",
+      "code": "CF25",
       "isAcquired": false,
       "isReserve": false,
       "reserveStatus": null,
-      "pffGrade": 92.7,
-      "madden27Rating": 94,
-      "madden27Dev": "Superstar",
-      "pffPositionRank": 2,
-      "pffPositionTotal": 95,
-      "pffPositionLabel": "T",
-      "pffTied": false
+      "pffGrade": null,
+      "madden27Rating": 60,
+      "madden27Dev": "Normal",
+      "pffPositionRank": null,
+      "pffPositionTotal": null,
+      "pffPositionLabel": null,
+      "pffTied": null
     },
     {
       "position": "LT",
@@ -216,6 +200,18 @@
       "pffTied": false
     },
     {
+      "position": "RG",
+      "player": "Trevor Keegan",
+      "jersey": "64",
+      "code": "W/Min",
+      "isAcquired": true,
+      "isReserve": false,
+      "reserveStatus": null,
+      "pffGrade": null,
+      "madden27Rating": null,
+      "madden27Dev": null
+    },
+    {
       "position": "RT",
       "player": "Luke Goedeke",
       "jersey": "67",
@@ -230,22 +226,6 @@
       "pffPositionTotal": 95,
       "pffPositionLabel": "T",
       "pffTied": false
-    },
-    {
-      "position": "RT",
-      "player": "Benjamin Chukwuma",
-      "jersey": "70",
-      "code": "CF25",
-      "isAcquired": false,
-      "isReserve": false,
-      "reserveStatus": null,
-      "pffGrade": null,
-      "madden27Rating": 60,
-      "madden27Dev": "Normal",
-      "pffPositionRank": null,
-      "pffPositionTotal": null,
-      "pffPositionLabel": null,
-      "pffTied": null
     },
     {
       "position": "TE",
@@ -408,6 +388,18 @@
       "pffTied": null
     },
     {
+      "position": "RB",
+      "player": "Craig Reynolds",
+      "jersey": "30",
+      "code": "SF26",
+      "isAcquired": false,
+      "isReserve": false,
+      "reserveStatus": null,
+      "pffGrade": null,
+      "madden27Rating": null,
+      "madden27Dev": null
+    },
+    {
       "position": "LDE",
       "player": "Calijah Kancey",
       "jersey": "94",
@@ -435,22 +427,6 @@
       "madden27Rating": 69,
       "madden27Dev": "Normal",
       "pffPositionRank": 97,
-      "pffPositionTotal": 146,
-      "pffPositionLabel": "DI",
-      "pffTied": false
-    },
-    {
-      "position": "NT",
-      "player": "Vita Vea",
-      "jersey": "50",
-      "code": "18/1",
-      "isAcquired": false,
-      "isReserve": false,
-      "reserveStatus": null,
-      "pffGrade": 71.8,
-      "madden27Rating": 92,
-      "madden27Dev": "X-Factor",
-      "pffPositionRank": 27,
       "pffPositionTotal": 146,
       "pffPositionLabel": "DI",
       "pffTied": false
@@ -534,6 +510,18 @@
       "pffPositionTotal": 129,
       "pffPositionLabel": "ED",
       "pffTied": false
+    },
+    {
+      "position": "LOLB",
+      "player": "Jack Pyburn",
+      "jersey": "58",
+      "code": "P/KC",
+      "isAcquired": true,
+      "isReserve": false,
+      "reserveStatus": null,
+      "pffGrade": null,
+      "madden27Rating": null,
+      "madden27Dev": null
     },
     {
       "position": "WLB",
@@ -904,16 +892,16 @@
       "pffTied": null
     },
     {
-      "position": "PR",
-      "player": "Kameron Johnson",
-      "jersey": "19",
-      "code": "CF24",
+      "position": "KR",
+      "player": "Josh Williams",
+      "jersey": "18",
+      "code": "CF25",
       "isAcquired": false,
       "isReserve": false,
       "reserveStatus": null,
       "pffGrade": null,
-      "madden27Rating": 64,
-      "madden27Dev": "Normal",
+      "madden27Rating": null,
+      "madden27Dev": null,
       "pffPositionRank": null,
       "pffPositionTotal": null,
       "pffPositionLabel": null,
@@ -921,14 +909,14 @@
     },
     {
       "position": "KR",
-      "player": "Kameron Johnson",
-      "jersey": "19",
-      "code": "CF24",
+      "player": "Sean Tucker",
+      "jersey": "44",
+      "code": "CF23",
       "isAcquired": false,
       "isReserve": false,
       "reserveStatus": null,
       "pffGrade": null,
-      "madden27Rating": 64,
+      "madden27Rating": 71,
       "madden27Dev": "Normal",
       "pffPositionRank": null,
       "pffPositionTotal": null,
@@ -966,6 +954,54 @@
       "pffPositionTotal": 122,
       "pffPositionLabel": "CB",
       "pffTied": false
+    },
+    {
+      "position": "DT",
+      "player": "Vita Vea",
+      "jersey": "50",
+      "code": "",
+      "isAcquired": false,
+      "isReserve": true,
+      "reserveStatus": "IR",
+      "pffGrade": 71.8,
+      "madden27Rating": 92,
+      "madden27Dev": "X-Factor",
+      "pffPositionRank": 27,
+      "pffPositionTotal": 146,
+      "pffPositionLabel": "DI",
+      "pffTied": false
+    },
+    {
+      "position": "OT",
+      "player": "Tristan Wirfs",
+      "jersey": "78",
+      "code": "",
+      "isAcquired": false,
+      "isReserve": true,
+      "reserveStatus": "IR",
+      "pffGrade": 92.7,
+      "madden27Rating": 94,
+      "madden27Dev": "Superstar",
+      "pffPositionRank": 2,
+      "pffPositionTotal": 95,
+      "pffPositionLabel": "T",
+      "pffTied": false
+    },
+    {
+      "position": "WR",
+      "player": "Kameron Johnson",
+      "jersey": "19",
+      "code": "",
+      "isAcquired": false,
+      "isReserve": true,
+      "reserveStatus": "IR",
+      "pffGrade": null,
+      "madden27Rating": 64,
+      "madden27Dev": "Normal",
+      "pffPositionRank": null,
+      "pffPositionTotal": null,
+      "pffPositionLabel": null,
+      "pffTied": null
     }
   ]
 }

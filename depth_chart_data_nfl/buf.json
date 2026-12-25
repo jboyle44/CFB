@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-22T19:45:44.775763+00:00",
-  "ourladsUpdatedAt": "2026-12-22T19:45:44.775763+00:00",
+  "generatedAt": "2026-12-25T19:14:47.588603+00:00",
+  "ourladsUpdatedAt": "2026-12-25T19:14:47.588603+00:00",
   "madden27UpdatedAt": "2026-12-02T16:09:50.995745+00:00",
   "pffUpdatedAt": "2026-09-03T03:39:31.345612+00:00",
   "team": "Buffalo Bills",
@@ -441,19 +441,15 @@
     },
     {
       "position": "NT",
-      "player": "Greg Gaines",
-      "jersey": "97",
-      "code": "U/TB",
-      "isAcquired": true,
+      "player": "Phidarian Mathis",
+      "jersey": "72",
+      "code": "SF25",
+      "isAcquired": false,
       "isReserve": false,
       "reserveStatus": null,
-      "pffGrade": 48.2,
-      "madden27Rating": 73,
-      "madden27Dev": "Normal",
-      "pffPositionRank": 113,
-      "pffPositionTotal": 146,
-      "pffPositionLabel": "DI",
-      "pffTied": false
+      "pffGrade": null,
+      "madden27Rating": null,
+      "madden27Dev": null
     },
     {
       "position": "DT",
@@ -776,6 +772,18 @@
       "pffTied": null
     },
     {
+      "position": "RCB",
+      "player": "Tre'Davious White",
+      "jersey": "27",
+      "code": "U/Bal",
+      "isAcquired": true,
+      "isReserve": false,
+      "reserveStatus": null,
+      "pffGrade": null,
+      "madden27Rating": null,
+      "madden27Dev": null
+    },
+    {
       "position": "NB",
       "player": "Jordan Hancock",
       "jersey": "37",
@@ -998,6 +1006,22 @@
       "pffPositionTotal": null,
       "pffPositionLabel": null,
       "pffTied": null
+    },
+    {
+      "position": "DT",
+      "player": "Greg Gaines",
+      "jersey": "97",
+      "code": "",
+      "isAcquired": false,
+      "isReserve": true,
+      "reserveStatus": "IR",
+      "pffGrade": 48.2,
+      "madden27Rating": 73,
+      "madden27Dev": "Normal",
+      "pffPositionRank": 113,
+      "pffPositionTotal": 146,
+      "pffPositionLabel": "DI",
+      "pffTied": false
     },
     {
       "position": "CB",
