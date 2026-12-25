@@ -114,9 +114,7 @@ exit_code=0
 Scraping Ourlads depth chart for Washington...
   78 depth chart rows
 Skipping CFBD portal call this run (no new transfers needing portal data).
-Fetching CFBD recruiting data for 2 (school, year) pairs...
-  Washington 2025: 30 players
-  Washington 2026: 27 players
+Skipping CFBD recruiting call this run (no new players needing recruiting data).
 Wrote ../depth_chart_data/washington.json
 exit_code=0
 === wisconsin ===
@@ -130,9 +128,7 @@ exit_code=0
 Scraping Ourlads depth chart for Alabama...
   89 depth chart rows
 Skipping CFBD portal call this run (no new transfers needing portal data).
-Fetching CFBD recruiting data for 2 (school, year) pairs...
-  Alabama 2025: 20 players
-  Alabama 2026: 26 players
+Skipping CFBD recruiting call this run (no new players needing recruiting data).
 Wrote ../depth_chart_data/alabama.json
 exit_code=0
 === arkansas ===
@@ -216,9 +212,7 @@ exit_code=0
 Scraping Ourlads depth chart for Tennessee...
   90 depth chart rows
 Skipping CFBD portal call this run (no new transfers needing portal data).
-Fetching CFBD recruiting data for 2 (school, year) pairs...
-  Tennessee 2025: 25 players
-  Tennessee 2026: 32 players
+Skipping CFBD recruiting call this run (no new players needing recruiting data).
 Wrote ../depth_chart_data/tennessee.json
 exit_code=0
 === texas ===
@@ -379,9 +373,7 @@ exit_code=0
 Scraping Ourlads depth chart for Arizona State...
   107 depth chart rows
 Skipping CFBD portal call this run (no new transfers needing portal data).
-Fetching CFBD recruiting data for 2 (school, year) pairs...
-  Arizona State 2025: 22 players
-  Arizona State 2026: 17 players
+Skipping CFBD recruiting call this run (no new players needing recruiting data).
 Wrote ../depth_chart_data/arizona-state.json
 exit_code=0
 === baylor ===
@@ -395,9 +387,7 @@ exit_code=0
 Scraping Ourlads depth chart for BYU...
   83 depth chart rows
 Skipping CFBD portal call this run (no new transfers needing portal data).
-Fetching CFBD recruiting data for 2 (school, year) pairs...
-  BYU 2025: 24 players
-  BYU 2026: 21 players
+Skipping CFBD recruiting call this run (no new players needing recruiting data).
 Wrote ../depth_chart_data/byu.json
 exit_code=0
 === ucf ===
@@ -467,9 +457,7 @@ exit_code=0
 Scraping Ourlads depth chart for Texas Tech...
   85 depth chart rows
 Skipping CFBD portal call this run (no new transfers needing portal data).
-Fetching CFBD recruiting data for 2 (school, year) pairs...
-  Texas Tech 2025: 18 players
-  Texas Tech 2026: 22 players
+Skipping CFBD recruiting call this run (no new players needing recruiting data).
 Wrote ../depth_chart_data/texas-tech.json
 exit_code=0
 === utah ===
