@@ -1,6 +1,679 @@
 {
- "generated": "2026-12-25T18:57:53.252443Z",
- "games": [],
+ "generated": "2026-12-26T12:38:26.930591Z",
+ "games": [
+  {
+   "gameId": 373275,
+   "date": "2026-12-28T22:00:00.000Z",
+   "home": "Old Dominion",
+   "away": "Charleston Southern",
+   "neutral": false,
+   "venue": "Chartway Arena",
+   "spread_home": null,
+   "book": null,
+   "proj_spread_home": -8.5,
+   "pick": "Old Dominion",
+   "pick_line": "Old Dominion -8.5",
+   "edge": 0.53,
+   "tier": "lean",
+   "stake": 0,
+   "tempo_flag": false,
+   "line_status": "projected",
+   "model": "established",
+   "games_played": [
+    12,
+    12
+   ],
+   "reasons": [
+    {
+     "text": "Charleston Southern plays faster",
+     "pts": 0.46
+    },
+    {
+     "text": "Charleston Southern gives up more paint points",
+     "pts": 0.43
+    },
+    {
+     "text": "Charleston Southern gives up more offensive boards",
+     "pts": 0.39
+    }
+   ],
+   "traits": [
+    {
+     "key": "pace",
+     "label": "Tempo (possessions per game)",
+     "group": "Tempo",
+     "kind": "num",
+     "away": 72.0,
+     "home": 63.5,
+     "pts": 0.46
+    },
+    {
+     "key": "o_3par",
+     "label": "3-point attempt rate",
+     "group": "Offense",
+     "kind": "pct",
+     "away": 51.9,
+     "home": 44.7,
+     "pts": -0.34
+    },
+    {
+     "key": "o_ftr",
+     "label": "Free-throw rate (FTA/FGA)",
+     "group": "Offense",
+     "kind": "pct",
+     "away": 34.9,
+     "home": 31.4,
+     "pts": -0.05
+    },
+    {
+     "key": "o_tov",
+     "label": "Turnover rate",
+     "group": "Offense",
+     "kind": "pct",
+     "away": 22.6,
+     "home": 19.7,
+     "pts": 0.18
+    },
+    {
+     "key": "o_orb",
+     "label": "Offensive rebound %",
+     "group": "Offense",
+     "kind": "pct",
+     "away": 33.3,
+     "home": 33.6,
+     "pts": -0.0
+    },
+    {
+     "key": "o_paint",
+     "label": "Paint share of points",
+     "group": "Offense",
+     "kind": "pct",
+     "away": 38.3,
+     "home": 41.7,
+     "pts": 0.17
+    },
+    {
+     "key": "o_fb",
+     "label": "Transition share of points",
+     "group": "Offense",
+     "kind": "pct",
+     "away": 8.6,
+     "home": 9.4,
+     "pts": 0.03
+    },
+    {
+     "key": "o_ast",
+     "label": "Assist rate (assisted FGM)",
+     "group": "Offense",
+     "kind": "pct",
+     "away": 62.4,
+     "home": 51.8,
+     "pts": -0.38
+    },
+    {
+     "key": "o_efg",
+     "label": "eFG% (shooting results)",
+     "group": "Offense",
+     "kind": "pct",
+     "away": 51.9,
+     "home": 55.0,
+     "pts": -0.19
+    },
+    {
+     "key": "d_3par",
+     "label": "Opp. 3-point attempt rate allowed",
+     "group": "Defense",
+     "kind": "pct",
+     "away": 31.4,
+     "home": 43.0,
+     "pts": -0.4
+    },
+    {
+     "key": "d_ftr",
+     "label": "Opp. free-throw rate allowed",
+     "group": "Defense",
+     "kind": "pct",
+     "away": 30.7,
+     "home": 45.1,
+     "pts": -0.12
+    },
+    {
+     "key": "d_tov",
+     "label": "Turnovers forced (per poss.)",
+     "group": "Defense",
+     "kind": "pct",
+     "away": 12.1,
+     "home": 17.2,
+     "pts": 0.28
+    },
+    {
+     "key": "d_orb",
+     "label": "Opp. offensive rebound % allowed",
+     "group": "Defense",
+     "kind": "pct",
+     "away": 35.6,
+     "home": 27.3,
+     "pts": 0.39
+    },
+    {
+     "key": "d_paint",
+     "label": "Opp. paint share allowed",
+     "group": "Defense",
+     "kind": "pct",
+     "away": 46.6,
+     "home": 40.4,
+     "pts": 0.43
+    },
+    {
+     "key": "d_fb",
+     "label": "Opp. transition share allowed",
+     "group": "Defense",
+     "kind": "pct",
+     "away": 17.8,
+     "home": 14.0,
+     "pts": 0.24
+    },
+    {
+     "key": "d_ast",
+     "label": "Opp. assist rate allowed",
+     "group": "Defense",
+     "kind": "pct",
+     "away": 44.6,
+     "home": 49.9,
+     "pts": -0.21
+    },
+    {
+     "key": "d_efg",
+     "label": "Opp. eFG% allowed (shooting results)",
+     "group": "Defense",
+     "kind": "pct",
+     "away": 47.0,
+     "home": 48.1,
+     "pts": 0.12
+    },
+    {
+     "key": "d_blk",
+     "label": "Block rate (per opp. 2PA)",
+     "group": "Defense",
+     "kind": "pct",
+     "away": 9.2,
+     "home": 10.3,
+     "pts": 0.06
+    },
+    {
+     "key": "d_stl",
+     "label": "Steal rate (per poss.)",
+     "group": "Defense",
+     "kind": "pct",
+     "away": 6.4,
+     "home": 9.1,
+     "pts": 0.06
+    }
+   ],
+   "terms": [
+    {
+     "label": "Underdog / favorite adjustment",
+     "pts": -0.14
+    },
+    {
+     "label": "Neutral-site adjustment",
+     "pts": -0.03
+    },
+    {
+     "label": "Baseline (home/away)",
+     "pts": -0.04
+    }
+   ]
+  },
+  {
+   "gameId": 376180,
+   "date": "2026-12-29T00:00:00.000Z",
+   "home": "Ole Miss",
+   "away": "Jackson State",
+   "neutral": false,
+   "venue": "The Sandy and John Black Pavilion at Ole Miss",
+   "spread_home": null,
+   "book": null,
+   "proj_spread_home": -35.5,
+   "pick": "Ole Miss",
+   "pick_line": "Ole Miss -35.5",
+   "edge": 1.26,
+   "tier": "play",
+   "stake": 1,
+   "tempo_flag": false,
+   "line_status": "projected",
+   "model": "established",
+   "games_played": [
+    13,
+    13
+   ],
+   "reasons": [
+    {
+     "text": "Jackson State gives up more transition",
+     "pts": 0.68
+    },
+    {
+     "text": "Jackson State gives up more offensive boards",
+     "pts": 0.57
+    },
+    {
+     "text": "Ole Miss crashes the offensive glass harder",
+     "pts": 0.54
+    }
+   ],
+   "traits": [
+    {
+     "key": "pace",
+     "label": "Tempo (possessions per game)",
+     "group": "Tempo",
+     "kind": "num",
+     "away": 71.4,
+     "home": 69.1,
+     "pts": 0.12
+    },
+    {
+     "key": "o_3par",
+     "label": "3-point attempt rate",
+     "group": "Offense",
+     "kind": "pct",
+     "away": 39.3,
+     "home": 30.3,
+     "pts": -0.42
+    },
+    {
+     "key": "o_ftr",
+     "label": "Free-throw rate (FTA/FGA)",
+     "group": "Offense",
+     "kind": "pct",
+     "away": 28.0,
+     "home": 30.7,
+     "pts": 0.03
+    },
+    {
+     "key": "o_tov",
+     "label": "Turnover rate",
+     "group": "Offense",
+     "kind": "pct",
+     "away": 21.5,
+     "home": 13.8,
+     "pts": 0.49
+    },
+    {
+     "key": "o_orb",
+     "label": "Offensive rebound %",
+     "group": "Offense",
+     "kind": "pct",
+     "away": 24.4,
+     "home": 34.0,
+     "pts": 0.54
+    },
+    {
+     "key": "o_paint",
+     "label": "Paint share of points",
+     "group": "Offense",
+     "kind": "pct",
+     "away": 43.0,
+     "home": 49.4,
+     "pts": 0.31
+    },
+    {
+     "key": "o_fb",
+     "label": "Transition share of points",
+     "group": "Offense",
+     "kind": "pct",
+     "away": 18.2,
+     "home": 23.3,
+     "pts": 0.19
+    },
+    {
+     "key": "o_ast",
+     "label": "Assist rate (assisted FGM)",
+     "group": "Offense",
+     "kind": "pct",
+     "away": 46.2,
+     "home": 60.0,
+     "pts": 0.48
+    },
+    {
+     "key": "o_efg",
+     "label": "eFG% (shooting results)",
+     "group": "Offense",
+     "kind": "pct",
+     "away": 42.7,
+     "home": 56.2,
+     "pts": -0.94
+    },
+    {
+     "key": "d_3par",
+     "label": "Opp. 3-point attempt rate allowed",
+     "group": "Defense",
+     "kind": "pct",
+     "away": 42.1,
+     "home": 45.7,
+     "pts": -0.12
+    },
+    {
+     "key": "d_ftr",
+     "label": "Opp. free-throw rate allowed",
+     "group": "Defense",
+     "kind": "pct",
+     "away": 59.7,
+     "home": 40.0,
+     "pts": 0.15
+    },
+    {
+     "key": "d_tov",
+     "label": "Turnovers forced (per poss.)",
+     "group": "Defense",
+     "kind": "pct",
+     "away": 21.9,
+     "home": 26.8,
+     "pts": 0.27
+    },
+    {
+     "key": "d_orb",
+     "label": "Opp. offensive rebound % allowed",
+     "group": "Defense",
+     "kind": "pct",
+     "away": 41.1,
+     "home": 29.2,
+     "pts": 0.57
+    },
+    {
+     "key": "d_paint",
+     "label": "Opp. paint share allowed",
+     "group": "Defense",
+     "kind": "pct",
+     "away": 42.4,
+     "home": 35.8,
+     "pts": 0.46
+    },
+    {
+     "key": "d_fb",
+     "label": "Opp. transition share allowed",
+     "group": "Defense",
+     "kind": "pct",
+     "away": 19.6,
+     "home": 9.3,
+     "pts": 0.68
+    },
+    {
+     "key": "d_ast",
+     "label": "Opp. assist rate allowed",
+     "group": "Defense",
+     "kind": "pct",
+     "away": 63.8,
+     "home": 51.7,
+     "pts": 0.45
+    },
+    {
+     "key": "d_efg",
+     "label": "Opp. eFG% allowed (shooting results)",
+     "group": "Defense",
+     "kind": "pct",
+     "away": 58.4,
+     "home": 46.4,
+     "pts": -0.95
+    },
+    {
+     "key": "d_blk",
+     "label": "Block rate (per opp. 2PA)",
+     "group": "Defense",
+     "kind": "pct",
+     "away": 13.7,
+     "home": 13.5,
+     "pts": -0.03
+    },
+    {
+     "key": "d_stl",
+     "label": "Steal rate (per poss.)",
+     "group": "Defense",
+     "kind": "pct",
+     "away": 13.8,
+     "home": 17.2,
+     "pts": 0.08
+    }
+   ],
+   "terms": [
+    {
+     "label": "Underdog / favorite adjustment",
+     "pts": -1.03
+    },
+    {
+     "label": "Neutral-site adjustment",
+     "pts": -0.03
+    },
+    {
+     "label": "Baseline (home/away)",
+     "pts": -0.04
+    }
+   ]
+  },
+  {
+   "gameId": 373274,
+   "date": "2026-12-29T00:00:00.000Z",
+   "home": "Kentucky",
+   "away": "Gardner-Webb",
+   "neutral": false,
+   "venue": "Rupp Arena",
+   "spread_home": null,
+   "book": null,
+   "proj_spread_home": -32.0,
+   "pick": "Gardner-Webb",
+   "pick_line": "Gardner-Webb +32.0",
+   "edge": 0.91,
+   "tier": "lean",
+   "stake": 0,
+   "tempo_flag": false,
+   "line_status": "projected",
+   "model": "established",
+   "games_played": [
+    11,
+    13
+   ],
+   "reasons": [
+    {
+     "text": "Gardner-Webb has seen opponents shoot better",
+     "pts": 1.13
+    },
+    {
+     "text": "Kentucky has shot better so far",
+     "pts": 0.72
+    },
+    {
+     "text": "Kentucky allows more 3PA",
+     "pts": 0.34
+    }
+   ],
+   "traits": [
+    {
+     "key": "pace",
+     "label": "Tempo (possessions per game)",
+     "group": "Tempo",
+     "kind": "num",
+     "away": 66.6,
+     "home": 67.8,
+     "pts": 0.06
+    },
+    {
+     "key": "o_3par",
+     "label": "3-point attempt rate",
+     "group": "Offense",
+     "kind": "pct",
+     "away": 42.4,
+     "home": 40.4,
+     "pts": 0.1
+    },
+    {
+     "key": "o_ftr",
+     "label": "Free-throw rate (FTA/FGA)",
+     "group": "Offense",
+     "kind": "pct",
+     "away": 39.5,
+     "home": 26.1,
+     "pts": 0.19
+    },
+    {
+     "key": "o_tov",
+     "label": "Turnover rate",
+     "group": "Offense",
+     "kind": "pct",
+     "away": 22.7,
+     "home": 14.2,
+     "pts": -0.54
+    },
+    {
+     "key": "o_orb",
+     "label": "Offensive rebound %",
+     "group": "Offense",
+     "kind": "pct",
+     "away": 32.7,
+     "home": 31.9,
+     "pts": 0.07
+    },
+    {
+     "key": "o_paint",
+     "label": "Paint share of points",
+     "group": "Offense",
+     "kind": "pct",
+     "away": 36.2,
+     "home": 43.6,
+     "pts": -0.36
+    },
+    {
+     "key": "o_fb",
+     "label": "Transition share of points",
+     "group": "Offense",
+     "kind": "pct",
+     "away": 11.9,
+     "home": 17.0,
+     "pts": -0.19
+    },
+    {
+     "key": "o_ast",
+     "label": "Assist rate (assisted FGM)",
+     "group": "Offense",
+     "kind": "pct",
+     "away": 39.3,
+     "home": 56.5,
+     "pts": -0.6
+    },
+    {
+     "key": "o_efg",
+     "label": "eFG% (shooting results)",
+     "group": "Offense",
+     "kind": "pct",
+     "away": 46.2,
+     "home": 56.4,
+     "pts": 0.72
+    },
+    {
+     "key": "d_3par",
+     "label": "Opp. 3-point attempt rate allowed",
+     "group": "Defense",
+     "kind": "pct",
+     "away": 38.7,
+     "home": 48.8,
+     "pts": 0.34
+    },
+    {
+     "key": "d_ftr",
+     "label": "Opp. free-throw rate allowed",
+     "group": "Defense",
+     "kind": "pct",
+     "away": 49.1,
+     "home": 30.0,
+     "pts": -0.15
+    },
+    {
+     "key": "d_tov",
+     "label": "Turnovers forced (per poss.)",
+     "group": "Defense",
+     "kind": "pct",
+     "away": 17.7,
+     "home": 16.9,
+     "pts": 0.05
+    },
+    {
+     "key": "d_orb",
+     "label": "Opp. offensive rebound % allowed",
+     "group": "Defense",
+     "kind": "pct",
+     "away": 30.8,
+     "home": 33.4,
+     "pts": 0.14
+    },
+    {
+     "key": "d_paint",
+     "label": "Opp. paint share allowed",
+     "group": "Defense",
+     "kind": "pct",
+     "away": 42.3,
+     "home": 36.1,
+     "pts": -0.43
+    },
+    {
+     "key": "d_fb",
+     "label": "Opp. transition share allowed",
+     "group": "Defense",
+     "kind": "pct",
+     "away": 15.6,
+     "home": 11.2,
+     "pts": -0.29
+    },
+    {
+     "key": "d_ast",
+     "label": "Opp. assist rate allowed",
+     "group": "Defense",
+     "kind": "pct",
+     "away": 54.7,
+     "home": 60.5,
+     "pts": 0.23
+    },
+    {
+     "key": "d_efg",
+     "label": "Opp. eFG% allowed (shooting results)",
+     "group": "Defense",
+     "kind": "pct",
+     "away": 60.5,
+     "home": 46.3,
+     "pts": 1.13
+    },
+    {
+     "key": "d_blk",
+     "label": "Block rate (per opp. 2PA)",
+     "group": "Defense",
+     "kind": "pct",
+     "away": 7.9,
+     "home": 16.8,
+     "pts": -0.56
+    },
+    {
+     "key": "d_stl",
+     "label": "Steal rate (per poss.)",
+     "group": "Defense",
+     "kind": "pct",
+     "away": 10.4,
+     "home": 9.8,
+     "pts": 0.02
+    }
+   ],
+   "terms": [
+    {
+     "label": "Underdog / favorite adjustment",
+     "pts": 0.92
+    },
+    {
+     "label": "Neutral-site adjustment",
+     "pts": 0.03
+    },
+    {
+     "label": "Baseline (home/away)",
+     "pts": 0.04
+    }
+   ]
+  }
+ ],
  "weights": [
   {
    "key": "pace",
