@@ -70,7 +70,7 @@ a{color:inherit;text-underline-offset:3px}:focus-visible{outline:2px solid var(-
 </style>
 <section class="view read" id="summary" hidden><div class="g"><nav id="rail" aria-label="Sections"></nav><article id="essay"></article></div></section>
 </main>
-<div class="pill" id="opts"><span>Generations</span><button data-g="4">4</button><button data-g="5">5</button><button data-g="6">6</button><button id="lt" aria-pressed="true">Leads</button></div>
+<div class="pill" id="opts"><span>Generations</span><button data-g="4">4</button><button data-g="5">5</button><button data-g="6">6</button><button data-g="7">7</button><button data-g="8">8</button><button id="lt" aria-pressed="true">Leads</button></div>
 <nav class="pill" id="nav" aria-label="Views"></nav>
 <div class="pill" id="zoom"><button id="zo" aria-label="Zoom out">−</button><button id="zi" aria-label="Zoom in">+</button><button id="zf" aria-label="Fit to screen"><svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M2 6V2h4M10 2h4v4M14 10v4h-4M6 14H2v-4"/></svg></button><button id="fs" aria-label="Fullscreen"><svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="1.5" y="3" width="13" height="10" rx="1"/></svg></button></div>
 <style>
@@ -114,19 +114,20 @@ const pz=(el,o)=>{const s={k:1,x:0,y:0},pts=new Map();let moved=0,anim;
  return{s,to,by:f=>{const W=el.clientWidth/2,H=el.clientHeight/2;let k=Math.min(o.max,Math.max(o.min(),s.k*f));to({k,x:W-(W-s.x)*k/s.k,y:H-(H-s.y)*k/s.k})}}};
 
 /* ---------- tree ---------- */
-let gens=6,sel=null;const tree=$('tree');tree.innerHTML=`<svg><defs><pattern id="hx" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><path d="M0 0V7" stroke="var(--mark)" stroke-width="1.6" opacity=".42"/></pattern></defs><g id="fan"></g></svg>`;
+let gens=8,sel=null;const tree=$('tree');tree.innerHTML=`<svg><defs><pattern id="hx" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><path d="M0 0V7" stroke="var(--mark)" stroke-width="1.6" opacity=".42"/></pattern></defs><g id="fan"></g></svg>`;
 const svg=tree.firstChild,fan=$('fan');let geoT={},Rmax=1,tall=false;
 const slotOf=(g,i)=>{let id='living-1';for(let b=g-1;b>=0&&id;b--)id=P[id]?.[(i>>b)&1?'mother':'father'];return id||null};
 const childOf=(g,i)=>{for(let q=g-1;q>=0;q--){const id=slotOf(q,i>>(g-q));if(id)return{id,up:g-q}}};
 const drawTree=()=>{const W=tree.clientWidth,H=tree.clientHeight;if(!W)return;tall=H>W*1.05;const a0=tall?-90:180,rs=[46];
  for(let g=1;g<gens;g++){let any=false;for(let i=0;i<2**g;i++)if(slotOf(g,i))any=true;rs.push(rs[g-1]+(any?(g===1?88:94):36))}Rmax=rs.at(-1);
- const pt=(r,a)=>[(r*Math.cos(a*Math.PI/180)).toFixed(2),(r*Math.sin(a*Math.PI/180)).toFixed(2)];let o='';geoT={};
+ const pt=(r,a)=>[(r*Math.cos(a*Math.PI/180)).toFixed(2),(r*Math.sin(a*Math.PI/180)).toFixed(2)];let o='',oTop='';geoT={};
  for(let g=gens-1;g>=0;g--){const n=2**g,w=180/n,r1=rs[g],r0=g?rs[g-1]:0;for(let i=0;i<n;i++){const id=slotOf(g,i),p=P[id],A=a0+i*w,B=A+w,big=w>=180?0:0,d=g?`M${pt(r1,A)}A${r1} ${r1} 0 ${big} 1 ${pt(r1,B)}L${pt(r0,B)}A${r0} ${r0} 0 ${big} 0 ${pt(r0,A)}Z`:`M${pt(r1,A)}A${r1} ${r1} 0 0 1 ${pt(r1,B)}Z`,m=(A+B)/2,rm=g?(r0+r1)/2:r1*.45,[x,y]=pt(rm,m);
   if(!p){const c=childOf(g,i);o+=`<g role="button" tabindex="-1" data-e="${g},${i}" aria-label="Unknown ancestor of ${h(P[c.id].name)}"><path class="s" d="${d}" fill="var(--empty)"/>${g<5?`<text x="${x}" y="${+y+4}" font-size="12" opacity=".55">?</text>`:''}</g>`;continue}
   geoT[id]={x:+x,y:+y,r:rs[g]-r0};const k=slotOf(g-1,i>>1),gr=g?P[k].links[i&1?'mother':'father'][0]:'Proven';
+  if(g>=6){const flip=Math.cos(m*Math.PI/180)<0;o+=`<g role="button" tabindex="0" data-p="${h(id)}" aria-label="${h(p.name)}, ${h(p.rel)}, ${gr}"${sel===id?' class="on"':''}><path class="s" d="${d}" fill="${col(p.branch)}"${gr==='Proven'?'':' fill-opacity=".45"'}/>${openLeads(id).length?`<path class="h" d="${d}" fill="url(#hx)"/>`:''}</g>`;oTop+=`<text font-size="11" text-anchor="middle" transform="translate(${x} ${y}) rotate(${(flip?m+180:m).toFixed(1)})" pointer-events="none"><tspan x="0" y="4">${h(p.name)}</tspan></text>`;continue}
   const nm=p.name.split(' '),ln=g===0?[p.name]:g>3?nm:nm.length>1?[nm.slice(0,-1).join(' '),nm.at(-1)]:nm,dt=!p.living&&p.dates&&p.dates.length<17&&(g<4||/\d/.test(p.dates))?p.dates:'',fs=g===0?19:g===1?18:g>3?13:15,T=ln.length*fs*1.08+(dt?12:0);let ty=+y-T/2+fs*.8;
   o+=`<g role="button" tabindex="0" data-p="${h(id)}" aria-label="${h(p.name)}, ${h(p.rel)}, ${gr}"${sel===id?' class="on"':''}><path class="s" d="${d}" fill="${col(p.branch)}"${gr==='Proven'?'':' fill-opacity=".45"'}/>${openLeads(id).length?`<path class="h" d="${d}" fill="url(#hx)"/>`:''}<text font-size="${fs}">${ln.map((t,j)=>`<tspan x="${x}" y="${(ty+j*fs*1.08).toFixed(1)}">${h(t)}</tspan>`).join('')}${dt?`<tspan class="y" x="${x}" y="${(ty+(ln.length-1)*fs*1.08+14).toFixed(1)}">${h(dt)}</tspan>`:''}</text></g>`}}
- fan.innerHTML=o};
+ fan.innerHTML=o+oTop};
 const tz=pz(svg,{max:9,min:()=>fitT().k*.6,draw:s=>fan.setAttribute('transform',`translate(${s.x} ${s.y}) scale(${s.k})`)});
 const fitT=()=>{const W=tree.clientWidth,H=tree.clientHeight,ph=W<=620;if(tall){const top=ph?92:80,bot=ph?128:80,k=Math.min((W-20)/Rmax,(H-top-bot)/(2*Rmax));return{k,x:Math.max(10,(W-Rmax*k)/2),y:top+(H-top-bot)/2}}const top=70,bot=ph?120:74,k=Math.min((W-40)/(2*Rmax),(H-top-bot)/Rmax);return{k,x:W/2,y:top+(H-top-bot)/2+Rmax*k/2}};
 const showIn=id=>{go('tree');const t=geoT[id]||geoT[P[id].father]||geoT['living-1'];sel=id;drawTree();const W=tree.clientWidth,k=Math.max(fitT().k*1.7,1.8),off=W>900?-190:0;tz.to({k,x:W/2+off-t.x*k,y:tree.clientHeight/2-t.y*k})};
@@ -191,7 +192,7 @@ const VS=['tree','artifacts','timeline','places','summary'],hints={tree:'Full co
 $('nav').innerHTML=VS.map(v=>`<button data-w="${v}">${v[0].toUpperCase()+v.slice(1)}</button>`).join('');
 const go=v=>{if(!VS.includes(v))v='tree';if(cur===v)return;cur=v;VS.forEach(x=>$(x).hidden=x!==v);press($('nav'),'w',v);$('hint').textContent=hints[v]||'';const t=v==='tree',m=v==='places';$('opts').hidden=!t;$('zoom').hidden=!(t||m);if(t){drawTree();tz.to(fitT())}if(m&&!mapOk){mapOk=true;const f=fitM();Object.assign(mz.s,f);mz.to(f)}document.querySelector('.top').style.display=t||m?'':'none';if(location.hash.slice(1)!==v)history.replaceState(null,'','#'+v)};
 $('nav').onclick=e=>{const w=e.target.dataset.w;if(w){panel.hidden=true;sel=null;go(w)}};addEventListener('hashchange',()=>go(location.hash.slice(1)));
-$('opts').onclick=e=>{const g=e.target.dataset.g;if(g){gens=+g;press($('opts'),'g',g);drawTree();tz.to(fitT())}};$('lt').onclick=e=>{const on=e.target.getAttribute('aria-pressed')!=='true';e.target.setAttribute('aria-pressed',on);tree.classList.toggle('noleads',!on)};press($('opts'),'g',6);
+$('opts').onclick=e=>{const g=e.target.dataset.g;if(g){gens=+g;press($('opts'),'g',g);drawTree();tz.to(fitT())}};$('lt').onclick=e=>{const on=e.target.getAttribute('aria-pressed')!=='true';e.target.setAttribute('aria-pressed',on);tree.classList.toggle('noleads',!on)};press($('opts'),'g',8);
 $('zi').onclick=()=>(cur==='tree'?tz:mz).by(1.7);$('zo').onclick=()=>(cur==='tree'?tz:mz).by(1/1.7);$('zf').onclick=()=>cur==='tree'?tz.to(fitT()):mz.to(fitM());$('fs').hidden=!document.fullscreenEnabled;$('fs').onclick=()=>(document.fullscreenElement?document.exitFullscreen():document.documentElement.requestFullscreen()).catch(()=>{});
 const act=e=>{const b=e.target.closest('[data-p],[data-s],[data-e],[data-show],[data-l]');if(!b)return;const d=b.dataset;$('sr').hidden=true;if(d.show){const i=d.show;if(innerWidth<900)panel.hidden=true;return showIn(i)}if(d.s)return view(d.s);if(d.p){V.hidden=true;return person(d.p)}if(d.e)return empty(...d.e.split(',').map(Number));if(d.l){go('places');mz.to(fitM([d.l],900));placePanel(d.l)}};
 document.addEventListener('click',act);
