@@ -1,8 +1,10 @@
 === illinois ===
 Scraping Ourlads depth chart for Illinois...
-  91 depth chart rows
+  94 depth chart rows
 Skipping CFBD portal call this run (no new transfers needing portal data).
-Skipping CFBD recruiting call this run (no new players needing recruiting data).
+Fetching CFBD recruiting data for 2 (school, year) pairs...
+  Illinois 2025: 21 players
+  Illinois 2026: 31 players
 Wrote ../depth_chart_data/illinois.json
 exit_code=0
 === indiana ===
@@ -42,9 +44,11 @@ Wrote ../depth_chart_data/michigan-state.json
 exit_code=0
 === minnesota ===
 Scraping Ourlads depth chart for Minnesota...
-  84 depth chart rows
+  90 depth chart rows
 Skipping CFBD portal call this run (no new transfers needing portal data).
-Skipping CFBD recruiting call this run (no new players needing recruiting data).
+Fetching CFBD recruiting data for 2 (school, year) pairs...
+  Minnesota 2025: 22 players
+  Minnesota 2026: 31 players
 Wrote ../depth_chart_data/minnesota.json
 exit_code=0
 === nebraska ===
@@ -259,9 +263,11 @@ Wrote ../depth_chart_data/clemson.json
 exit_code=0
 === duke ===
 Scraping Ourlads depth chart for Duke...
-  84 depth chart rows
+  86 depth chart rows
 Skipping CFBD portal call this run (no new transfers needing portal data).
-Skipping CFBD recruiting call this run (no new players needing recruiting data).
+Fetching CFBD recruiting data for 2 (school, year) pairs...
+  Duke 2025: 28 players
+  Duke 2026: 15 players
 Wrote ../depth_chart_data/duke.json
 exit_code=0
 === florida-state ===
@@ -294,9 +300,11 @@ Wrote ../depth_chart_data/miami-fl.json
 exit_code=0
 === north-carolina ===
 Scraping Ourlads depth chart for North Carolina...
-  78 depth chart rows
+  84 depth chart rows
 Skipping CFBD portal call this run (no new transfers needing portal data).
-Skipping CFBD recruiting call this run (no new players needing recruiting data).
+Fetching CFBD recruiting data for 2 (school, year) pairs...
+  North Carolina 2025: 30 players
+  North Carolina 2026: 40 players
 Wrote ../depth_chart_data/north-carolina.json
 exit_code=0
 === nc-state ===
@@ -308,9 +316,11 @@ Wrote ../depth_chart_data/nc-state.json
 exit_code=0
 === pittsburgh ===
 Scraping Ourlads depth chart for Pittsburgh...
-  92 depth chart rows
+  95 depth chart rows
 Skipping CFBD portal call this run (no new transfers needing portal data).
-Skipping CFBD recruiting call this run (no new players needing recruiting data).
+Fetching CFBD recruiting data for 2 (school, year) pairs...
+  Pittsburgh 2025: 25 players
+  Pittsburgh 2026: 21 players
 Wrote ../depth_chart_data/pittsburgh.json
 exit_code=0
 === smu ===
@@ -336,9 +346,11 @@ Wrote ../depth_chart_data/syracuse.json
 exit_code=0
 === virginia ===
 Scraping Ourlads depth chart for Virginia...
-  94 depth chart rows
+  96 depth chart rows
 Skipping CFBD portal call this run (no new transfers needing portal data).
-Skipping CFBD recruiting call this run (no new players needing recruiting data).
+Fetching CFBD recruiting data for 2 (school, year) pairs...
+  Virginia 2025: 21 players
+  Virginia 2026: 15 players
 Wrote ../depth_chart_data/virginia.json
 exit_code=0
 === virginia-tech ===
@@ -392,7 +404,7 @@ Wrote ../depth_chart_data/byu.json
 exit_code=0
 === ucf ===
 Scraping Ourlads depth chart for UCF...
-  87 depth chart rows
+  86 depth chart rows
 Skipping CFBD portal call this run (no new transfers needing portal data).
 Skipping CFBD recruiting call this run (no new players needing recruiting data).
 Wrote ../depth_chart_data/ucf.json
