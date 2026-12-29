@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-25T19:14:57.246840+00:00",
-  "ourladsUpdatedAt": "2026-12-25T19:14:57.246840+00:00",
+  "generatedAt": "2026-12-29T20:34:11.816862+00:00",
+  "ourladsUpdatedAt": "2026-12-29T20:34:11.816862+00:00",
   "madden27UpdatedAt": "2026-12-02T16:09:50.999788+00:00",
   "pffUpdatedAt": "2026-09-03T03:39:31.345612+00:00",
   "team": "Cincinnati Bengals",
@@ -408,6 +408,18 @@
       "pffTied": null
     },
     {
+      "position": "RB",
+      "player": "Kendall Milton",
+      "jersey": "36",
+      "code": "SF24",
+      "isAcquired": false,
+      "isReserve": false,
+      "reserveStatus": null,
+      "pffGrade": null,
+      "madden27Rating": null,
+      "madden27Dev": null
+    },
+    {
       "position": "LDE",
       "player": "Myles Murphy",
       "jersey": "99",
@@ -438,6 +450,18 @@
       "pffPositionTotal": 129,
       "pffPositionLabel": "ED",
       "pffTied": true
+    },
+    {
+      "position": "LDE",
+      "player": "Isaiah Foskey",
+      "jersey": "51",
+      "code": "SF25",
+      "isAcquired": false,
+      "isReserve": false,
+      "reserveStatus": null,
+      "pffGrade": null,
+      "madden27Rating": null,
+      "madden27Dev": null
     },
     {
       "position": "NT",
@@ -600,6 +624,22 @@
       "pffTied": false
     },
     {
+      "position": "WLB",
+      "player": "Jack Kiser",
+      "jersey": "45",
+      "code": "W/Jax",
+      "isAcquired": true,
+      "isReserve": false,
+      "reserveStatus": null,
+      "pffGrade": null,
+      "madden27Rating": 67,
+      "madden27Dev": "Star",
+      "pffPositionRank": null,
+      "pffPositionTotal": null,
+      "pffPositionLabel": null,
+      "pffTied": null
+    },
+    {
       "position": "MLB",
       "player": "Barrett Carter",
       "jersey": "49",
@@ -617,19 +657,19 @@
     },
     {
       "position": "MLB",
-      "player": "Jack Kiser",
-      "jersey": "45",
-      "code": "W/Jax",
+      "player": "Oren Burks",
+      "jersey": "42",
+      "code": "U/Phi",
       "isAcquired": true,
       "isReserve": false,
       "reserveStatus": null,
-      "pffGrade": null,
-      "madden27Rating": 67,
-      "madden27Dev": "Star",
-      "pffPositionRank": null,
-      "pffPositionTotal": null,
-      "pffPositionLabel": null,
-      "pffTied": null
+      "pffGrade": 30.3,
+      "madden27Rating": 69,
+      "madden27Dev": "Normal",
+      "pffPositionRank": 94,
+      "pffPositionTotal": 94,
+      "pffPositionLabel": "LB",
+      "pffTied": false
     },
     {
       "position": "MLB",
@@ -697,19 +737,15 @@
     },
     {
       "position": "SS",
-      "player": "Kyle Dugger",
-      "jersey": "29",
-      "code": "U/Pit",
-      "isAcquired": true,
+      "player": "Russ Yeast",
+      "jersey": "22",
+      "code": "SF25",
+      "isAcquired": false,
       "isReserve": false,
       "reserveStatus": null,
-      "pffGrade": 53.2,
-      "madden27Rating": 76,
-      "madden27Dev": "Normal",
-      "pffPositionRank": 90,
-      "pffPositionTotal": 107,
-      "pffPositionLabel": "S",
-      "pffTied": false
+      "pffGrade": null,
+      "madden27Rating": null,
+      "madden27Dev": null
     },
     {
       "position": "FS",
@@ -790,22 +826,6 @@
       "pffPositionTotal": 122,
       "pffPositionLabel": "CB",
       "pffTied": true
-    },
-    {
-      "position": "NB",
-      "player": "Jalen Davis",
-      "jersey": "35",
-      "code": "SF20",
-      "isAcquired": false,
-      "isReserve": false,
-      "reserveStatus": null,
-      "pffGrade": 65.5,
-      "madden27Rating": 66,
-      "madden27Dev": "Normal",
-      "pffPositionRank": 47,
-      "pffPositionTotal": 122,
-      "pffPositionLabel": "CB",
-      "pffTied": false
     },
     {
       "position": "PT",
@@ -968,6 +988,22 @@
       "pffTied": null
     },
     {
+      "position": "S",
+      "player": "Kyle Dugger",
+      "jersey": "29",
+      "code": "",
+      "isAcquired": false,
+      "isReserve": true,
+      "reserveStatus": "IR",
+      "pffGrade": 53.2,
+      "madden27Rating": 76,
+      "madden27Dev": "Normal",
+      "pffPositionRank": 90,
+      "pffPositionTotal": 107,
+      "pffPositionLabel": "S",
+      "pffTied": false
+    },
+    {
       "position": "DE",
       "player": "Cashius Howell",
       "jersey": "55",
@@ -1030,22 +1066,6 @@
       "pffPositionTotal": null,
       "pffPositionLabel": null,
       "pffTied": null
-    },
-    {
-      "position": "LB",
-      "player": "Oren Burks",
-      "jersey": "42",
-      "code": "",
-      "isAcquired": false,
-      "isReserve": true,
-      "reserveStatus": "DFR",
-      "pffGrade": 30.3,
-      "madden27Rating": 69,
-      "madden27Dev": "Normal",
-      "pffPositionRank": 94,
-      "pffPositionTotal": 94,
-      "pffPositionLabel": "LB",
-      "pffTied": false
     }
   ]
 }

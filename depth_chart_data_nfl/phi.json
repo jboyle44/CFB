@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-25T19:14:43.692019+00:00",
-  "ourladsUpdatedAt": "2026-12-25T19:14:43.692019+00:00",
+  "generatedAt": "2026-12-29T20:33:58.332852+00:00",
+  "ourladsUpdatedAt": "2026-12-29T20:33:58.332852+00:00",
   "madden27UpdatedAt": "2026-12-02T16:09:51.025347+00:00",
   "pffUpdatedAt": "2026-09-03T03:39:31.345612+00:00",
   "team": "Philadelphia Eagles",
@@ -54,22 +54,6 @@
       "pffPositionTotal": 143,
       "pffPositionLabel": "WR",
       "pffTied": false
-    },
-    {
-      "position": "RWR",
-      "player": "Erik Ezukanma",
-      "jersey": "82",
-      "code": "SF26",
-      "isAcquired": false,
-      "isReserve": false,
-      "reserveStatus": null,
-      "pffGrade": null,
-      "madden27Rating": null,
-      "madden27Dev": null,
-      "pffPositionRank": null,
-      "pffPositionTotal": null,
-      "pffPositionLabel": null,
-      "pffTied": null
     },
     {
       "position": "SWR",
@@ -401,19 +385,11 @@
       "reserveStatus": null,
       "pffGrade": null,
       "madden27Rating": null,
-      "madden27Dev": null
-    },
-    {
-      "position": "RB",
-      "player": "Carson Steele",
-      "jersey": "36",
-      "code": "SF26",
-      "isAcquired": false,
-      "isReserve": false,
-      "reserveStatus": null,
-      "pffGrade": null,
-      "madden27Rating": null,
-      "madden27Dev": null
+      "madden27Dev": null,
+      "pffPositionRank": null,
+      "pffPositionTotal": null,
+      "pffPositionLabel": null,
+      "pffTied": null
     },
     {
       "position": "LDE",
@@ -473,7 +449,11 @@
       "reserveStatus": null,
       "pffGrade": null,
       "madden27Rating": null,
-      "madden27Dev": null
+      "madden27Dev": null,
+      "pffPositionRank": null,
+      "pffPositionTotal": null,
+      "pffPositionLabel": null,
+      "pffTied": null
     },
     {
       "position": "RDE",
@@ -533,7 +513,11 @@
       "reserveStatus": null,
       "pffGrade": null,
       "madden27Rating": null,
-      "madden27Dev": null
+      "madden27Dev": null,
+      "pffPositionRank": null,
+      "pffPositionTotal": null,
+      "pffPositionLabel": null,
+      "pffTied": null
     },
     {
       "position": "WLB",

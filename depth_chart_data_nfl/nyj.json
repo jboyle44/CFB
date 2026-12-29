@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-25T19:14:53.353042+00:00",
-  "ourladsUpdatedAt": "2026-12-25T19:14:53.353042+00:00",
+  "generatedAt": "2026-12-29T20:34:07.949745+00:00",
+  "ourladsUpdatedAt": "2026-12-29T20:34:07.949745+00:00",
   "madden27UpdatedAt": "2026-12-02T16:09:51.024046+00:00",
   "pffUpdatedAt": "2026-09-03T03:39:31.345612+00:00",
   "team": "New York Jets",
@@ -152,22 +152,6 @@
       "pffTied": false
     },
     {
-      "position": "LG",
-      "player": "Jordan Meredith",
-      "jersey": "67",
-      "code": "T/LV",
-      "isAcquired": true,
-      "isReserve": false,
-      "reserveStatus": null,
-      "pffGrade": 57.7,
-      "madden27Rating": 73,
-      "madden27Dev": "Normal",
-      "pffPositionRank": 32,
-      "pffPositionTotal": 41,
-      "pffPositionLabel": "C",
-      "pffTied": false
-    },
-    {
       "position": "C",
       "player": "Josh Myers",
       "jersey": "71",
@@ -198,6 +182,22 @@
       "pffPositionTotal": 87,
       "pffPositionLabel": "G",
       "pffTied": false
+    },
+    {
+      "position": "RG",
+      "player": "Anez Cooper",
+      "jersey": "72",
+      "code": "26/6",
+      "isAcquired": false,
+      "isReserve": false,
+      "reserveStatus": null,
+      "pffGrade": null,
+      "madden27Rating": 68,
+      "madden27Dev": "Normal",
+      "pffPositionRank": null,
+      "pffPositionTotal": null,
+      "pffPositionLabel": null,
+      "pffTied": null
     },
     {
       "position": "RT",
@@ -1065,19 +1065,19 @@
     },
     {
       "position": "OG",
-      "player": "Anez Cooper",
-      "jersey": "72",
+      "player": "Jordan Meredith",
+      "jersey": "67",
       "code": "",
       "isAcquired": false,
       "isReserve": true,
-      "reserveStatus": "DFR",
-      "pffGrade": null,
-      "madden27Rating": 68,
+      "reserveStatus": "IR",
+      "pffGrade": 57.7,
+      "madden27Rating": 73,
       "madden27Dev": "Normal",
-      "pffPositionRank": null,
-      "pffPositionTotal": null,
-      "pffPositionLabel": null,
-      "pffTied": null
+      "pffPositionRank": 32,
+      "pffPositionTotal": 41,
+      "pffPositionLabel": "C",
+      "pffTied": false
     },
     {
       "position": "OLB",

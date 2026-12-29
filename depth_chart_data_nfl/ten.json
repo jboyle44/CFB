@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-25T19:15:16.339610+00:00",
-  "ourladsUpdatedAt": "2026-12-25T19:15:16.339610+00:00",
+  "generatedAt": "2026-12-29T20:34:31.176950+00:00",
+  "ourladsUpdatedAt": "2026-12-29T20:34:31.176950+00:00",
   "madden27UpdatedAt": "2026-12-02T16:09:51.031938+00:00",
   "pffUpdatedAt": "2026-09-03T03:39:31.345612+00:00",
   "team": "Tennessee Titans",
@@ -24,22 +24,6 @@
       "pffTied": false
     },
     {
-      "position": "LWR",
-      "player": "Calvin Ridley",
-      "jersey": "0",
-      "code": "U/Jax",
-      "isAcquired": true,
-      "isReserve": false,
-      "reserveStatus": null,
-      "pffGrade": 67.8,
-      "madden27Rating": 78,
-      "madden27Dev": "Normal",
-      "pffPositionRank": 59,
-      "pffPositionTotal": 143,
-      "pffPositionLabel": "WR",
-      "pffTied": false
-    },
-    {
       "position": "RWR",
       "player": "Carnell Tate",
       "jersey": "14",
@@ -54,6 +38,22 @@
       "pffPositionTotal": null,
       "pffPositionLabel": null,
       "pffTied": null
+    },
+    {
+      "position": "RWR",
+      "player": "Calvin Ridley",
+      "jersey": "0",
+      "code": "U/Jax",
+      "isAcquired": true,
+      "isReserve": false,
+      "reserveStatus": null,
+      "pffGrade": 67.8,
+      "madden27Rating": 78,
+      "madden27Dev": "Normal",
+      "pffPositionRank": 59,
+      "pffPositionTotal": 143,
+      "pffPositionLabel": "WR",
+      "pffTied": false
     },
     {
       "position": "SWR",

@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-25T19:15:12.574672+00:00",
-  "ourladsUpdatedAt": "2026-12-25T19:15:12.574672+00:00",
+  "generatedAt": "2026-12-29T20:34:27.337895+00:00",
+  "ourladsUpdatedAt": "2026-12-29T20:34:27.337895+00:00",
   "madden27UpdatedAt": "2026-12-02T16:09:51.009546+00:00",
   "pffUpdatedAt": "2026-09-03T03:39:31.345612+00:00",
   "team": "Indianapolis Colts",
@@ -497,7 +497,11 @@
       "reserveStatus": null,
       "pffGrade": null,
       "madden27Rating": null,
-      "madden27Dev": null
+      "madden27Dev": null,
+      "pffPositionRank": null,
+      "pffPositionTotal": null,
+      "pffPositionLabel": null,
+      "pffTied": null
     },
     {
       "position": "RDT",
@@ -525,7 +529,11 @@
       "reserveStatus": null,
       "pffGrade": null,
       "madden27Rating": null,
-      "madden27Dev": null
+      "madden27Dev": null,
+      "pffPositionRank": null,
+      "pffPositionTotal": null,
+      "pffPositionLabel": null,
+      "pffTied": null
     },
     {
       "position": "RDE",
@@ -577,22 +585,6 @@
     },
     {
       "position": "WLB",
-      "player": "West Weeks",
-      "jersey": "47",
-      "code": "CF26",
-      "isAcquired": false,
-      "isReserve": false,
-      "reserveStatus": null,
-      "pffGrade": null,
-      "madden27Rating": 62,
-      "madden27Dev": "Normal",
-      "pffPositionRank": null,
-      "pffPositionTotal": null,
-      "pffPositionLabel": null,
-      "pffTied": null
-    },
-    {
-      "position": "MLB",
       "player": "Austin Ajiake",
       "jersey": "58",
       "code": "SF23",
@@ -608,9 +600,41 @@
       "pffTied": false
     },
     {
-      "position": "MLB",
+      "position": "WLB",
       "player": "Tahj Chambers",
       "jersey": "44",
+      "code": "CF26",
+      "isAcquired": false,
+      "isReserve": false,
+      "reserveStatus": null,
+      "pffGrade": null,
+      "madden27Rating": 62,
+      "madden27Dev": "Normal",
+      "pffPositionRank": null,
+      "pffPositionTotal": null,
+      "pffPositionLabel": null,
+      "pffTied": null
+    },
+    {
+      "position": "MLB",
+      "player": "Akeem Davis-Gaither",
+      "jersey": "51",
+      "code": "CC/Arz",
+      "isAcquired": true,
+      "isReserve": false,
+      "reserveStatus": null,
+      "pffGrade": 49.9,
+      "madden27Rating": 75,
+      "madden27Dev": "Normal",
+      "pffPositionRank": 77,
+      "pffPositionTotal": 94,
+      "pffPositionLabel": "LB",
+      "pffTied": false
+    },
+    {
+      "position": "MLB",
+      "player": "West Weeks",
+      "jersey": "47",
       "code": "CF26",
       "isAcquired": false,
       "isReserve": false,
@@ -1134,22 +1158,6 @@
       "pffPositionTotal": null,
       "pffPositionLabel": null,
       "pffTied": null
-    },
-    {
-      "position": "LB",
-      "player": "Akeem Davis-Gaither",
-      "jersey": "51",
-      "code": "",
-      "isAcquired": false,
-      "isReserve": true,
-      "reserveStatus": "DFR",
-      "pffGrade": 49.9,
-      "madden27Rating": 75,
-      "madden27Dev": "Normal",
-      "pffPositionRank": 77,
-      "pffPositionTotal": 94,
-      "pffPositionLabel": "LB",
-      "pffTied": false
     }
   ]
 }

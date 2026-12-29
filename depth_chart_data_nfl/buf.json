@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-25T19:14:47.588603+00:00",
-  "ourladsUpdatedAt": "2026-12-25T19:14:47.588603+00:00",
+  "generatedAt": "2026-12-29T20:34:02.180249+00:00",
+  "ourladsUpdatedAt": "2026-12-29T20:34:02.180249+00:00",
   "madden27UpdatedAt": "2026-12-02T16:09:50.995745+00:00",
   "pffUpdatedAt": "2026-09-03T03:39:31.345612+00:00",
   "team": "Buffalo Bills",
@@ -312,6 +312,18 @@
       "pffTied": false
     },
     {
+      "position": "TE",
+      "player": "Zach Davidson",
+      "jersey": "",
+      "code": "SF26",
+      "isAcquired": false,
+      "isReserve": false,
+      "reserveStatus": null,
+      "pffGrade": null,
+      "madden27Rating": null,
+      "madden27Dev": null
+    },
+    {
       "position": "QB",
       "player": "Josh Allen",
       "jersey": "17",
@@ -438,18 +450,6 @@
       "pffPositionTotal": 146,
       "pffPositionLabel": "DI",
       "pffTied": false
-    },
-    {
-      "position": "NT",
-      "player": "Phidarian Mathis",
-      "jersey": "72",
-      "code": "SF25",
-      "isAcquired": false,
-      "isReserve": false,
-      "reserveStatus": null,
-      "pffGrade": null,
-      "madden27Rating": null,
-      "madden27Dev": null
     },
     {
       "position": "DT",
@@ -770,18 +770,6 @@
       "pffPositionTotal": null,
       "pffPositionLabel": null,
       "pffTied": null
-    },
-    {
-      "position": "RCB",
-      "player": "Tre'Davious White",
-      "jersey": "27",
-      "code": "U/Bal",
-      "isAcquired": true,
-      "isReserve": false,
-      "reserveStatus": null,
-      "pffGrade": null,
-      "madden27Rating": null,
-      "madden27Dev": null
     },
     {
       "position": "NB",

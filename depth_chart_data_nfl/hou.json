@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-25T19:15:10.666175+00:00",
-  "ourladsUpdatedAt": "2026-12-25T19:15:10.666175+00:00",
+  "generatedAt": "2026-12-29T20:34:25.424113+00:00",
+  "ourladsUpdatedAt": "2026-12-29T20:34:25.424113+00:00",
   "madden27UpdatedAt": "2026-12-02T16:09:51.008159+00:00",
   "pffUpdatedAt": "2026-09-03T03:39:31.345612+00:00",
   "team": "Houston Texans",
@@ -393,18 +393,6 @@
     },
     {
       "position": "RB",
-      "player": "Joshua Pitsenberger",
-      "jersey": "31",
-      "code": "CF26",
-      "isAcquired": false,
-      "isReserve": false,
-      "reserveStatus": null,
-      "pffGrade": null,
-      "madden27Rating": null,
-      "madden27Dev": null
-    },
-    {
-      "position": "RB",
       "player": "Emari Demercado",
       "jersey": "21",
       "code": "W/Dal",
@@ -450,18 +438,6 @@
       "pffPositionTotal": 146,
       "pffPositionLabel": "DI",
       "pffTied": false
-    },
-    {
-      "position": "LDE",
-      "player": "Sabastian Harsh",
-      "jersey": "54",
-      "code": "CF26",
-      "isAcquired": false,
-      "isReserve": false,
-      "reserveStatus": null,
-      "pffGrade": null,
-      "madden27Rating": null,
-      "madden27Dev": null
     },
     {
       "position": "LDT",
@@ -553,7 +529,11 @@
       "reserveStatus": null,
       "pffGrade": null,
       "madden27Rating": null,
-      "madden27Dev": null
+      "madden27Dev": null,
+      "pffPositionRank": null,
+      "pffPositionTotal": null,
+      "pffPositionLabel": null,
+      "pffTied": null
     },
     {
       "position": "RDE",

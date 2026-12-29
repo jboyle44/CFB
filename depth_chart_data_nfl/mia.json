@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-25T19:14:49.508769+00:00",
-  "ourladsUpdatedAt": "2026-12-25T19:14:49.508769+00:00",
+  "generatedAt": "2026-12-29T20:34:04.085431+00:00",
+  "ourladsUpdatedAt": "2026-12-29T20:34:04.085431+00:00",
   "madden27UpdatedAt": "2026-12-02T16:09:51.017606+00:00",
   "pffUpdatedAt": "2026-09-03T03:39:31.345612+00:00",
   "team": "Miami Dolphins",
@@ -137,19 +137,19 @@
     },
     {
       "position": "LG",
-      "player": "Jarrett Kingston",
-      "jersey": "62",
-      "code": "W/Hou",
+      "player": "Christian Haynes",
+      "jersey": "64",
+      "code": "W/Sea",
       "isAcquired": true,
       "isReserve": false,
       "reserveStatus": null,
-      "pffGrade": 56.4,
-      "madden27Rating": 68,
+      "pffGrade": null,
+      "madden27Rating": 71,
       "madden27Dev": "Normal",
       "pffPositionRank": null,
       "pffPositionTotal": null,
-      "pffPositionLabel": "G",
-      "pffTied": false
+      "pffPositionLabel": null,
+      "pffTied": null
     },
     {
       "position": "C",
@@ -201,19 +201,19 @@
     },
     {
       "position": "RG",
-      "player": "Christian Haynes",
-      "jersey": "64",
-      "code": "W/Sea",
+      "player": "Jarrett Kingston",
+      "jersey": "62",
+      "code": "W/Hou",
       "isAcquired": true,
       "isReserve": false,
       "reserveStatus": null,
-      "pffGrade": null,
-      "madden27Rating": 71,
+      "pffGrade": 56.4,
+      "madden27Rating": 68,
       "madden27Dev": "Normal",
       "pffPositionRank": null,
       "pffPositionTotal": null,
-      "pffPositionLabel": null,
-      "pffTied": null
+      "pffPositionLabel": "G",
+      "pffTied": false
     },
     {
       "position": "RT",
@@ -241,7 +241,11 @@
       "reserveStatus": null,
       "pffGrade": null,
       "madden27Rating": null,
-      "madden27Dev": null
+      "madden27Dev": null,
+      "pffPositionRank": null,
+      "pffPositionTotal": null,
+      "pffPositionLabel": null,
+      "pffTied": null
     },
     {
       "position": "TE",
@@ -277,19 +281,15 @@
     },
     {
       "position": "TE",
-      "player": "Justin Joly",
-      "jersey": "80",
-      "code": "W/Den",
-      "isAcquired": true,
+      "player": "Tre Watson",
+      "jersey": "87",
+      "code": "SF26",
+      "isAcquired": false,
       "isReserve": false,
       "reserveStatus": null,
       "pffGrade": null,
-      "madden27Rating": 68,
-      "madden27Dev": "Normal",
-      "pffPositionRank": null,
-      "pffPositionTotal": null,
-      "pffPositionLabel": null,
-      "pffTied": null
+      "madden27Rating": null,
+      "madden27Dev": null
     },
     {
       "position": "QB",
@@ -388,22 +388,6 @@
       "pffTied": null
     },
     {
-      "position": "RB",
-      "player": "Carlos Washington Jr.",
-      "jersey": "26",
-      "code": "SF26",
-      "isAcquired": false,
-      "isReserve": false,
-      "reserveStatus": null,
-      "pffGrade": null,
-      "madden27Rating": null,
-      "madden27Dev": null,
-      "pffPositionRank": null,
-      "pffPositionTotal": null,
-      "pffPositionLabel": null,
-      "pffTied": null
-    },
-    {
       "position": "FB",
       "player": "Dj Herman",
       "jersey": "34",
@@ -482,6 +466,18 @@
       "pffPositionTotal": 146,
       "pffPositionLabel": "DI",
       "pffTied": false
+    },
+    {
+      "position": "LDT",
+      "player": "Junior Tafuna",
+      "jersey": "96",
+      "code": "SF26",
+      "isAcquired": false,
+      "isReserve": false,
+      "reserveStatus": null,
+      "pffGrade": null,
+      "madden27Rating": null,
+      "madden27Dev": null
     },
     {
       "position": "RDT",
@@ -565,19 +561,19 @@
     },
     {
       "position": "WLB",
-      "player": "Willie Gay Jr.",
-      "jersey": "40",
-      "code": "U/NO",
-      "isAcquired": true,
+      "player": "Trey Moore",
+      "jersey": "17",
+      "code": "26/4",
+      "isAcquired": false,
       "isReserve": false,
       "reserveStatus": null,
-      "pffGrade": 66.7,
+      "pffGrade": null,
       "madden27Rating": 72,
       "madden27Dev": "Normal",
       "pffPositionRank": null,
       "pffPositionTotal": null,
-      "pffPositionLabel": "LB",
-      "pffTied": false
+      "pffPositionLabel": null,
+      "pffTied": null
     },
     {
       "position": "MLB",
@@ -594,6 +590,22 @@
       "pffPositionTotal": null,
       "pffPositionLabel": null,
       "pffTied": null
+    },
+    {
+      "position": "MLB",
+      "player": "Willie Gay Jr.",
+      "jersey": "40",
+      "code": "U/NO",
+      "isAcquired": true,
+      "isReserve": false,
+      "reserveStatus": null,
+      "pffGrade": 66.7,
+      "madden27Rating": 72,
+      "madden27Dev": "Normal",
+      "pffPositionRank": null,
+      "pffPositionTotal": null,
+      "pffPositionLabel": "LB",
+      "pffTied": false
     },
     {
       "position": "MLB",
@@ -741,22 +753,6 @@
     },
     {
       "position": "NB",
-      "player": "Kyle Louis",
-      "jersey": "19",
-      "code": "26/4",
-      "isAcquired": false,
-      "isReserve": false,
-      "reserveStatus": null,
-      "pffGrade": null,
-      "madden27Rating": 71,
-      "madden27Dev": "Normal",
-      "pffPositionRank": null,
-      "pffPositionTotal": null,
-      "pffPositionLabel": null,
-      "pffTied": null
-    },
-    {
-      "position": "NB",
       "player": "Jaylin Simpson",
       "jersey": "32",
       "code": "SF26",
@@ -765,6 +761,22 @@
       "reserveStatus": null,
       "pffGrade": null,
       "madden27Rating": 68,
+      "madden27Dev": "Normal",
+      "pffPositionRank": null,
+      "pffPositionTotal": null,
+      "pffPositionLabel": null,
+      "pffTied": null
+    },
+    {
+      "position": "NB",
+      "player": "Kyle Louis",
+      "jersey": "19",
+      "code": "26/4",
+      "isAcquired": false,
+      "isReserve": false,
+      "reserveStatus": null,
+      "pffGrade": null,
+      "madden27Rating": 71,
       "madden27Dev": "Normal",
       "pffPositionRank": null,
       "pffPositionTotal": null,
@@ -887,22 +899,6 @@
       "position": "KR",
       "player": "Jalen Reagor",
       "jersey": "88",
-      "code": "SF26",
-      "isAcquired": false,
-      "isReserve": false,
-      "reserveStatus": null,
-      "pffGrade": null,
-      "madden27Rating": null,
-      "madden27Dev": null,
-      "pffPositionRank": null,
-      "pffPositionTotal": null,
-      "pffPositionLabel": null,
-      "pffTied": null
-    },
-    {
-      "position": "KR",
-      "player": "Carlos Washington Jr.",
-      "jersey": "26",
       "code": "SF26",
       "isAcquired": false,
       "isReserve": false,
@@ -1138,22 +1134,6 @@
       "pffPositionTotal": null,
       "pffPositionLabel": "T",
       "pffTied": false
-    },
-    {
-      "position": "LB",
-      "player": "Trey Moore",
-      "jersey": "17",
-      "code": "",
-      "isAcquired": false,
-      "isReserve": true,
-      "reserveStatus": "DFR",
-      "pffGrade": null,
-      "madden27Rating": 72,
-      "madden27Dev": "Normal",
-      "pffPositionRank": null,
-      "pffPositionTotal": null,
-      "pffPositionLabel": null,
-      "pffTied": null
     }
   ]
 }

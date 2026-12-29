@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-25T19:15:01.061634+00:00",
-  "ourladsUpdatedAt": "2026-12-25T19:15:01.061634+00:00",
+  "generatedAt": "2026-12-29T20:34:15.746054+00:00",
+  "ourladsUpdatedAt": "2026-12-29T20:34:15.746054+00:00",
   "madden27UpdatedAt": "2026-12-02T16:09:51.026645+00:00",
   "pffUpdatedAt": "2026-09-03T03:39:31.345612+00:00",
   "team": "Pittsburgh Steelers",
@@ -328,6 +328,18 @@
       "pffTied": null
     },
     {
+      "position": "QB",
+      "player": "Cooper Rush",
+      "jersey": "0",
+      "code": "SF26",
+      "isAcquired": false,
+      "isReserve": false,
+      "reserveStatus": null,
+      "pffGrade": null,
+      "madden27Rating": null,
+      "madden27Dev": null
+    },
+    {
       "position": "RB",
       "player": "Jaylen Warren",
       "jersey": "30",
@@ -497,7 +509,11 @@
       "reserveStatus": null,
       "pffGrade": null,
       "madden27Rating": null,
-      "madden27Dev": null
+      "madden27Dev": null,
+      "pffPositionRank": null,
+      "pffPositionTotal": null,
+      "pffPositionLabel": null,
+      "pffTied": null
     },
     {
       "position": "LOLB",
@@ -676,22 +692,6 @@
       "pffTied": true
     },
     {
-      "position": "LCB",
-      "player": "Sean Murphy-Bunting",
-      "jersey": "27",
-      "code": "P/TB",
-      "isAcquired": true,
-      "isReserve": false,
-      "reserveStatus": null,
-      "pffGrade": null,
-      "madden27Rating": 77,
-      "madden27Dev": "Normal",
-      "pffPositionRank": null,
-      "pffPositionTotal": null,
-      "pffPositionLabel": null,
-      "pffTied": null
-    },
-    {
       "position": "SS",
       "player": "Jaquan Brisker",
       "jersey": "3",
@@ -706,22 +706,6 @@
       "pffPositionTotal": 107,
       "pffPositionLabel": "S",
       "pffTied": false
-    },
-    {
-      "position": "SS",
-      "player": "Sebastian Castro",
-      "jersey": "49",
-      "code": "W/TB",
-      "isAcquired": true,
-      "isReserve": false,
-      "reserveStatus": null,
-      "pffGrade": null,
-      "madden27Rating": null,
-      "madden27Dev": null,
-      "pffPositionRank": null,
-      "pffPositionTotal": null,
-      "pffPositionLabel": null,
-      "pffTied": null
     },
     {
       "position": "FS",
@@ -989,6 +973,22 @@
       "reserveStatus": null,
       "pffGrade": null,
       "madden27Rating": 69,
+      "madden27Dev": "Normal",
+      "pffPositionRank": null,
+      "pffPositionTotal": null,
+      "pffPositionLabel": null,
+      "pffTied": null
+    },
+    {
+      "position": "CB",
+      "player": "Sean Murphy-Bunting",
+      "jersey": "27",
+      "code": "",
+      "isAcquired": false,
+      "isReserve": true,
+      "reserveStatus": "IR",
+      "pffGrade": null,
+      "madden27Rating": 77,
       "madden27Dev": "Normal",
       "pffPositionRank": null,
       "pffPositionTotal": null,

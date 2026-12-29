@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-25T19:15:06.852477+00:00",
-  "ourladsUpdatedAt": "2026-12-25T19:15:06.852477+00:00",
+  "generatedAt": "2026-12-29T20:34:21.600747+00:00",
+  "ourladsUpdatedAt": "2026-12-29T20:34:21.600747+00:00",
   "madden27UpdatedAt": "2026-12-02T16:09:51.006704+00:00",
   "pffUpdatedAt": "2026-09-03T03:39:31.345612+00:00",
   "team": "Green Bay Packers",
@@ -465,7 +465,11 @@
       "reserveStatus": null,
       "pffGrade": null,
       "madden27Rating": null,
-      "madden27Dev": null
+      "madden27Dev": null,
+      "pffPositionRank": null,
+      "pffPositionTotal": null,
+      "pffPositionLabel": null,
+      "pffTied": null
     },
     {
       "position": "RDE",
@@ -738,18 +742,6 @@
       "pffPositionTotal": 107,
       "pffPositionLabel": "S",
       "pffTied": true
-    },
-    {
-      "position": "FS",
-      "player": "Jason Pinnock",
-      "jersey": "37",
-      "code": "SF26",
-      "isAcquired": false,
-      "isReserve": false,
-      "reserveStatus": null,
-      "pffGrade": null,
-      "madden27Rating": null,
-      "madden27Dev": null
     },
     {
       "position": "RCB",

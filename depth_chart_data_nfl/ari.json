@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-25T19:15:33.610224+00:00",
-  "ourladsUpdatedAt": "2026-12-25T19:15:33.610224+00:00",
+  "generatedAt": "2026-12-29T20:34:48.412255+00:00",
+  "ourladsUpdatedAt": "2026-12-29T20:34:48.412255+00:00",
   "madden27UpdatedAt": "2026-12-02T16:09:50.991324+00:00",
   "pffUpdatedAt": "2026-09-03T03:39:31.345612+00:00",
   "team": "Arizona Cardinals",
@@ -129,7 +129,11 @@
       "reserveStatus": null,
       "pffGrade": null,
       "madden27Rating": null,
-      "madden27Dev": null
+      "madden27Dev": null,
+      "pffPositionRank": null,
+      "pffPositionTotal": null,
+      "pffPositionLabel": null,
+      "pffTied": null
     },
     {
       "position": "RG",
@@ -253,7 +257,11 @@
       "reserveStatus": null,
       "pffGrade": null,
       "madden27Rating": null,
-      "madden27Dev": null
+      "madden27Dev": null,
+      "pffPositionRank": null,
+      "pffPositionTotal": null,
+      "pffPositionLabel": null,
+      "pffTied": null
     },
     {
       "position": "QB",
@@ -321,22 +329,6 @@
     },
     {
       "position": "RB",
-      "player": "Tyler Allgeier",
-      "jersey": "22",
-      "code": "U/Atl",
-      "isAcquired": true,
-      "isReserve": false,
-      "reserveStatus": null,
-      "pffGrade": 71.5,
-      "madden27Rating": 81,
-      "madden27Dev": "Normal",
-      "pffPositionRank": 31,
-      "pffPositionTotal": 73,
-      "pffPositionLabel": "HB",
-      "pffTied": false
-    },
-    {
-      "position": "RB",
       "player": "Jeremiyah Love",
       "jersey": "4",
       "code": "26/1",
@@ -350,6 +342,22 @@
       "pffPositionTotal": null,
       "pffPositionLabel": null,
       "pffTied": null
+    },
+    {
+      "position": "RB",
+      "player": "Tyler Allgeier",
+      "jersey": "22",
+      "code": "U/Atl",
+      "isAcquired": true,
+      "isReserve": false,
+      "reserveStatus": null,
+      "pffGrade": 71.5,
+      "madden27Rating": 81,
+      "madden27Dev": "Normal",
+      "pffPositionRank": 31,
+      "pffPositionTotal": 73,
+      "pffPositionLabel": "HB",
+      "pffTied": false
     },
     {
       "position": "RB",
@@ -684,6 +692,22 @@
       "madden27Dev": "Normal",
       "pffPositionRank": null,
       "pffPositionTotal": null,
+      "pffPositionLabel": "S",
+      "pffTied": false
+    },
+    {
+      "position": "FS",
+      "player": "Andrew Wingard",
+      "jersey": "28",
+      "code": "U/Jax",
+      "isAcquired": true,
+      "isReserve": false,
+      "reserveStatus": null,
+      "pffGrade": 58.1,
+      "madden27Rating": 77,
+      "madden27Dev": "Normal",
+      "pffPositionRank": 80,
+      "pffPositionTotal": 107,
       "pffPositionLabel": "S",
       "pffTied": false
     },
@@ -1232,7 +1256,7 @@
       "pffTied": false
     },
     {
-      "position": "S",
+      "position": null,
       "player": "Andrew Wingard",
       "jersey": "28",
       "code": "",
