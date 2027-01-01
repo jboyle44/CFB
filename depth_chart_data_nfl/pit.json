@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-29T20:34:15.746054+00:00",
-  "ourladsUpdatedAt": "2026-12-29T20:34:15.746054+00:00",
+  "generatedAt": "2027-01-01T20:44:34.011148+00:00",
+  "ourladsUpdatedAt": "2027-01-01T20:44:34.011148+00:00",
   "madden27UpdatedAt": "2026-12-02T16:09:51.026645+00:00",
   "pffUpdatedAt": "2026-09-03T03:39:31.345612+00:00",
   "team": "Pittsburgh Steelers",
-  "offenseScheme": "11 - One RB, One TE (58%)",
+  "offenseScheme": "11 - One RB, One TE (61%)",
   "defenseScheme": "Base 3-4",
   "rows": [
     {
@@ -297,22 +297,6 @@
     },
     {
       "position": "QB",
-      "player": "Will Howard",
-      "jersey": "18",
-      "code": "25/6",
-      "isAcquired": false,
-      "isReserve": false,
-      "reserveStatus": null,
-      "pffGrade": null,
-      "madden27Rating": 64,
-      "madden27Dev": "Normal",
-      "pffPositionRank": null,
-      "pffPositionTotal": null,
-      "pffPositionLabel": null,
-      "pffTied": null
-    },
-    {
-      "position": "QB",
       "player": "Drew Allar",
       "jersey": "16",
       "code": "26/3",
@@ -329,6 +313,22 @@
     },
     {
       "position": "QB",
+      "player": "Will Howard",
+      "jersey": "18",
+      "code": "25/6",
+      "isAcquired": false,
+      "isReserve": false,
+      "reserveStatus": null,
+      "pffGrade": null,
+      "madden27Rating": 64,
+      "madden27Dev": "Normal",
+      "pffPositionRank": null,
+      "pffPositionTotal": null,
+      "pffPositionLabel": null,
+      "pffTied": null
+    },
+    {
+      "position": "QB",
       "player": "Cooper Rush",
       "jersey": "0",
       "code": "SF26",
@@ -337,7 +337,11 @@
       "reserveStatus": null,
       "pffGrade": null,
       "madden27Rating": null,
-      "madden27Dev": null
+      "madden27Dev": null,
+      "pffPositionRank": null,
+      "pffPositionTotal": null,
+      "pffPositionLabel": null,
+      "pffTied": null
     },
     {
       "position": "RB",
@@ -1162,7 +1166,7 @@
       "code": "",
       "isAcquired": false,
       "isReserve": true,
-      "reserveStatus": "DFR",
+      "reserveStatus": "PUP",
       "pffGrade": null,
       "madden27Rating": 68,
       "madden27Dev": "Normal",

@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-29T20:34:09.906050+00:00",
-  "ourladsUpdatedAt": "2026-12-29T20:34:09.906050+00:00",
+  "generatedAt": "2027-01-01T20:44:28.152845+00:00",
+  "ourladsUpdatedAt": "2027-01-01T20:44:28.152845+00:00",
   "madden27UpdatedAt": "2026-12-02T16:09:50.994291+00:00",
   "pffUpdatedAt": "2026-09-03T03:39:31.345612+00:00",
   "team": "Baltimore Ravens",
-  "offenseScheme": "11 - One RB, One TE (52%)",
+  "offenseScheme": "11 - One RB, One TE (51%)",
   "defenseScheme": "Base 3-4",
   "rows": [
     {
@@ -38,6 +38,18 @@
       "pffPositionTotal": null,
       "pffPositionLabel": null,
       "pffTied": null
+    },
+    {
+      "position": "RWR",
+      "player": "Gage Larvadain",
+      "jersey": "82",
+      "code": "SF26",
+      "isAcquired": false,
+      "isReserve": false,
+      "reserveStatus": null,
+      "pffGrade": null,
+      "madden27Rating": null,
+      "madden27Dev": null
     },
     {
       "position": "SWR",
@@ -408,22 +420,6 @@
       "pffTied": false
     },
     {
-      "position": "DE",
-      "player": "Aeneas Peebles",
-      "jersey": "90",
-      "code": "25/6",
-      "isAcquired": false,
-      "isReserve": false,
-      "reserveStatus": null,
-      "pffGrade": 59.6,
-      "madden27Rating": 67,
-      "madden27Dev": "Normal",
-      "pffPositionRank": null,
-      "pffPositionTotal": null,
-      "pffPositionLabel": "DI",
-      "pffTied": false
-    },
-    {
       "position": "NT",
       "player": "Travis Jones",
       "jersey": "98",
@@ -438,6 +434,22 @@
       "pffPositionTotal": 146,
       "pffPositionLabel": "DI",
       "pffTied": false
+    },
+    {
+      "position": "NT",
+      "player": "David Olajiga",
+      "jersey": "65",
+      "code": "SF25",
+      "isAcquired": false,
+      "isReserve": false,
+      "reserveStatus": null,
+      "pffGrade": null,
+      "madden27Rating": null,
+      "madden27Dev": null,
+      "pffPositionRank": null,
+      "pffPositionTotal": null,
+      "pffPositionLabel": null,
+      "pffTied": null
     },
     {
       "position": "DT",
@@ -457,19 +469,31 @@
     },
     {
       "position": "DT",
-      "player": "David Olajiga",
-      "jersey": "65",
-      "code": "SF25",
+      "player": "Aeneas Peebles",
+      "jersey": "90",
+      "code": "25/6",
+      "isAcquired": false,
+      "isReserve": false,
+      "reserveStatus": null,
+      "pffGrade": 59.6,
+      "madden27Rating": 67,
+      "madden27Dev": "Normal",
+      "pffPositionRank": null,
+      "pffPositionTotal": null,
+      "pffPositionLabel": "DI",
+      "pffTied": false
+    },
+    {
+      "position": "DT",
+      "player": "Rayshaun Benny",
+      "jersey": "99",
+      "code": "26/7",
       "isAcquired": false,
       "isReserve": false,
       "reserveStatus": null,
       "pffGrade": null,
       "madden27Rating": null,
-      "madden27Dev": null,
-      "pffPositionRank": null,
-      "pffPositionTotal": null,
-      "pffPositionLabel": null,
-      "pffTied": null
+      "madden27Dev": null
     },
     {
       "position": "RUSH",
@@ -649,16 +673,16 @@
     },
     {
       "position": "SS",
-      "player": "Malaki Starks",
-      "jersey": "24",
-      "code": "25/1",
+      "player": "Kyle Hamilton",
+      "jersey": "14",
+      "code": "22/1",
       "isAcquired": false,
       "isReserve": false,
       "reserveStatus": null,
-      "pffGrade": 67.9,
-      "madden27Rating": 78,
-      "madden27Dev": "Normal",
-      "pffPositionRank": 39,
+      "pffGrade": 86.3,
+      "madden27Rating": 94,
+      "madden27Dev": "X-Factor",
+      "pffPositionRank": 2,
       "pffPositionTotal": 107,
       "pffPositionLabel": "S",
       "pffTied": false
@@ -697,16 +721,16 @@
     },
     {
       "position": "FS",
-      "player": "Jaylinn Hawkins",
-      "jersey": "21",
-      "code": "U/NE",
-      "isAcquired": true,
+      "player": "Malaki Starks",
+      "jersey": "24",
+      "code": "25/1",
+      "isAcquired": false,
       "isReserve": false,
       "reserveStatus": null,
-      "pffGrade": 82.4,
-      "madden27Rating": 77,
+      "pffGrade": 67.9,
+      "madden27Rating": 78,
       "madden27Dev": "Normal",
-      "pffPositionRank": 5,
+      "pffPositionRank": 39,
       "pffPositionTotal": 107,
       "pffPositionLabel": "S",
       "pffTied": false
@@ -721,7 +745,11 @@
       "reserveStatus": null,
       "pffGrade": null,
       "madden27Rating": null,
-      "madden27Dev": null
+      "madden27Dev": null,
+      "pffPositionRank": null,
+      "pffPositionTotal": null,
+      "pffPositionLabel": null,
+      "pffTied": null
     },
     {
       "position": "RCB",
@@ -756,20 +784,16 @@
       "pffTied": false
     },
     {
-      "position": "NB",
-      "player": "Kyle Hamilton",
-      "jersey": "14",
-      "code": "22/1",
+      "position": "RCB",
+      "player": "Amani Oruwariye",
+      "jersey": "28",
+      "code": "SF25",
       "isAcquired": false,
       "isReserve": false,
       "reserveStatus": null,
-      "pffGrade": 86.3,
-      "madden27Rating": 94,
-      "madden27Dev": "X-Factor",
-      "pffPositionRank": 2,
-      "pffPositionTotal": 107,
-      "pffPositionLabel": "S",
-      "pffTied": false
+      "pffGrade": null,
+      "madden27Rating": null,
+      "madden27Dev": null
     },
     {
       "position": "NB",
@@ -900,6 +924,18 @@
       "pffTied": null
     },
     {
+      "position": "PR",
+      "player": "Gage Larvadain",
+      "jersey": "82",
+      "code": "SF26",
+      "isAcquired": false,
+      "isReserve": false,
+      "reserveStatus": null,
+      "pffGrade": null,
+      "madden27Rating": null,
+      "madden27Dev": null
+    },
+    {
       "position": "KR",
       "player": "Devin Duvernay",
       "jersey": "18",
@@ -946,6 +982,18 @@
       "pffPositionTotal": 73,
       "pffPositionLabel": "HB",
       "pffTied": false
+    },
+    {
+      "position": "KR",
+      "player": "Gage Larvadain",
+      "jersey": "82",
+      "code": "SF26",
+      "isAcquired": false,
+      "isReserve": false,
+      "reserveStatus": null,
+      "pffGrade": null,
+      "madden27Rating": null,
+      "madden27Dev": null
     },
     {
       "position": "QB",
@@ -1153,6 +1201,22 @@
       "pffPositionRank": 46,
       "pffPositionTotal": 146,
       "pffPositionLabel": "DI",
+      "pffTied": false
+    },
+    {
+      "position": "S",
+      "player": "Jaylinn Hawkins",
+      "jersey": "21",
+      "code": "",
+      "isAcquired": false,
+      "isReserve": true,
+      "reserveStatus": "IR",
+      "pffGrade": 82.4,
+      "madden27Rating": 77,
+      "madden27Dev": "Normal",
+      "pffPositionRank": 5,
+      "pffPositionTotal": 107,
+      "pffPositionLabel": "S",
       "pffTied": false
     },
     {

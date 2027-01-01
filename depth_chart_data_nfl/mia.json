@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-29T20:34:04.085431+00:00",
-  "ourladsUpdatedAt": "2026-12-29T20:34:04.085431+00:00",
+  "generatedAt": "2027-01-01T20:44:22.368798+00:00",
+  "ourladsUpdatedAt": "2027-01-01T20:44:22.368798+00:00",
   "madden27UpdatedAt": "2026-12-02T16:09:51.017606+00:00",
   "pffUpdatedAt": "2026-09-03T03:39:31.345612+00:00",
   "team": "Miami Dolphins",
-  "offenseScheme": "11 - One RB, One TE (57%)",
+  "offenseScheme": "11 - One RB, One TE (56%)",
   "defenseScheme": "Base 4-3",
   "rows": [
     {
@@ -289,23 +289,11 @@
       "reserveStatus": null,
       "pffGrade": null,
       "madden27Rating": null,
-      "madden27Dev": null
-    },
-    {
-      "position": "QB",
-      "player": "Malik Willis",
-      "jersey": "2",
-      "code": "U/GB",
-      "isAcquired": true,
-      "isReserve": false,
-      "reserveStatus": null,
-      "pffGrade": 90.8,
-      "madden27Rating": 72,
-      "madden27Dev": "Normal",
+      "madden27Dev": null,
       "pffPositionRank": null,
       "pffPositionTotal": null,
-      "pffPositionLabel": "QB",
-      "pffTied": false
+      "pffPositionLabel": null,
+      "pffTied": null
     },
     {
       "position": "QB",
@@ -477,7 +465,11 @@
       "reserveStatus": null,
       "pffGrade": null,
       "madden27Rating": null,
-      "madden27Dev": null
+      "madden27Dev": null,
+      "pffPositionRank": null,
+      "pffPositionTotal": null,
+      "pffPositionLabel": null,
+      "pffTied": null
     },
     {
       "position": "RDT",
@@ -561,6 +553,22 @@
     },
     {
       "position": "WLB",
+      "player": "Willie Gay Jr.",
+      "jersey": "40",
+      "code": "U/NO",
+      "isAcquired": true,
+      "isReserve": false,
+      "reserveStatus": null,
+      "pffGrade": 66.7,
+      "madden27Rating": 72,
+      "madden27Dev": "Normal",
+      "pffPositionRank": null,
+      "pffPositionTotal": null,
+      "pffPositionLabel": "LB",
+      "pffTied": false
+    },
+    {
+      "position": "WLB",
       "player": "Trey Moore",
       "jersey": "17",
       "code": "26/4",
@@ -590,22 +598,6 @@
       "pffPositionTotal": null,
       "pffPositionLabel": null,
       "pffTied": null
-    },
-    {
-      "position": "MLB",
-      "player": "Willie Gay Jr.",
-      "jersey": "40",
-      "code": "U/NO",
-      "isAcquired": true,
-      "isReserve": false,
-      "reserveStatus": null,
-      "pffGrade": 66.7,
-      "madden27Rating": 72,
-      "madden27Dev": "Normal",
-      "pffPositionRank": null,
-      "pffPositionTotal": null,
-      "pffPositionLabel": "LB",
-      "pffTied": false
     },
     {
       "position": "MLB",
@@ -654,6 +646,18 @@
       "pffPositionTotal": null,
       "pffPositionLabel": null,
       "pffTied": null
+    },
+    {
+      "position": "LCB",
+      "player": "Tyrique Stevenson",
+      "jersey": "29",
+      "code": "SF26",
+      "isAcquired": false,
+      "isReserve": false,
+      "reserveStatus": null,
+      "pffGrade": null,
+      "madden27Rating": null,
+      "madden27Dev": null
     },
     {
       "position": "SS",
@@ -753,22 +757,6 @@
     },
     {
       "position": "NB",
-      "player": "Jaylin Simpson",
-      "jersey": "32",
-      "code": "SF26",
-      "isAcquired": false,
-      "isReserve": false,
-      "reserveStatus": null,
-      "pffGrade": null,
-      "madden27Rating": 68,
-      "madden27Dev": "Normal",
-      "pffPositionRank": null,
-      "pffPositionTotal": null,
-      "pffPositionLabel": null,
-      "pffTied": null
-    },
-    {
-      "position": "NB",
       "player": "Kyle Louis",
       "jersey": "19",
       "code": "26/4",
@@ -782,6 +770,18 @@
       "pffPositionTotal": null,
       "pffPositionLabel": null,
       "pffTied": null
+    },
+    {
+      "position": "NB",
+      "player": "Jayden Price",
+      "jersey": "35",
+      "code": "P/NO",
+      "isAcquired": true,
+      "isReserve": false,
+      "reserveStatus": null,
+      "pffGrade": null,
+      "madden27Rating": null,
+      "madden27Dev": null
     },
     {
       "position": "PT",
@@ -1134,6 +1134,38 @@
       "pffPositionTotal": null,
       "pffPositionLabel": "T",
       "pffTied": false
+    },
+    {
+      "position": "QB",
+      "player": "Malik Willis",
+      "jersey": "2",
+      "code": "",
+      "isAcquired": false,
+      "isReserve": true,
+      "reserveStatus": "IR",
+      "pffGrade": 90.8,
+      "madden27Rating": 72,
+      "madden27Dev": "Normal",
+      "pffPositionRank": null,
+      "pffPositionTotal": null,
+      "pffPositionLabel": "QB",
+      "pffTied": false
+    },
+    {
+      "position": "CB",
+      "player": "Jaylin Simpson",
+      "jersey": "32",
+      "code": "",
+      "isAcquired": false,
+      "isReserve": true,
+      "reserveStatus": "IR",
+      "pffGrade": null,
+      "madden27Rating": 68,
+      "madden27Dev": "Normal",
+      "pffPositionRank": null,
+      "pffPositionTotal": null,
+      "pffPositionLabel": null,
+      "pffTied": null
     }
   ]
 }

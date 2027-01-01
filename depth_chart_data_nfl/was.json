@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-29T20:34:00.273700+00:00",
-  "ourladsUpdatedAt": "2026-12-29T20:34:00.273700+00:00",
+  "generatedAt": "2027-01-01T20:44:18.448432+00:00",
+  "ourladsUpdatedAt": "2027-01-01T20:44:18.448432+00:00",
   "madden27UpdatedAt": "2026-12-02T16:09:51.033307+00:00",
   "pffUpdatedAt": "2026-09-03T03:39:31.345612+00:00",
   "team": "Washington Commanders",
-  "offenseScheme": "11 - One RB, One TE (63%)",
+  "offenseScheme": "11 - One RB, One TE (58%)",
   "defenseScheme": "Base 3-4",
   "rows": [
     {
@@ -489,19 +489,15 @@
     },
     {
       "position": "RDE",
-      "player": "Deatrich Wise Jr.",
-      "jersey": "91",
-      "code": "U/NE",
+      "player": "Daniel Ekuale",
+      "jersey": "93",
+      "code": "U/Pit",
       "isAcquired": true,
       "isReserve": false,
       "reserveStatus": null,
-      "pffGrade": 60.0,
-      "madden27Rating": 75,
-      "madden27Dev": "Normal",
-      "pffPositionRank": null,
-      "pffPositionTotal": null,
-      "pffPositionLabel": "ED",
-      "pffTied": false
+      "pffGrade": null,
+      "madden27Rating": null,
+      "madden27Dev": null
     },
     {
       "position": "LOLB",
@@ -950,6 +946,22 @@
       "pffPositionTotal": null,
       "pffPositionLabel": null,
       "pffTied": null
+    },
+    {
+      "position": "DE",
+      "player": "Deatrich Wise Jr.",
+      "jersey": "91",
+      "code": "",
+      "isAcquired": false,
+      "isReserve": true,
+      "reserveStatus": "IR",
+      "pffGrade": 60.0,
+      "madden27Rating": 75,
+      "madden27Dev": "Normal",
+      "pffPositionRank": null,
+      "pffPositionTotal": null,
+      "pffPositionLabel": "ED",
+      "pffTied": false
     },
     {
       "position": "PK",

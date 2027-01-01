@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-29T20:34:31.176950+00:00",
-  "ourladsUpdatedAt": "2026-12-29T20:34:31.176950+00:00",
+  "generatedAt": "2027-01-01T20:44:49.392340+00:00",
+  "ourladsUpdatedAt": "2027-01-01T20:44:49.392340+00:00",
   "madden27UpdatedAt": "2026-12-02T16:09:51.031938+00:00",
   "pffUpdatedAt": "2026-09-03T03:39:31.345612+00:00",
   "team": "Tennessee Titans",
-  "offenseScheme": "11 - One RB, One TE (78%)",
+  "offenseScheme": "11 - One RB, One TE (74%)",
   "defenseScheme": "Base 4-3",
   "rows": [
     {
@@ -281,22 +281,6 @@
     },
     {
       "position": "TE",
-      "player": "David Martin-Robinson",
-      "jersey": "88",
-      "code": "CF24",
-      "isAcquired": false,
-      "isReserve": false,
-      "reserveStatus": null,
-      "pffGrade": 73.0,
-      "madden27Rating": 62,
-      "madden27Dev": "Normal",
-      "pffPositionRank": null,
-      "pffPositionTotal": null,
-      "pffPositionLabel": "TE",
-      "pffTied": false
-    },
-    {
-      "position": "TE",
       "player": "Kylen Granson",
       "jersey": "86",
       "code": "U/Phi",
@@ -310,6 +294,18 @@
       "pffPositionTotal": null,
       "pffPositionLabel": "TE",
       "pffTied": false
+    },
+    {
+      "position": "TE",
+      "player": "Justin Joly",
+      "jersey": "44",
+      "code": "W/Mia",
+      "isAcquired": true,
+      "isReserve": false,
+      "reserveStatus": null,
+      "pffGrade": null,
+      "madden27Rating": null,
+      "madden27Dev": null
     },
     {
       "position": "QB",
@@ -777,22 +773,6 @@
     },
     {
       "position": "NB",
-      "player": "Alontae Taylor",
-      "jersey": "24",
-      "code": "U/NO",
-      "isAcquired": true,
-      "isReserve": false,
-      "reserveStatus": null,
-      "pffGrade": 63.1,
-      "madden27Rating": 77,
-      "madden27Dev": "Normal",
-      "pffPositionRank": 57,
-      "pffPositionTotal": 122,
-      "pffPositionLabel": "CB",
-      "pffTied": false
-    },
-    {
-      "position": "NB",
       "player": "Marcus Harris",
       "jersey": "26",
       "code": "25/6",
@@ -806,6 +786,18 @@
       "pffPositionTotal": 122,
       "pffPositionLabel": "CB",
       "pffTied": false
+    },
+    {
+      "position": "NB",
+      "player": "Erick Hallett II",
+      "jersey": "41",
+      "code": "P/Det",
+      "isAcquired": true,
+      "isReserve": false,
+      "reserveStatus": null,
+      "pffGrade": null,
+      "madden27Rating": null,
+      "madden27Dev": null
     },
     {
       "position": "PT",
@@ -1029,6 +1021,38 @@
       "pffPositionRank": null,
       "pffPositionTotal": null,
       "pffPositionLabel": "G",
+      "pffTied": false
+    },
+    {
+      "position": "TE",
+      "player": "David Martin-Robinson",
+      "jersey": "88",
+      "code": "",
+      "isAcquired": false,
+      "isReserve": true,
+      "reserveStatus": "IR",
+      "pffGrade": 73.0,
+      "madden27Rating": 62,
+      "madden27Dev": "Normal",
+      "pffPositionRank": null,
+      "pffPositionTotal": null,
+      "pffPositionLabel": "TE",
+      "pffTied": false
+    },
+    {
+      "position": "CB",
+      "player": "Alontae Taylor",
+      "jersey": "24",
+      "code": "",
+      "isAcquired": false,
+      "isReserve": true,
+      "reserveStatus": "IR",
+      "pffGrade": 63.1,
+      "madden27Rating": 77,
+      "madden27Dev": "Normal",
+      "pffPositionRank": 57,
+      "pffPositionTotal": 122,
+      "pffPositionLabel": "CB",
       "pffTied": false
     },
     {

@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-29T20:34:44.557383+00:00",
-  "ourladsUpdatedAt": "2026-12-29T20:34:44.557383+00:00",
+  "generatedAt": "2027-01-01T20:45:02.985083+00:00",
+  "ourladsUpdatedAt": "2027-01-01T20:45:02.985083+00:00",
   "madden27UpdatedAt": "2026-12-02T16:09:51.021431+00:00",
   "pffUpdatedAt": "2026-09-03T03:39:31.345612+00:00",
   "team": "New Orleans Saints",
-  "offenseScheme": "11 - One RB, One TE (69%)",
+  "offenseScheme": "11 - One RB, One TE (68%)",
   "defenseScheme": "Base 3-4",
   "rows": [
     {
@@ -65,7 +65,11 @@
       "reserveStatus": null,
       "pffGrade": null,
       "madden27Rating": null,
-      "madden27Dev": null
+      "madden27Dev": null,
+      "pffPositionRank": null,
+      "pffPositionTotal": null,
+      "pffPositionLabel": null,
+      "pffTied": null
     },
     {
       "position": "RWR",
@@ -196,6 +200,18 @@
       "pffTied": null
     },
     {
+      "position": "C",
+      "player": "Seth McLaughlin",
+      "jersey": "68",
+      "code": "P/Det",
+      "isAcquired": true,
+      "isReserve": false,
+      "reserveStatus": null,
+      "pffGrade": null,
+      "madden27Rating": null,
+      "madden27Dev": null
+    },
+    {
       "position": "RG",
       "player": "Cesar Ruiz",
       "jersey": "51",
@@ -306,22 +322,6 @@
       "pffPositionTotal": null,
       "pffPositionLabel": null,
       "pffTied": null
-    },
-    {
-      "position": "QB",
-      "player": "Tyler Shough",
-      "jersey": "6",
-      "code": "25/2",
-      "isAcquired": false,
-      "isReserve": false,
-      "reserveStatus": null,
-      "pffGrade": 73.1,
-      "madden27Rating": 80,
-      "madden27Dev": "Star",
-      "pffPositionRank": 17,
-      "pffPositionTotal": 45,
-      "pffPositionLabel": "QB",
-      "pffTied": false
     },
     {
       "position": "QB",
@@ -909,7 +909,11 @@
       "reserveStatus": null,
       "pffGrade": null,
       "madden27Rating": null,
-      "madden27Dev": null
+      "madden27Dev": null,
+      "pffPositionRank": null,
+      "pffPositionTotal": null,
+      "pffPositionLabel": null,
+      "pffTied": null
     },
     {
       "position": "KR",
@@ -937,7 +941,11 @@
       "reserveStatus": null,
       "pffGrade": null,
       "madden27Rating": null,
-      "madden27Dev": null
+      "madden27Dev": null,
+      "pffPositionRank": null,
+      "pffPositionTotal": null,
+      "pffPositionLabel": null,
+      "pffTied": null
     },
     {
       "position": "KR",
@@ -1098,6 +1106,22 @@
       "pffPositionTotal": null,
       "pffPositionLabel": null,
       "pffTied": null
+    },
+    {
+      "position": "QB",
+      "player": "Tyler Shough",
+      "jersey": "6",
+      "code": "",
+      "isAcquired": false,
+      "isReserve": true,
+      "reserveStatus": "IR",
+      "pffGrade": 73.1,
+      "madden27Rating": 80,
+      "madden27Dev": "Star",
+      "pffPositionRank": 17,
+      "pffPositionTotal": 45,
+      "pffPositionLabel": "QB",
+      "pffTied": false
     },
     {
       "position": "TE",

@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-29T20:34:48.412255+00:00",
-  "ourladsUpdatedAt": "2026-12-29T20:34:48.412255+00:00",
+  "generatedAt": "2027-01-01T20:45:06.849432+00:00",
+  "ourladsUpdatedAt": "2027-01-01T20:45:06.849432+00:00",
   "madden27UpdatedAt": "2026-12-02T16:09:50.991324+00:00",
   "pffUpdatedAt": "2026-09-03T03:39:31.345612+00:00",
   "team": "Arizona Cardinals",
-  "offenseScheme": "11 - One RB, One TE (60%)",
+  "offenseScheme": "11 - One RB, One TE (59%)",
   "defenseScheme": "Base 3-4",
   "rows": [
     {
@@ -105,17 +105,17 @@
     },
     {
       "position": "C",
-      "player": "Jon Gaines II",
-      "jersey": "71",
-      "code": "23/4",
+      "player": "Hayden Conner",
+      "jersey": "58",
+      "code": "25/6",
       "isAcquired": false,
       "isReserve": false,
       "reserveStatus": null,
-      "pffGrade": 60.3,
-      "madden27Rating": 70,
+      "pffGrade": 65.8,
+      "madden27Rating": 65,
       "madden27Dev": "Normal",
-      "pffPositionRank": 44,
-      "pffPositionTotal": 87,
+      "pffPositionRank": null,
+      "pffPositionTotal": null,
       "pffPositionLabel": "G",
       "pffTied": false
     },
@@ -150,22 +150,6 @@
       "pffPositionTotal": null,
       "pffPositionLabel": null,
       "pffTied": null
-    },
-    {
-      "position": "RG",
-      "player": "Hayden Conner",
-      "jersey": "58",
-      "code": "25/6",
-      "isAcquired": false,
-      "isReserve": false,
-      "reserveStatus": null,
-      "pffGrade": 65.8,
-      "madden27Rating": 65,
-      "madden27Dev": "Normal",
-      "pffPositionRank": null,
-      "pffPositionTotal": null,
-      "pffPositionLabel": "G",
-      "pffTied": false
     },
     {
       "position": "RT",
@@ -424,22 +408,6 @@
       "pffTied": false
     },
     {
-      "position": "LDE",
-      "player": "Jared Harrison-Hunte",
-      "jersey": "98",
-      "code": "SF26",
-      "isAcquired": false,
-      "isReserve": false,
-      "reserveStatus": null,
-      "pffGrade": null,
-      "madden27Rating": 64,
-      "madden27Dev": "Normal",
-      "pffPositionRank": null,
-      "pffPositionTotal": null,
-      "pffPositionLabel": null,
-      "pffTied": null
-    },
-    {
       "position": "NT",
       "player": "Roy Lopez",
       "jersey": "51",
@@ -454,6 +422,18 @@
       "pffPositionTotal": 146,
       "pffPositionLabel": "DI",
       "pffTied": false
+    },
+    {
+      "position": "NT",
+      "player": "Damonic Williams",
+      "jersey": "96",
+      "code": "CF26",
+      "isAcquired": false,
+      "isReserve": false,
+      "reserveStatus": null,
+      "pffGrade": null,
+      "madden27Rating": null,
+      "madden27Dev": null
     },
     {
       "position": "RDE",
@@ -518,6 +498,18 @@
       "pffPositionTotal": 129,
       "pffPositionLabel": "ED",
       "pffTied": false
+    },
+    {
+      "position": "LOLB",
+      "player": "Cameron Robertson",
+      "jersey": "49",
+      "code": "CF26",
+      "isAcquired": false,
+      "isReserve": false,
+      "reserveStatus": null,
+      "pffGrade": null,
+      "madden27Rating": null,
+      "madden27Dev": null
     },
     {
       "position": "WLB",
@@ -1237,6 +1229,38 @@
       "pffPositionRank": null,
       "pffPositionTotal": null,
       "pffPositionLabel": "QB",
+      "pffTied": false
+    },
+    {
+      "position": "DE",
+      "player": "Jared Harrison-Hunte",
+      "jersey": "98",
+      "code": "",
+      "isAcquired": false,
+      "isReserve": true,
+      "reserveStatus": "IR",
+      "pffGrade": null,
+      "madden27Rating": 64,
+      "madden27Dev": "Normal",
+      "pffPositionRank": null,
+      "pffPositionTotal": null,
+      "pffPositionLabel": null,
+      "pffTied": null
+    },
+    {
+      "position": "C",
+      "player": "Jon Gaines II",
+      "jersey": "71",
+      "code": "",
+      "isAcquired": false,
+      "isReserve": true,
+      "reserveStatus": "IR",
+      "pffGrade": 60.3,
+      "madden27Rating": 70,
+      "madden27Dev": "Normal",
+      "pffPositionRank": 44,
+      "pffPositionTotal": 87,
+      "pffPositionLabel": "G",
       "pffTied": false
     },
     {

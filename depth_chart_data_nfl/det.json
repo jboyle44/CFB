@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-29T20:34:19.641687+00:00",
-  "ourladsUpdatedAt": "2026-12-29T20:34:19.641687+00:00",
+  "generatedAt": "2027-01-01T20:44:37.848347+00:00",
+  "ourladsUpdatedAt": "2027-01-01T20:44:37.848347+00:00",
   "madden27UpdatedAt": "2026-12-02T16:09:51.005301+00:00",
   "pffUpdatedAt": "2026-09-03T03:39:31.345612+00:00",
   "team": "Detroit Lions",
-  "offenseScheme": "11 - One RB, One TE (49%)",
+  "offenseScheme": "11 - One RB, One TE (48%)",
   "defenseScheme": "Base 4-3",
   "rows": [
     {
@@ -968,22 +968,6 @@
       "pffTied": null
     },
     {
-      "position": "LB",
-      "player": "Malcolm Rodriguez",
-      "jersey": "44",
-      "code": "",
-      "isAcquired": false,
-      "isReserve": true,
-      "reserveStatus": "IR",
-      "pffGrade": 28.4,
-      "madden27Rating": 74,
-      "madden27Dev": "Normal",
-      "pffPositionRank": null,
-      "pffPositionTotal": null,
-      "pffPositionLabel": "LB",
-      "pffTied": false
-    },
-    {
       "position": "C",
       "player": "Cade Mays",
       "jersey": "64",
@@ -1190,6 +1174,22 @@
       "pffPositionTotal": null,
       "pffPositionLabel": null,
       "pffTied": null
+    },
+    {
+      "position": "LB",
+      "player": "Malcolm Rodriguez",
+      "jersey": "44",
+      "code": "",
+      "isAcquired": false,
+      "isReserve": true,
+      "reserveStatus": "DFR",
+      "pffGrade": 28.4,
+      "madden27Rating": 74,
+      "madden27Dev": "Normal",
+      "pffPositionRank": null,
+      "pffPositionTotal": null,
+      "pffPositionLabel": "LB",
+      "pffTied": false
     }
   ]
 }

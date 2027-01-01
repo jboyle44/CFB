@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-29T20:34:38.831735+00:00",
-  "ourladsUpdatedAt": "2026-12-29T20:34:38.831735+00:00",
+  "generatedAt": "2027-01-01T20:44:57.156438+00:00",
+  "ourladsUpdatedAt": "2027-01-01T20:44:57.156438+00:00",
   "madden27UpdatedAt": "2026-12-02T16:09:51.014894+00:00",
   "pffUpdatedAt": "2026-09-03T03:39:31.345612+00:00",
   "team": "Los Angeles Chargers",
-  "offenseScheme": "11 - One RB, One TE (40%)",
+  "offenseScheme": "11 - One RB, One TE (43%)",
   "defenseScheme": "Base 3-4",
   "rows": [
     {
@@ -24,22 +24,6 @@
       "pffTied": true
     },
     {
-      "position": "LWR",
-      "player": "KeAndre Lambert-Smith",
-      "jersey": "84",
-      "code": "25/5",
-      "isAcquired": false,
-      "isReserve": false,
-      "reserveStatus": null,
-      "pffGrade": null,
-      "madden27Rating": 70,
-      "madden27Dev": "Normal",
-      "pffPositionRank": null,
-      "pffPositionTotal": null,
-      "pffPositionLabel": null,
-      "pffTied": null
-    },
-    {
       "position": "RWR",
       "player": "Tre' Harris",
       "jersey": "9",
@@ -54,6 +38,22 @@
       "pffPositionTotal": 143,
       "pffPositionLabel": "WR",
       "pffTied": false
+    },
+    {
+      "position": "RWR",
+      "player": "KeAndre Lambert-Smith",
+      "jersey": "84",
+      "code": "25/5",
+      "isAcquired": false,
+      "isReserve": false,
+      "reserveStatus": null,
+      "pffGrade": null,
+      "madden27Rating": 70,
+      "madden27Dev": "Normal",
+      "pffPositionRank": null,
+      "pffPositionTotal": null,
+      "pffPositionLabel": null,
+      "pffTied": null
     },
     {
       "position": "SWR",
@@ -201,22 +201,6 @@
     },
     {
       "position": "RT",
-      "player": "Travis Burke",
-      "jersey": "77",
-      "code": "26/4",
-      "isAcquired": false,
-      "isReserve": false,
-      "reserveStatus": null,
-      "pffGrade": null,
-      "madden27Rating": 71,
-      "madden27Dev": "Star",
-      "pffPositionRank": null,
-      "pffPositionTotal": null,
-      "pffPositionLabel": null,
-      "pffTied": null
-    },
-    {
-      "position": "RT",
       "player": "Trey Pipkins III",
       "jersey": "79",
       "code": "19/3",
@@ -230,6 +214,22 @@
       "pffPositionTotal": 95,
       "pffPositionLabel": "T",
       "pffTied": true
+    },
+    {
+      "position": "RT",
+      "player": "Travis Burke",
+      "jersey": "77",
+      "code": "26/4",
+      "isAcquired": false,
+      "isReserve": false,
+      "reserveStatus": null,
+      "pffGrade": null,
+      "madden27Rating": 71,
+      "madden27Dev": "Star",
+      "pffPositionRank": null,
+      "pffPositionTotal": null,
+      "pffPositionLabel": null,
+      "pffTied": null
     },
     {
       "position": "TE",
@@ -409,22 +409,6 @@
     },
     {
       "position": "DE",
-      "player": "Jamaree Caldwell",
-      "jersey": "99",
-      "code": "25/3",
-      "isAcquired": false,
-      "isReserve": false,
-      "reserveStatus": null,
-      "pffGrade": 63.0,
-      "madden27Rating": 71,
-      "madden27Dev": "Normal",
-      "pffPositionRank": 48,
-      "pffPositionTotal": 146,
-      "pffPositionLabel": "DI",
-      "pffTied": false
-    },
-    {
-      "position": "DE",
       "player": "Justin Eboigbe",
       "jersey": "92",
       "code": "24/4",
@@ -457,16 +441,16 @@
     },
     {
       "position": "DT",
-      "player": "Teair Tart",
-      "jersey": "93",
-      "code": "SF24",
+      "player": "Jamaree Caldwell",
+      "jersey": "99",
+      "code": "25/3",
       "isAcquired": false,
       "isReserve": false,
       "reserveStatus": null,
-      "pffGrade": 68.0,
-      "madden27Rating": 77,
+      "pffGrade": 63.0,
+      "madden27Rating": 71,
       "madden27Dev": "Normal",
-      "pffPositionRank": 37,
+      "pffPositionRank": 48,
       "pffPositionTotal": 146,
       "pffPositionLabel": "DI",
       "pffTied": false
@@ -550,6 +534,18 @@
       "pffPositionTotal": 94,
       "pffPositionLabel": "LB",
       "pffTied": false
+    },
+    {
+      "position": "LILB",
+      "player": "Lander Barton",
+      "jersey": "57",
+      "code": "CF26",
+      "isAcquired": false,
+      "isReserve": false,
+      "reserveStatus": null,
+      "pffGrade": null,
+      "madden27Rating": null,
+      "madden27Dev": null
     },
     {
       "position": "RILB",
@@ -1001,22 +997,6 @@
     },
     {
       "position": "CB",
-      "player": "Deane Leonard",
-      "jersey": "33",
-      "code": "",
-      "isAcquired": false,
-      "isReserve": true,
-      "reserveStatus": "IR",
-      "pffGrade": 69.6,
-      "madden27Rating": 67,
-      "madden27Dev": "Normal",
-      "pffPositionRank": null,
-      "pffPositionTotal": null,
-      "pffPositionLabel": "CB",
-      "pffTied": false
-    },
-    {
-      "position": "CB",
       "player": "Rodney Shelley",
       "jersey": "24",
       "code": "",
@@ -1144,6 +1124,22 @@
       "pffTied": false
     },
     {
+      "position": "DT",
+      "player": "Teair Tart",
+      "jersey": "93",
+      "code": "",
+      "isAcquired": false,
+      "isReserve": true,
+      "reserveStatus": "IR",
+      "pffGrade": 68.0,
+      "madden27Rating": 77,
+      "madden27Dev": "Normal",
+      "pffPositionRank": 37,
+      "pffPositionTotal": 146,
+      "pffPositionLabel": "DI",
+      "pffTied": false
+    },
+    {
       "position": "OT",
       "player": "Isaiah World",
       "jersey": "67",
@@ -1158,6 +1154,22 @@
       "pffPositionTotal": null,
       "pffPositionLabel": null,
       "pffTied": null
+    },
+    {
+      "position": "CB",
+      "player": "Deane Leonard",
+      "jersey": "33",
+      "code": "",
+      "isAcquired": false,
+      "isReserve": true,
+      "reserveStatus": "DFR",
+      "pffGrade": 69.6,
+      "madden27Rating": 67,
+      "madden27Dev": "Normal",
+      "pffPositionRank": null,
+      "pffPositionTotal": null,
+      "pffPositionLabel": "CB",
+      "pffTied": false
     }
   ]
 }

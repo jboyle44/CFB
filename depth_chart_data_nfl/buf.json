@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-29T20:34:02.180249+00:00",
-  "ourladsUpdatedAt": "2026-12-29T20:34:02.180249+00:00",
+  "generatedAt": "2027-01-01T20:44:20.445741+00:00",
+  "ourladsUpdatedAt": "2027-01-01T20:44:20.445741+00:00",
   "madden27UpdatedAt": "2026-12-02T16:09:50.995745+00:00",
   "pffUpdatedAt": "2026-09-03T03:39:31.345612+00:00",
   "team": "Buffalo Bills",
-  "offenseScheme": "11 - One RB, One TE (44%)",
+  "offenseScheme": "11 - One RB, One TE (53%)",
   "defenseScheme": "Base 3-4",
   "rows": [
     {
@@ -314,14 +314,18 @@
     {
       "position": "TE",
       "player": "Zach Davidson",
-      "jersey": "",
+      "jersey": "48",
       "code": "SF26",
       "isAcquired": false,
       "isReserve": false,
       "reserveStatus": null,
       "pffGrade": null,
       "madden27Rating": null,
-      "madden27Dev": null
+      "madden27Dev": null,
+      "pffPositionRank": null,
+      "pffPositionTotal": null,
+      "pffPositionLabel": null,
+      "pffTied": null
     },
     {
       "position": "QB",
@@ -898,22 +902,6 @@
       "pffPositionTotal": null,
       "pffPositionLabel": null,
       "pffTied": null
-    },
-    {
-      "position": "PR",
-      "player": "Dee Alford",
-      "jersey": "23",
-      "code": "CB^",
-      "isAcquired": false,
-      "isReserve": false,
-      "reserveStatus": null,
-      "pffGrade": 52.9,
-      "madden27Rating": 76,
-      "madden27Dev": "Normal",
-      "pffPositionRank": 101,
-      "pffPositionTotal": 122,
-      "pffPositionLabel": "CB",
-      "pffTied": false
     },
     {
       "position": "PR",

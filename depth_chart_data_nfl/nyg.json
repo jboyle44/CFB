@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-29T20:33:56.394873+00:00",
-  "ourladsUpdatedAt": "2026-12-29T20:33:56.394873+00:00",
+  "generatedAt": "2027-01-01T20:44:14.558849+00:00",
+  "ourladsUpdatedAt": "2027-01-01T20:44:14.558849+00:00",
   "madden27UpdatedAt": "2026-12-02T16:09:51.022721+00:00",
   "pffUpdatedAt": "2026-09-03T03:39:31.345612+00:00",
   "team": "New York Giants",
-  "offenseScheme": "11 - One RB, One TE (43%)",
+  "offenseScheme": "11 - One RB, One TE (46%)",
   "defenseScheme": "Base 3-4",
   "rows": [
     {
@@ -952,22 +952,6 @@
       "pffTied": null
     },
     {
-      "position": "CB",
-      "player": "Greg Newsome II",
-      "jersey": "20",
-      "code": "",
-      "isAcquired": false,
-      "isReserve": true,
-      "reserveStatus": "IR",
-      "pffGrade": 55.4,
-      "madden27Rating": 80,
-      "madden27Dev": "Star",
-      "pffPositionRank": 90,
-      "pffPositionTotal": 122,
-      "pffPositionLabel": "CB",
-      "pffTied": false
-    },
-    {
       "position": "DE",
       "player": "Chauncey Golston",
       "jersey": "57",
@@ -982,6 +966,22 @@
       "pffPositionTotal": null,
       "pffPositionLabel": null,
       "pffTied": null
+    },
+    {
+      "position": "DE",
+      "player": "Roy Robertson-Harris",
+      "jersey": "95",
+      "code": "",
+      "isAcquired": false,
+      "isReserve": true,
+      "reserveStatus": "IR",
+      "pffGrade": 51.8,
+      "madden27Rating": 72,
+      "madden27Dev": "Normal",
+      "pffPositionRank": 96,
+      "pffPositionTotal": 146,
+      "pffPositionLabel": "DI",
+      "pffTied": false
     },
     {
       "position": "C",
@@ -1096,20 +1096,20 @@
       "pffTied": null
     },
     {
-      "position": "DE",
-      "player": "Roy Robertson-Harris",
-      "jersey": "95",
+      "position": "CB",
+      "player": "Rico Payton",
+      "jersey": "36",
       "code": "",
       "isAcquired": false,
       "isReserve": true,
       "reserveStatus": "IR",
-      "pffGrade": 51.8,
-      "madden27Rating": 72,
-      "madden27Dev": "Normal",
-      "pffPositionRank": 96,
-      "pffPositionTotal": 146,
-      "pffPositionLabel": "DI",
-      "pffTied": false
+      "pffGrade": null,
+      "madden27Rating": null,
+      "madden27Dev": null,
+      "pffPositionRank": null,
+      "pffPositionTotal": null,
+      "pffPositionLabel": null,
+      "pffTied": null
     },
     {
       "position": "WR",
@@ -1131,22 +1131,6 @@
       "position": "CB",
       "player": "Thaddeus Dixon",
       "jersey": "39",
-      "code": "",
-      "isAcquired": false,
-      "isReserve": true,
-      "reserveStatus": "IR",
-      "pffGrade": null,
-      "madden27Rating": null,
-      "madden27Dev": null,
-      "pffPositionRank": null,
-      "pffPositionTotal": null,
-      "pffPositionLabel": null,
-      "pffTied": null
-    },
-    {
-      "position": "CB",
-      "player": "Rico Payton",
-      "jersey": "36",
       "code": "",
       "isAcquired": false,
       "isReserve": true,
@@ -1190,6 +1174,22 @@
       "pffPositionTotal": null,
       "pffPositionLabel": null,
       "pffTied": null
+    },
+    {
+      "position": "CB",
+      "player": "Greg Newsome II",
+      "jersey": "20",
+      "code": "",
+      "isAcquired": false,
+      "isReserve": true,
+      "reserveStatus": "DFR",
+      "pffGrade": 55.4,
+      "madden27Rating": 80,
+      "madden27Dev": "Star",
+      "pffPositionRank": 90,
+      "pffPositionTotal": 122,
+      "pffPositionLabel": "CB",
+      "pffTied": false
     }
   ]
 }

@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-29T20:34:11.816862+00:00",
-  "ourladsUpdatedAt": "2026-12-29T20:34:11.816862+00:00",
+  "generatedAt": "2027-01-01T20:44:30.123323+00:00",
+  "ourladsUpdatedAt": "2027-01-01T20:44:30.123323+00:00",
   "madden27UpdatedAt": "2026-12-02T16:09:50.999788+00:00",
   "pffUpdatedAt": "2026-09-03T03:39:31.345612+00:00",
   "team": "Cincinnati Bengals",
-  "offenseScheme": "11 - One RB, One TE (48%)",
+  "offenseScheme": "11 - One RB, One TE (54%)",
   "defenseScheme": "Base 4-3",
   "rows": [
     {
@@ -22,22 +22,6 @@
       "pffPositionTotal": 143,
       "pffPositionLabel": "WR",
       "pffTied": false
-    },
-    {
-      "position": "LWR",
-      "player": "Mitch Tinsley",
-      "jersey": "82",
-      "code": "P/Hou",
-      "isAcquired": true,
-      "isReserve": false,
-      "reserveStatus": null,
-      "pffGrade": null,
-      "madden27Rating": 69,
-      "madden27Dev": "Normal",
-      "pffPositionRank": null,
-      "pffPositionTotal": null,
-      "pffPositionLabel": null,
-      "pffTied": null
     },
     {
       "position": "RWR",
@@ -408,18 +392,6 @@
       "pffTied": null
     },
     {
-      "position": "RB",
-      "player": "Kendall Milton",
-      "jersey": "36",
-      "code": "SF24",
-      "isAcquired": false,
-      "isReserve": false,
-      "reserveStatus": null,
-      "pffGrade": null,
-      "madden27Rating": null,
-      "madden27Dev": null
-    },
-    {
       "position": "LDE",
       "player": "Myles Murphy",
       "jersey": "99",
@@ -461,7 +433,11 @@
       "reserveStatus": null,
       "pffGrade": null,
       "madden27Rating": null,
-      "madden27Dev": null
+      "madden27Dev": null,
+      "pffPositionRank": null,
+      "pffPositionTotal": null,
+      "pffPositionLabel": null,
+      "pffTied": null
     },
     {
       "position": "NT",
@@ -590,6 +566,18 @@
       "pffPositionTotal": 129,
       "pffPositionLabel": "ED",
       "pffTied": false
+    },
+    {
+      "position": "RDE",
+      "player": "Bud Dupree",
+      "jersey": "48",
+      "code": "SF26",
+      "isAcquired": false,
+      "isReserve": false,
+      "reserveStatus": null,
+      "pffGrade": null,
+      "madden27Rating": null,
+      "madden27Dev": null
     },
     {
       "position": "WLB",
@@ -745,7 +733,11 @@
       "reserveStatus": null,
       "pffGrade": null,
       "madden27Rating": null,
-      "madden27Dev": null
+      "madden27Dev": null,
+      "pffPositionRank": null,
+      "pffPositionTotal": null,
+      "pffPositionLabel": null,
+      "pffTied": null
     },
     {
       "position": "FS",
@@ -826,6 +818,18 @@
       "pffPositionTotal": 122,
       "pffPositionLabel": "CB",
       "pffTied": true
+    },
+    {
+      "position": "NB",
+      "player": "Jalen Davis",
+      "jersey": "35",
+      "code": "SF20",
+      "isAcquired": false,
+      "isReserve": false,
+      "reserveStatus": null,
+      "pffGrade": null,
+      "madden27Rating": null,
+      "madden27Dev": null
     },
     {
       "position": "PT",
@@ -917,22 +921,6 @@
       "reserveStatus": null,
       "pffGrade": null,
       "madden27Rating": 68,
-      "madden27Dev": "Normal",
-      "pffPositionRank": null,
-      "pffPositionTotal": null,
-      "pffPositionLabel": null,
-      "pffTied": null
-    },
-    {
-      "position": "PR",
-      "player": "Mitch Tinsley",
-      "jersey": "82",
-      "code": "P/Hou",
-      "isAcquired": true,
-      "isReserve": false,
-      "reserveStatus": null,
-      "pffGrade": null,
-      "madden27Rating": 69,
       "madden27Dev": "Normal",
       "pffPositionRank": null,
       "pffPositionTotal": null,

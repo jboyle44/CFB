@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-29T20:34:21.600747+00:00",
-  "ourladsUpdatedAt": "2026-12-29T20:34:21.600747+00:00",
+  "generatedAt": "2027-01-01T20:44:39.771860+00:00",
+  "ourladsUpdatedAt": "2027-01-01T20:44:39.771860+00:00",
   "madden27UpdatedAt": "2026-12-02T16:09:51.006704+00:00",
   "pffUpdatedAt": "2026-09-03T03:39:31.345612+00:00",
   "team": "Green Bay Packers",
-  "offenseScheme": "11 - One RB, One TE (61%)",
+  "offenseScheme": "11 - One RB, One TE (62%)",
   "defenseScheme": "Base 3-4",
   "rows": [
     {
@@ -153,22 +153,6 @@
     },
     {
       "position": "LG",
-      "player": "Travis Glover",
-      "jersey": "79",
-      "code": "24/6",
-      "isAcquired": false,
-      "isReserve": false,
-      "reserveStatus": null,
-      "pffGrade": null,
-      "madden27Rating": 64,
-      "madden27Dev": "Normal",
-      "pffPositionRank": null,
-      "pffPositionTotal": null,
-      "pffPositionLabel": null,
-      "pffTied": null
-    },
-    {
-      "position": "LG",
       "player": "Jager Burton",
       "jersey": "52",
       "code": "26/5",
@@ -233,19 +217,19 @@
     },
     {
       "position": "RG",
-      "player": "Aaron Banks",
-      "jersey": "65",
-      "code": "U/SF",
-      "isAcquired": true,
+      "player": "Travis Glover",
+      "jersey": "79",
+      "code": "24/6",
+      "isAcquired": false,
       "isReserve": false,
       "reserveStatus": null,
-      "pffGrade": 53.5,
-      "madden27Rating": 73,
+      "pffGrade": null,
+      "madden27Rating": 64,
       "madden27Dev": "Normal",
-      "pffPositionRank": 69,
-      "pffPositionTotal": 87,
-      "pffPositionLabel": "G",
-      "pffTied": false
+      "pffPositionRank": null,
+      "pffPositionTotal": null,
+      "pffPositionLabel": null,
+      "pffTied": null
     },
     {
       "position": "RG",
@@ -534,6 +518,22 @@
       "pffPositionTotal": null,
       "pffPositionLabel": "ED",
       "pffTied": false
+    },
+    {
+      "position": "LOLB",
+      "player": "Collin Oliver",
+      "jersey": "45",
+      "code": "25/5",
+      "isAcquired": false,
+      "isReserve": false,
+      "reserveStatus": null,
+      "pffGrade": null,
+      "madden27Rating": 70,
+      "madden27Dev": "Normal",
+      "pffPositionRank": null,
+      "pffPositionTotal": null,
+      "pffPositionLabel": null,
+      "pffTied": null
     },
     {
       "position": "WLB",
@@ -952,6 +952,22 @@
       "pffTied": null
     },
     {
+      "position": "OG",
+      "player": "Aaron Banks",
+      "jersey": "65",
+      "code": "",
+      "isAcquired": false,
+      "isReserve": true,
+      "reserveStatus": "IR",
+      "pffGrade": 53.5,
+      "madden27Rating": 73,
+      "madden27Dev": "Normal",
+      "pffPositionRank": 69,
+      "pffPositionTotal": 87,
+      "pffPositionLabel": "G",
+      "pffTied": false
+    },
+    {
       "position": "DE",
       "player": "Karl Brooks",
       "jersey": "94",
@@ -1110,22 +1126,6 @@
       "pffPositionTotal": 68,
       "pffPositionLabel": "TE",
       "pffTied": false
-    },
-    {
-      "position": "OLB",
-      "player": "Collin Oliver",
-      "jersey": "45",
-      "code": "",
-      "isAcquired": false,
-      "isReserve": true,
-      "reserveStatus": "DFR",
-      "pffGrade": null,
-      "madden27Rating": 70,
-      "madden27Dev": "Normal",
-      "pffPositionRank": null,
-      "pffPositionTotal": null,
-      "pffPositionLabel": null,
-      "pffTied": null
     }
   ]
 }

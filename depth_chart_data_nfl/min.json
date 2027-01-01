@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-29T20:34:23.503952+00:00",
-  "ourladsUpdatedAt": "2026-12-29T20:34:23.503952+00:00",
+  "generatedAt": "2027-01-01T20:44:41.709339+00:00",
+  "ourladsUpdatedAt": "2027-01-01T20:44:41.709339+00:00",
   "madden27UpdatedAt": "2026-12-02T16:09:51.018863+00:00",
   "pffUpdatedAt": "2026-09-03T03:39:31.345612+00:00",
   "team": "Minnesota Vikings",
-  "offenseScheme": "11 - One RB, One TE (58%)",
+  "offenseScheme": "11 - One RB, One TE (56%)",
   "defenseScheme": "Base 3-4",
   "rows": [
     {
@@ -310,22 +310,6 @@
       "pffPositionTotal": 45,
       "pffPositionLabel": "QB",
       "pffTied": true
-    },
-    {
-      "position": "QB",
-      "player": "Carson Wentz",
-      "jersey": "11",
-      "code": "U/KC",
-      "isAcquired": true,
-      "isReserve": false,
-      "reserveStatus": null,
-      "pffGrade": 50.0,
-      "madden27Rating": 68,
-      "madden27Dev": "Normal",
-      "pffPositionRank": 42,
-      "pffPositionTotal": 45,
-      "pffPositionLabel": "QB",
-      "pffTied": false
     },
     {
       "position": "QB",
@@ -1000,22 +984,6 @@
       "pffTied": null
     },
     {
-      "position": "OLB",
-      "player": "Bo Richter",
-      "jersey": "98",
-      "code": "",
-      "isAcquired": false,
-      "isReserve": true,
-      "reserveStatus": "IR",
-      "pffGrade": 61.1,
-      "madden27Rating": 69,
-      "madden27Dev": "Normal",
-      "pffPositionRank": null,
-      "pffPositionTotal": null,
-      "pffPositionLabel": "ED",
-      "pffTied": false
-    },
-    {
       "position": "RB",
       "player": "Demond Claiborne",
       "jersey": "21",
@@ -1141,6 +1109,22 @@
       "pffPositionRank": 20,
       "pffPositionTotal": 68,
       "pffPositionLabel": "TE",
+      "pffTied": false
+    },
+    {
+      "position": "OLB",
+      "player": "Bo Richter",
+      "jersey": "98",
+      "code": "",
+      "isAcquired": false,
+      "isReserve": true,
+      "reserveStatus": "DFR",
+      "pffGrade": 61.1,
+      "madden27Rating": 69,
+      "madden27Dev": "Normal",
+      "pffPositionRank": null,
+      "pffPositionTotal": null,
+      "pffPositionLabel": "ED",
       "pffTied": false
     }
   ]

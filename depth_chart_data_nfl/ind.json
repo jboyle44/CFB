@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-29T20:34:27.337895+00:00",
-  "ourladsUpdatedAt": "2026-12-29T20:34:27.337895+00:00",
+  "generatedAt": "2027-01-01T20:44:45.579344+00:00",
+  "ourladsUpdatedAt": "2027-01-01T20:44:45.579344+00:00",
   "madden27UpdatedAt": "2026-12-02T16:09:51.009546+00:00",
   "pffUpdatedAt": "2026-09-03T03:39:31.345612+00:00",
   "team": "Indianapolis Colts",
-  "offenseScheme": "11 - One RB, One TE (59%)",
+  "offenseScheme": "11 - One RB, One TE (62%)",
   "defenseScheme": "Base 4-3",
   "rows": [
     {
@@ -89,19 +89,19 @@
     },
     {
       "position": "LT",
-      "player": "Bernhard Raimann",
-      "jersey": "79",
-      "code": "22/3",
+      "player": "Luke Tenuta",
+      "jersey": "67",
+      "code": "SF25",
       "isAcquired": false,
       "isReserve": false,
       "reserveStatus": null,
-      "pffGrade": 82.0,
-      "madden27Rating": 86,
-      "madden27Dev": "Star",
-      "pffPositionRank": 13,
-      "pffPositionTotal": 95,
-      "pffPositionLabel": "T",
-      "pffTied": false
+      "pffGrade": null,
+      "madden27Rating": 62,
+      "madden27Dev": "Normal",
+      "pffPositionRank": null,
+      "pffPositionTotal": null,
+      "pffPositionLabel": null,
+      "pffTied": null
     },
     {
       "position": "LT",
@@ -230,22 +230,6 @@
       "pffPositionTotal": 95,
       "pffPositionLabel": "T",
       "pffTied": false
-    },
-    {
-      "position": "RT",
-      "player": "Luke Tenuta",
-      "jersey": "67",
-      "code": "SF25",
-      "isAcquired": false,
-      "isReserve": false,
-      "reserveStatus": null,
-      "pffGrade": null,
-      "madden27Rating": 62,
-      "madden27Dev": "Normal",
-      "pffPositionRank": null,
-      "pffPositionTotal": null,
-      "pffPositionLabel": null,
-      "pffTied": null
     },
     {
       "position": "TE",
@@ -566,6 +550,18 @@
       "pffPositionTotal": 129,
       "pffPositionLabel": "ED",
       "pffTied": false
+    },
+    {
+      "position": "RDE",
+      "player": "Mitchell Melton",
+      "jersey": "54",
+      "code": "CF26",
+      "isAcquired": false,
+      "isReserve": false,
+      "reserveStatus": null,
+      "pffGrade": null,
+      "madden27Rating": null,
+      "madden27Dev": null
     },
     {
       "position": "WLB",
@@ -1158,6 +1154,22 @@
       "pffPositionTotal": null,
       "pffPositionLabel": null,
       "pffTied": null
+    },
+    {
+      "position": "OT",
+      "player": "Bernhard Raimann",
+      "jersey": "79",
+      "code": "",
+      "isAcquired": false,
+      "isReserve": true,
+      "reserveStatus": "IR",
+      "pffGrade": 82.0,
+      "madden27Rating": 86,
+      "madden27Dev": "Star",
+      "pffPositionRank": 13,
+      "pffPositionTotal": 95,
+      "pffPositionLabel": "T",
+      "pffTied": false
     }
   ]
 }
