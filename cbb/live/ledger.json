@@ -67303,7 +67303,7 @@
    "tier": "lean",
    "tempo_flag": true,
    "stake": 0,
-   "locked_at": "2027-01-01T12:38:38.329950Z",
+   "locked_at": "2027-01-01T20:25:05.728954Z",
    "recorded_at": "2026-12-31T20:10:44.608545+00:00",
    "first_spread_home": -16.5,
    "first_edge": 0.03,
@@ -67336,7 +67336,7 @@
    "tier": "lean",
    "tempo_flag": false,
    "stake": 0,
-   "locked_at": "2027-01-01T12:38:38.329950Z",
+   "locked_at": "2027-01-01T20:25:05.728954Z",
    "recorded_at": "2026-12-31T20:10:44.608545+00:00",
    "first_spread_home": 1.5,
    "first_edge": 1.23,
@@ -67364,7 +67364,7 @@
    "tier": "lean",
    "tempo_flag": false,
    "stake": 0,
-   "locked_at": "2027-01-01T12:38:38.329950Z",
+   "locked_at": "2027-01-01T20:25:05.728954Z",
    "recorded_at": "2026-12-31T20:10:44.608545+00:00",
    "first_spread_home": 9.5,
    "first_edge": 0.6,
@@ -67448,7 +67448,7 @@
    "tier": "lean",
    "tempo_flag": false,
    "stake": 0,
-   "locked_at": "2027-01-01T12:38:38.329950Z",
+   "locked_at": "2027-01-01T20:25:05.728954Z",
    "recorded_at": "2027-01-01T12:39:22.358885+00:00",
    "first_spread_home": -1.5,
    "first_edge": 0.19,
@@ -67469,14 +67469,14 @@
    "away": "Charleston Southern",
    "neutral": false,
    "pick": "Longwood",
-   "pick_line": "Longwood -2.5",
-   "spread_home": -2.5,
+   "pick_line": "Longwood -4.5",
+   "spread_home": -4.5,
    "book": "Draft Kings",
-   "edge": 0.56,
+   "edge": 0.49,
    "tier": "lean",
    "tempo_flag": false,
    "stake": 0,
-   "locked_at": "2027-01-01T12:38:38.329950Z",
+   "locked_at": "2027-01-01T20:25:05.728954Z",
    "recorded_at": "2027-01-01T12:39:22.358885+00:00",
    "first_spread_home": -2.5,
    "first_edge": 0.56,
@@ -67487,9 +67487,1162 @@
      "at": "2027-01-01T12:38:38.329950Z",
      "spread_home": -2.5,
      "edge": 0.56
+    },
+    {
+     "at": "2027-01-01T20:25:05.728954Z",
+     "spread_home": -4.5,
+     "edge": 0.49
+    }
+   ]
+  },
+  "376339": {
+   "gameId": 376339,
+   "date": "2027-01-02T17:00:00.000Z",
+   "home": "Syracuse",
+   "away": "Georgia Tech",
+   "neutral": false,
+   "pick": "Syracuse",
+   "pick_line": "Syracuse -15.5",
+   "spread_home": -15.5,
+   "book": "Odds feed (2 books)",
+   "edge": 0.8,
+   "tier": "lean",
+   "tempo_flag": false,
+   "stake": 0,
+   "locked_at": "2027-01-01T20:25:05.728954Z",
+   "recorded_at": "2027-01-01T20:25:57.439525+00:00",
+   "first_spread_home": -15.5,
+   "first_edge": 0.8,
+   "first_at": "2027-01-01T20:25:05.728954Z",
+   "first_pick_line": "Syracuse -15.5",
+   "line_history": [
+    {
+     "at": "2027-01-01T20:25:05.728954Z",
+     "spread_home": -15.5,
+     "edge": 0.8
+    }
+   ]
+  },
+  "373373": {
+   "gameId": 373373,
+   "date": "2027-01-02T17:00:00.000Z",
+   "home": "Campbell",
+   "away": "Towson",
+   "neutral": false,
+   "pick": "Towson",
+   "pick_line": "Towson +1.0",
+   "spread_home": -1.0,
+   "book": "Odds feed (2 books)",
+   "edge": 0.07,
+   "tier": "lean",
+   "tempo_flag": false,
+   "stake": 0,
+   "locked_at": "2027-01-01T20:25:05.728954Z",
+   "recorded_at": "2027-01-01T20:25:57.439525+00:00",
+   "first_spread_home": -1.0,
+   "first_edge": 0.07,
+   "first_at": "2027-01-01T20:25:05.728954Z",
+   "first_pick_line": "Towson +1.0",
+   "line_history": [
+    {
+     "at": "2027-01-01T20:25:05.728954Z",
+     "spread_home": -1.0,
+     "edge": 0.07
+    }
+   ]
+  },
+  "376306": {
+   "gameId": 376306,
+   "date": "2027-01-02T17:00:00.000Z",
+   "home": "Cincinnati",
+   "away": "Texas Tech",
+   "neutral": false,
+   "pick": "Texas Tech",
+   "pick_line": "Texas Tech +1.5",
+   "spread_home": -1.5,
+   "book": "Draft Kings",
+   "edge": 0.99,
+   "tier": "lean",
+   "tempo_flag": false,
+   "stake": 0,
+   "locked_at": "2027-01-01T20:25:05.728954Z",
+   "recorded_at": "2027-01-01T20:25:57.439525+00:00",
+   "first_spread_home": -1.5,
+   "first_edge": 0.99,
+   "first_at": "2027-01-01T20:25:05.728954Z",
+   "first_pick_line": "Texas Tech +1.5",
+   "line_history": [
+    {
+     "at": "2027-01-01T20:25:05.728954Z",
+     "spread_home": -1.5,
+     "edge": 0.99
+    }
+   ]
+  },
+  "376308": {
+   "gameId": 376308,
+   "date": "2027-01-02T17:00:00.000Z",
+   "home": "Baylor",
+   "away": "Kansas State",
+   "neutral": false,
+   "pick": "Baylor",
+   "pick_line": "Baylor -15.5",
+   "spread_home": -15.5,
+   "book": "Draft Kings",
+   "edge": 0.08,
+   "tier": "lean",
+   "tempo_flag": false,
+   "stake": 0,
+   "locked_at": "2027-01-01T20:25:05.728954Z",
+   "recorded_at": "2027-01-01T20:25:57.439525+00:00",
+   "first_spread_home": -15.5,
+   "first_edge": 0.08,
+   "first_at": "2027-01-01T20:25:05.728954Z",
+   "first_pick_line": "Baylor -15.5",
+   "line_history": [
+    {
+     "at": "2027-01-01T20:25:05.728954Z",
+     "spread_home": -15.5,
+     "edge": 0.08
+    }
+   ]
+  },
+  "376317": {
+   "gameId": 376317,
+   "date": "2027-01-02T17:00:00.000Z",
+   "home": "Purdue",
+   "away": "Rutgers",
+   "neutral": false,
+   "pick": "Purdue",
+   "pick_line": "Purdue -8.0",
+   "spread_home": -8.0,
+   "book": "Odds feed (2 books)",
+   "edge": 0.97,
+   "tier": "lean",
+   "tempo_flag": false,
+   "stake": 0,
+   "locked_at": "2027-01-01T20:25:05.728954Z",
+   "recorded_at": "2027-01-01T20:25:57.439525+00:00",
+   "first_spread_home": -8.0,
+   "first_edge": 0.97,
+   "first_at": "2027-01-01T20:25:05.728954Z",
+   "first_pick_line": "Purdue -8.0",
+   "line_history": [
+    {
+     "at": "2027-01-01T20:25:05.728954Z",
+     "spread_home": -8.0,
+     "edge": 0.97
+    }
+   ]
+  },
+  "376322": {
+   "gameId": 376322,
+   "date": "2027-01-02T17:00:00.000Z",
+   "home": "Iowa",
+   "away": "Ohio State",
+   "neutral": false,
+   "pick": "Ohio State",
+   "pick_line": "Ohio State +3.0",
+   "spread_home": -3.0,
+   "book": "Odds feed (2 books)",
+   "edge": 0.79,
+   "tier": "lean",
+   "tempo_flag": false,
+   "stake": 0,
+   "locked_at": "2027-01-01T20:25:05.728954Z",
+   "recorded_at": "2027-01-01T20:25:57.439525+00:00",
+   "first_spread_home": -3.0,
+   "first_edge": 0.79,
+   "first_at": "2027-01-01T20:25:05.728954Z",
+   "first_pick_line": "Ohio State +3.0",
+   "line_history": [
+    {
+     "at": "2027-01-01T20:25:05.728954Z",
+     "spread_home": -3.0,
+     "edge": 0.79
+    }
+   ]
+  },
+  "376311": {
+   "gameId": 376311,
+   "date": "2027-01-02T17:00:00.000Z",
+   "home": "Iowa State",
+   "away": "Arizona",
+   "neutral": false,
+   "pick": "Iowa State",
+   "pick_line": "Iowa State -1.5",
+   "spread_home": -1.5,
+   "book": "Draft Kings",
+   "edge": 1.27,
+   "tier": "play",
+   "tempo_flag": false,
+   "stake": 1,
+   "locked_at": "2027-01-01T20:25:05.728954Z",
+   "recorded_at": "2027-01-01T20:25:57.439525+00:00",
+   "first_spread_home": -1.5,
+   "first_edge": 1.27,
+   "first_at": "2027-01-01T20:25:05.728954Z",
+   "first_pick_line": "Iowa State -1.5",
+   "line_history": [
+    {
+     "at": "2027-01-01T20:25:05.728954Z",
+     "spread_home": -1.5,
+     "edge": 1.27
+    }
+   ]
+  },
+  "376333": {
+   "gameId": 376333,
+   "date": "2027-01-02T17:00:00.000Z",
+   "home": "Xavier",
+   "away": "Seton Hall",
+   "neutral": false,
+   "pick": "Xavier",
+   "pick_line": "Xavier -7.5",
+   "spread_home": -7.5,
+   "book": "Odds feed (2 books)",
+   "edge": 1.36,
+   "tier": "play",
+   "tempo_flag": false,
+   "stake": 1,
+   "locked_at": "2027-01-01T20:25:05.728954Z",
+   "recorded_at": "2027-01-01T20:25:57.439525+00:00",
+   "first_spread_home": -7.5,
+   "first_edge": 1.36,
+   "first_at": "2027-01-01T20:25:05.728954Z",
+   "first_pick_line": "Xavier -7.5",
+   "line_history": [
+    {
+     "at": "2027-01-01T20:25:05.728954Z",
+     "spread_home": -7.5,
+     "edge": 1.36
+    }
+   ]
+  },
+  "378339": {
+   "gameId": 378339,
+   "date": "2027-01-02T17:30:00.000Z",
+   "home": "VCU",
+   "away": "Duquesne",
+   "neutral": false,
+   "pick": "VCU",
+   "pick_line": "VCU -14.5",
+   "spread_home": -14.5,
+   "book": "Odds feed (2 books)",
+   "edge": 0.17,
+   "tier": "lean",
+   "tempo_flag": false,
+   "stake": 0,
+   "locked_at": "2027-01-01T20:25:05.728954Z",
+   "recorded_at": "2027-01-01T20:25:57.439525+00:00",
+   "first_spread_home": -14.5,
+   "first_edge": 0.17,
+   "first_at": "2027-01-01T20:25:05.728954Z",
+   "first_pick_line": "VCU -14.5",
+   "line_history": [
+    {
+     "at": "2027-01-01T20:25:05.728954Z",
+     "spread_home": -14.5,
+     "edge": 0.17
+    }
+   ]
+  },
+  "373379": {
+   "gameId": 373379,
+   "date": "2027-01-02T18:00:00.000Z",
+   "home": "Ole Miss",
+   "away": "Georgia",
+   "neutral": false,
+   "pick": "Ole Miss",
+   "pick_line": "Ole Miss -8.5",
+   "spread_home": -8.5,
+   "book": "Draft Kings",
+   "edge": 1.03,
+   "tier": "lean",
+   "tempo_flag": false,
+   "stake": 0,
+   "locked_at": "2027-01-01T20:25:05.728954Z",
+   "recorded_at": "2027-01-01T20:25:57.439525+00:00",
+   "first_spread_home": -8.5,
+   "first_edge": 1.03,
+   "first_at": "2027-01-01T20:25:05.728954Z",
+   "first_pick_line": "Ole Miss -8.5",
+   "line_history": [
+    {
+     "at": "2027-01-01T20:25:05.728954Z",
+     "spread_home": -8.5,
+     "edge": 1.03
+    }
+   ]
+  },
+  "376340": {
+   "gameId": 376340,
+   "date": "2027-01-02T18:00:00.000Z",
+   "home": "NC State",
+   "away": "Clemson",
+   "neutral": false,
+   "pick": "Clemson",
+   "pick_line": "Clemson +8.0",
+   "spread_home": -8.0,
+   "book": "Odds feed (2 books)",
+   "edge": 0.03,
+   "tier": "lean",
+   "tempo_flag": false,
+   "stake": 0,
+   "locked_at": "2027-01-01T20:25:05.728954Z",
+   "recorded_at": "2027-01-01T20:25:57.439525+00:00",
+   "first_spread_home": -8.0,
+   "first_edge": 0.03,
+   "first_at": "2027-01-01T20:25:05.728954Z",
+   "first_pick_line": "Clemson +8.0",
+   "line_history": [
+    {
+     "at": "2027-01-01T20:25:05.728954Z",
+     "spread_home": -8.0,
+     "edge": 0.03
+    }
+   ]
+  },
+  "376304": {
+   "gameId": 376304,
+   "date": "2027-01-02T18:30:00.000Z",
+   "home": "Kansas",
+   "away": "West Virginia",
+   "neutral": false,
+   "pick": "West Virginia",
+   "pick_line": "West Virginia +8.5",
+   "spread_home": -8.5,
+   "book": "Draft Kings",
+   "edge": 0.39,
+   "tier": "lean",
+   "tempo_flag": true,
+   "stake": 0,
+   "locked_at": "2027-01-01T20:25:05.728954Z",
+   "recorded_at": "2027-01-01T20:25:57.439525+00:00",
+   "first_spread_home": -8.5,
+   "first_edge": 0.39,
+   "first_at": "2027-01-01T20:25:05.728954Z",
+   "first_pick_line": "West Virginia +8.5",
+   "line_history": [
+    {
+     "at": "2027-01-01T20:25:05.728954Z",
+     "spread_home": -8.5,
+     "edge": 0.39
+    }
+   ]
+  },
+  "376341": {
+   "gameId": 376341,
+   "date": "2027-01-02T19:00:00.000Z",
+   "home": "Pittsburgh",
+   "away": "Miami",
+   "neutral": false,
+   "pick": "Pittsburgh",
+   "pick_line": "Pittsburgh +5.5",
+   "spread_home": 5.5,
+   "book": "Odds feed (3 books)",
+   "edge": 0.32,
+   "tier": "lean",
+   "tempo_flag": false,
+   "stake": 0,
+   "locked_at": "2027-01-01T20:25:05.728954Z",
+   "recorded_at": "2027-01-01T20:25:57.439525+00:00",
+   "first_spread_home": 5.5,
+   "first_edge": 0.32,
+   "first_at": "2027-01-01T20:25:05.728954Z",
+   "first_pick_line": "Pittsburgh +5.5",
+   "line_history": [
+    {
+     "at": "2027-01-01T20:25:05.728954Z",
+     "spread_home": 5.5,
+     "edge": 0.32
+    }
+   ]
+  },
+  "376324": {
+   "gameId": 376324,
+   "date": "2027-01-02T19:00:00.000Z",
+   "home": "Indiana",
+   "away": "USC",
+   "neutral": false,
+   "pick": "Indiana",
+   "pick_line": "Indiana -6.5",
+   "spread_home": -6.5,
+   "book": "Draft Kings",
+   "edge": 0.45,
+   "tier": "lean",
+   "tempo_flag": false,
+   "stake": 0,
+   "locked_at": "2027-01-01T20:25:05.728954Z",
+   "recorded_at": "2027-01-01T20:25:57.439525+00:00",
+   "first_spread_home": -6.5,
+   "first_edge": 0.45,
+   "first_at": "2027-01-01T20:25:05.728954Z",
+   "first_pick_line": "Indiana -6.5",
+   "line_history": [
+    {
+     "at": "2027-01-01T20:25:05.728954Z",
+     "spread_home": -6.5,
+     "edge": 0.45
+    }
+   ]
+  },
+  "376334": {
+   "gameId": 376334,
+   "date": "2027-01-02T19:00:00.000Z",
+   "home": "DePaul",
+   "away": "Providence",
+   "neutral": false,
+   "pick": "Providence",
+   "pick_line": "Providence +1.0",
+   "spread_home": -1.0,
+   "book": "Odds feed (2 books)",
+   "edge": 0.56,
+   "tier": "lean",
+   "tempo_flag": false,
+   "stake": 0,
+   "locked_at": "2027-01-01T20:25:05.728954Z",
+   "recorded_at": "2027-01-01T20:25:57.439525+00:00",
+   "first_spread_home": -1.0,
+   "first_edge": 0.56,
+   "first_at": "2027-01-01T20:25:05.728954Z",
+   "first_pick_line": "Providence +1.0",
+   "line_history": [
+    {
+     "at": "2027-01-01T20:25:05.728954Z",
+     "spread_home": -1.0,
+     "edge": 0.56
+    }
+   ]
+  },
+  "376318": {
+   "gameId": 376318,
+   "date": "2027-01-02T19:00:00.000Z",
+   "home": "Penn State",
+   "away": "Oregon",
+   "neutral": false,
+   "pick": "Oregon",
+   "pick_line": "Oregon -2.0",
+   "spread_home": 2.0,
+   "book": "Odds feed (2 books)",
+   "edge": 0.22,
+   "tier": "lean",
+   "tempo_flag": false,
+   "stake": 0,
+   "locked_at": "2027-01-01T20:25:05.728954Z",
+   "recorded_at": "2027-01-01T20:25:57.439525+00:00",
+   "first_spread_home": 2.0,
+   "first_edge": 0.22,
+   "first_at": "2027-01-01T20:25:05.728954Z",
+   "first_pick_line": "Oregon -2.0",
+   "line_history": [
+    {
+     "at": "2027-01-01T20:25:05.728954Z",
+     "spread_home": 2.0,
+     "edge": 0.22
+    }
+   ]
+  },
+  "376320": {
+   "gameId": 376320,
+   "date": "2027-01-02T19:00:00.000Z",
+   "home": "Michigan",
+   "away": "Washington",
+   "neutral": false,
+   "pick": "Michigan",
+   "pick_line": "Michigan -12.5",
+   "spread_home": -12.5,
+   "book": "Odds feed (2 books)",
+   "edge": 0.93,
+   "tier": "lean",
+   "tempo_flag": true,
+   "stake": 0,
+   "locked_at": "2027-01-01T20:25:05.728954Z",
+   "recorded_at": "2027-01-01T20:25:57.439525+00:00",
+   "first_spread_home": -12.5,
+   "first_edge": 0.93,
+   "first_at": "2027-01-01T20:25:05.728954Z",
+   "first_pick_line": "Michigan -12.5",
+   "line_history": [
+    {
+     "at": "2027-01-01T20:25:05.728954Z",
+     "spread_home": -12.5,
+     "edge": 0.93
+    }
+   ]
+  },
+  "376344": {
+   "gameId": 376344,
+   "date": "2027-01-02T19:15:00.000Z",
+   "home": "Duke",
+   "away": "California",
+   "neutral": false,
+   "pick": "Duke",
+   "pick_line": "Duke -16.5",
+   "spread_home": -16.5,
+   "book": "Draft Kings",
+   "edge": 0.04,
+   "tier": "lean",
+   "tempo_flag": false,
+   "stake": 0,
+   "locked_at": "2027-01-01T20:25:05.728954Z",
+   "recorded_at": "2027-01-01T20:25:57.439525+00:00",
+   "first_spread_home": -16.5,
+   "first_edge": 0.04,
+   "first_at": "2027-01-01T20:25:05.728954Z",
+   "first_pick_line": "Duke -16.5",
+   "line_history": [
+    {
+     "at": "2027-01-01T20:25:05.728954Z",
+     "spread_home": -16.5,
+     "edge": 0.04
+    }
+   ]
+  },
+  "378340": {
+   "gameId": 378340,
+   "date": "2027-01-02T19:30:00.000Z",
+   "home": "Davidson",
+   "away": "Dayton",
+   "neutral": false,
+   "pick": "Dayton",
+   "pick_line": "Dayton +5.5",
+   "spread_home": -5.5,
+   "book": "Odds feed (2 books)",
+   "edge": 0.85,
+   "tier": "lean",
+   "tempo_flag": false,
+   "stake": 0,
+   "locked_at": "2027-01-01T20:25:05.728954Z",
+   "recorded_at": "2027-01-01T20:25:57.439525+00:00",
+   "first_spread_home": -5.5,
+   "first_edge": 0.85,
+   "first_at": "2027-01-01T20:25:05.728954Z",
+   "first_pick_line": "Dayton +5.5",
+   "line_history": [
+    {
+     "at": "2027-01-01T20:25:05.728954Z",
+     "spread_home": -5.5,
+     "edge": 0.85
+    }
+   ]
+  },
+  "376338": {
+   "gameId": 376338,
+   "date": "2027-01-02T20:30:00.000Z",
+   "home": "Wake Forest",
+   "away": "Virginia Tech",
+   "neutral": false,
+   "pick": "Virginia Tech",
+   "pick_line": "Virginia Tech +1.5",
+   "spread_home": -1.5,
+   "book": "Odds feed (1 books)",
+   "edge": 0.9,
+   "tier": "lean",
+   "tempo_flag": false,
+   "stake": 0,
+   "locked_at": "2027-01-01T20:25:05.728954Z",
+   "recorded_at": "2027-01-01T20:25:57.439525+00:00",
+   "first_spread_home": -1.5,
+   "first_edge": 0.9,
+   "first_at": "2027-01-01T20:25:05.728954Z",
+   "first_pick_line": "Virginia Tech +1.5",
+   "line_history": [
+    {
+     "at": "2027-01-01T20:25:05.728954Z",
+     "spread_home": -1.5,
+     "edge": 0.9
+    }
+   ]
+  },
+  "373383": {
+   "gameId": 373383,
+   "date": "2027-01-02T20:30:00.000Z",
+   "home": "LSU",
+   "away": "South Carolina",
+   "neutral": false,
+   "pick": "South Carolina",
+   "pick_line": "South Carolina +12.5",
+   "spread_home": -12.5,
+   "book": "Draft Kings",
+   "edge": 0.39,
+   "tier": "lean",
+   "tempo_flag": true,
+   "stake": 0,
+   "locked_at": "2027-01-01T20:25:05.728954Z",
+   "recorded_at": "2027-01-01T20:25:57.439525+00:00",
+   "first_spread_home": -12.5,
+   "first_edge": 0.39,
+   "first_at": "2027-01-01T20:25:05.728954Z",
+   "first_pick_line": "South Carolina +12.5",
+   "line_history": [
+    {
+     "at": "2027-01-01T20:25:05.728954Z",
+     "spread_home": -12.5,
+     "edge": 0.39
+    }
+   ]
+  },
+  "376319": {
+   "gameId": 376319,
+   "date": "2027-01-02T20:45:00.000Z",
+   "home": "Nebraska",
+   "away": "Michigan State",
+   "neutral": false,
+   "pick": "Michigan State",
+   "pick_line": "Michigan State +3.5",
+   "spread_home": -3.5,
+   "book": "Draft Kings",
+   "edge": 0.63,
+   "tier": "lean",
+   "tempo_flag": false,
+   "stake": 0,
+   "locked_at": "2027-01-01T20:25:05.728954Z",
+   "recorded_at": "2027-01-01T20:25:57.439525+00:00",
+   "first_spread_home": -3.5,
+   "first_edge": 0.63,
+   "first_at": "2027-01-01T20:25:05.728954Z",
+   "first_pick_line": "Michigan State +3.5",
+   "line_history": [
+    {
+     "at": "2027-01-01T20:25:05.728954Z",
+     "spread_home": -3.5,
+     "edge": 0.63
+    }
+   ]
+  },
+  "376337": {
+   "gameId": 376337,
+   "date": "2027-01-02T21:00:00.000Z",
+   "home": "Boston College",
+   "away": "North Carolina",
+   "neutral": false,
+   "pick": "Boston College",
+   "pick_line": "Boston College +1.5",
+   "spread_home": 1.5,
+   "book": "Odds feed (1 books)",
+   "edge": 2.35,
+   "tier": "strong",
+   "tempo_flag": false,
+   "stake": 2,
+   "locked_at": "2027-01-01T20:25:05.728954Z",
+   "recorded_at": "2027-01-01T20:25:57.439525+00:00",
+   "first_spread_home": 1.5,
+   "first_edge": 2.35,
+   "first_at": "2027-01-01T20:25:05.728954Z",
+   "first_pick_line": "Boston College +1.5",
+   "line_history": [
+    {
+     "at": "2027-01-01T20:25:05.728954Z",
+     "spread_home": 1.5,
+     "edge": 2.35
+    }
+   ]
+  },
+  "376305": {
+   "gameId": 376305,
+   "date": "2027-01-02T21:00:00.000Z",
+   "home": "UCF",
+   "away": "Utah",
+   "neutral": false,
+   "pick": "Utah",
+   "pick_line": "Utah +11.5",
+   "spread_home": -11.5,
+   "book": "Draft Kings",
+   "edge": 2.02,
+   "tier": "strong",
+   "tempo_flag": false,
+   "stake": 2,
+   "locked_at": "2027-01-01T20:25:05.728954Z",
+   "recorded_at": "2027-01-01T20:25:57.439525+00:00",
+   "first_spread_home": -11.5,
+   "first_edge": 2.02,
+   "first_at": "2027-01-01T20:25:05.728954Z",
+   "first_pick_line": "Utah +11.5",
+   "line_history": [
+    {
+     "at": "2027-01-01T20:25:05.728954Z",
+     "spread_home": -11.5,
+     "edge": 2.02
+    }
+   ]
+  },
+  "373381": {
+   "gameId": 373381,
+   "date": "2027-01-02T21:00:00.000Z",
+   "home": "Oklahoma",
+   "away": "Kentucky",
+   "neutral": false,
+   "pick": "Oklahoma",
+   "pick_line": "Oklahoma +1.5",
+   "spread_home": 1.5,
+   "book": "Draft Kings",
+   "edge": 1.04,
+   "tier": "lean",
+   "tempo_flag": false,
+   "stake": 0,
+   "locked_at": "2027-01-01T20:25:05.728954Z",
+   "recorded_at": "2027-01-01T20:25:57.439525+00:00",
+   "first_spread_home": 1.5,
+   "first_edge": 1.04,
+   "first_at": "2027-01-01T20:25:05.728954Z",
+   "first_pick_line": "Oklahoma +1.5",
+   "line_history": [
+    {
+     "at": "2027-01-01T20:25:05.728954Z",
+     "spread_home": 1.5,
+     "edge": 1.04
+    }
+   ]
+  },
+  "373384": {
+   "gameId": 373384,
+   "date": "2027-01-02T21:00:00.000Z",
+   "home": "Arkansas",
+   "away": "Missouri",
+   "neutral": false,
+   "pick": "Arkansas",
+   "pick_line": "Arkansas -7.5",
+   "spread_home": -7.5,
+   "book": "Draft Kings",
+   "edge": 0.04,
+   "tier": "lean",
+   "tempo_flag": false,
+   "stake": 0,
+   "locked_at": "2027-01-01T20:25:05.728954Z",
+   "recorded_at": "2027-01-01T20:25:57.439525+00:00",
+   "first_spread_home": -7.5,
+   "first_edge": 0.04,
+   "first_at": "2027-01-01T20:25:05.728954Z",
+   "first_pick_line": "Arkansas -7.5",
+   "line_history": [
+    {
+     "at": "2027-01-01T20:25:05.728954Z",
+     "spread_home": -7.5,
+     "edge": 0.04
+    }
+   ]
+  },
+  "373358": {
+   "gameId": 373358,
+   "date": "2027-01-02T22:00:00.000Z",
+   "home": "San Jos\u00e9 State",
+   "away": "Hawai'i",
+   "neutral": false,
+   "pick": "Hawai'i",
+   "pick_line": "Hawai'i +3.5",
+   "spread_home": -3.5,
+   "book": "Odds feed (1 books)",
+   "edge": 1.12,
+   "tier": "lean",
+   "tempo_flag": false,
+   "stake": 0,
+   "locked_at": "2027-01-01T20:25:05.728954Z",
+   "recorded_at": "2027-01-01T20:25:57.439525+00:00",
+   "first_spread_home": -3.5,
+   "first_edge": 1.12,
+   "first_at": "2027-01-01T20:25:05.728954Z",
+   "first_pick_line": "Hawai'i +3.5",
+   "line_history": [
+    {
+     "at": "2027-01-01T20:25:05.728954Z",
+     "spread_home": -3.5,
+     "edge": 1.12
+    }
+   ]
+  },
+  "373382": {
+   "gameId": 373382,
+   "date": "2027-01-02T23:00:00.000Z",
+   "home": "Mississippi State",
+   "away": "Alabama",
+   "neutral": false,
+   "pick": "Mississippi State",
+   "pick_line": "Mississippi State +1.5",
+   "spread_home": 1.5,
+   "book": "Draft Kings",
+   "edge": 0.93,
+   "tier": "lean",
+   "tempo_flag": false,
+   "stake": 0,
+   "locked_at": "2027-01-01T20:25:05.728954Z",
+   "recorded_at": "2027-01-01T20:25:57.439525+00:00",
+   "first_spread_home": 1.5,
+   "first_edge": 0.93,
+   "first_at": "2027-01-01T20:25:05.728954Z",
+   "first_pick_line": "Mississippi State +1.5",
+   "line_history": [
+    {
+     "at": "2027-01-01T20:25:05.728954Z",
+     "spread_home": 1.5,
+     "edge": 0.93
+    }
+   ]
+  },
+  "376343": {
+   "gameId": 376343,
+   "date": "2027-01-02T23:00:00.000Z",
+   "home": "Louisville",
+   "away": "Stanford",
+   "neutral": false,
+   "pick": "Stanford",
+   "pick_line": "Stanford +11.5",
+   "spread_home": -11.5,
+   "book": "Odds feed (1 books)",
+   "edge": 0.3,
+   "tier": "lean",
+   "tempo_flag": true,
+   "stake": 0,
+   "locked_at": "2027-01-01T20:25:05.728954Z",
+   "recorded_at": "2027-01-01T20:25:57.439525+00:00",
+   "first_spread_home": -11.5,
+   "first_edge": 0.3,
+   "first_at": "2027-01-01T20:25:05.728954Z",
+   "first_pick_line": "Stanford +11.5",
+   "line_history": [
+    {
+     "at": "2027-01-01T20:25:05.728954Z",
+     "spread_home": -11.5,
+     "edge": 0.3
+    }
+   ]
+  },
+  "376342": {
+   "gameId": 376342,
+   "date": "2027-01-02T23:00:00.000Z",
+   "home": "Virginia",
+   "away": "SMU",
+   "neutral": false,
+   "pick": "Virginia",
+   "pick_line": "Virginia -13.5",
+   "spread_home": -13.5,
+   "book": "Odds feed (1 books)",
+   "edge": 1.26,
+   "tier": "play",
+   "tempo_flag": false,
+   "stake": 1,
+   "locked_at": "2027-01-01T20:25:05.728954Z",
+   "recorded_at": "2027-01-01T20:25:57.439525+00:00",
+   "first_spread_home": -13.5,
+   "first_edge": 1.26,
+   "first_at": "2027-01-01T20:25:05.728954Z",
+   "first_pick_line": "Virginia -13.5",
+   "line_history": [
+    {
+     "at": "2027-01-01T20:25:05.728954Z",
+     "spread_home": -13.5,
+     "edge": 1.26
+    }
+   ]
+  },
+  "376321": {
+   "gameId": 376321,
+   "date": "2027-01-02T23:00:00.000Z",
+   "home": "Maryland",
+   "away": "UCLA",
+   "neutral": false,
+   "pick": "Maryland",
+   "pick_line": "Maryland +5.5",
+   "spread_home": 5.5,
+   "book": "Odds feed (1 books)",
+   "edge": 0.96,
+   "tier": "lean",
+   "tempo_flag": false,
+   "stake": 0,
+   "locked_at": "2027-01-01T20:25:05.728954Z",
+   "recorded_at": "2027-01-01T20:25:57.439525+00:00",
+   "first_spread_home": 5.5,
+   "first_edge": 0.96,
+   "first_at": "2027-01-01T20:25:05.728954Z",
+   "first_pick_line": "Maryland +5.5",
+   "line_history": [
+    {
+     "at": "2027-01-01T20:25:05.728954Z",
+     "spread_home": 5.5,
+     "edge": 0.96
+    }
+   ]
+  },
+  "373377": {
+   "gameId": 373377,
+   "date": "2027-01-02T23:00:00.000Z",
+   "home": "Texas",
+   "away": "Florida",
+   "neutral": false,
+   "pick": "Florida",
+   "pick_line": "Florida +2.5",
+   "spread_home": -2.5,
+   "book": "Draft Kings",
+   "edge": 1.41,
+   "tier": "play",
+   "tempo_flag": false,
+   "stake": 1,
+   "locked_at": "2027-01-01T20:25:05.728954Z",
+   "recorded_at": "2027-01-01T20:25:57.439525+00:00",
+   "first_spread_home": -2.5,
+   "first_edge": 1.41,
+   "first_at": "2027-01-01T20:25:05.728954Z",
+   "first_pick_line": "Florida +2.5",
+   "line_history": [
+    {
+     "at": "2027-01-01T20:25:05.728954Z",
+     "spread_home": -2.5,
+     "edge": 1.41
+    }
+   ]
+  },
+  "376350": {
+   "gameId": 376350,
+   "date": "2027-01-03T00:00:00.000Z",
+   "home": "Pacific",
+   "away": "Santa Clara",
+   "neutral": false,
+   "pick": "Pacific",
+   "pick_line": "Pacific +5.5",
+   "spread_home": 5.5,
+   "book": "Odds feed (1 books)",
+   "edge": 0.29,
+   "tier": "lean",
+   "tempo_flag": false,
+   "stake": 0,
+   "locked_at": "2027-01-01T20:25:05.728954Z",
+   "recorded_at": "2027-01-01T20:25:57.439525+00:00",
+   "first_spread_home": 5.5,
+   "first_edge": 0.29,
+   "first_at": "2027-01-01T20:25:05.728954Z",
+   "first_pick_line": "Pacific +5.5",
+   "line_history": [
+    {
+     "at": "2027-01-01T20:25:05.728954Z",
+     "spread_home": 5.5,
+     "edge": 0.29
+    }
+   ]
+  },
+  "376323": {
+   "gameId": 376323,
+   "date": "2027-01-03T01:00:00.000Z",
+   "home": "Wisconsin",
+   "away": "Illinois",
+   "neutral": false,
+   "pick": "Wisconsin",
+   "pick_line": "Wisconsin +14.5",
+   "spread_home": 14.5,
+   "book": "Odds feed (1 books)",
+   "edge": 1.87,
+   "tier": "play",
+   "tempo_flag": true,
+   "stake": 1,
+   "locked_at": "2027-01-01T20:25:05.728954Z",
+   "recorded_at": "2027-01-01T20:25:57.439525+00:00",
+   "first_spread_home": 14.5,
+   "first_edge": 1.87,
+   "first_at": "2027-01-01T20:25:05.728954Z",
+   "first_pick_line": "Wisconsin +14.5",
+   "line_history": [
+    {
+     "at": "2027-01-01T20:25:05.728954Z",
+     "spread_home": 14.5,
+     "edge": 1.87
+    }
+   ]
+  },
+  "376307": {
+   "gameId": 376307,
+   "date": "2027-01-03T01:00:00.000Z",
+   "home": "Houston",
+   "away": "TCU",
+   "neutral": false,
+   "pick": "Houston",
+   "pick_line": "Houston -13.5",
+   "spread_home": -13.5,
+   "book": "Draft Kings",
+   "edge": 0.05,
+   "tier": "lean",
+   "tempo_flag": false,
+   "stake": 0,
+   "locked_at": "2027-01-01T20:25:05.728954Z",
+   "recorded_at": "2027-01-01T20:25:57.439525+00:00",
+   "first_spread_home": -13.5,
+   "first_edge": 0.05,
+   "first_at": "2027-01-01T20:25:05.728954Z",
+   "first_pick_line": "Houston -13.5",
+   "line_history": [
+    {
+     "at": "2027-01-01T20:25:05.728954Z",
+     "spread_home": -13.5,
+     "edge": 0.05
+    }
+   ]
+  },
+  "376309": {
+   "gameId": 376309,
+   "date": "2027-01-03T01:00:00.000Z",
+   "home": "Oklahoma State",
+   "away": "Colorado",
+   "neutral": false,
+   "pick": "Colorado",
+   "pick_line": "Colorado +12.5",
+   "spread_home": -12.5,
+   "book": "Draft Kings",
+   "edge": 0.36,
+   "tier": "lean",
+   "tempo_flag": true,
+   "stake": 0,
+   "locked_at": "2027-01-01T20:25:05.728954Z",
+   "recorded_at": "2027-01-01T20:25:57.439525+00:00",
+   "first_spread_home": -12.5,
+   "first_edge": 0.36,
+   "first_at": "2027-01-01T20:25:05.728954Z",
+   "first_pick_line": "Colorado +12.5",
+   "line_history": [
+    {
+     "at": "2027-01-01T20:25:05.728954Z",
+     "spread_home": -12.5,
+     "edge": 0.36
+    }
+   ]
+  },
+  "373378": {
+   "gameId": 373378,
+   "date": "2027-01-03T01:00:00.000Z",
+   "home": "Tennessee",
+   "away": "Vanderbilt",
+   "neutral": false,
+   "pick": "Vanderbilt",
+   "pick_line": "Vanderbilt -2.5",
+   "spread_home": 2.5,
+   "book": "Draft Kings",
+   "edge": 1.52,
+   "tier": "play",
+   "tempo_flag": false,
+   "stake": 1,
+   "locked_at": "2027-01-01T20:25:05.728954Z",
+   "recorded_at": "2027-01-01T20:25:57.439525+00:00",
+   "first_spread_home": 2.5,
+   "first_edge": 1.52,
+   "first_at": "2027-01-01T20:25:05.728954Z",
+   "first_pick_line": "Vanderbilt -2.5",
+   "line_history": [
+    {
+     "at": "2027-01-01T20:25:05.728954Z",
+     "spread_home": 2.5,
+     "edge": 1.52
+    }
+   ]
+  },
+  "373380": {
+   "gameId": 373380,
+   "date": "2027-01-03T01:30:00.000Z",
+   "home": "Texas A&M",
+   "away": "Auburn",
+   "neutral": false,
+   "pick": "Auburn",
+   "pick_line": "Auburn +4.0",
+   "spread_home": -4.0,
+   "book": "Odds feed (2 books)",
+   "edge": 1.6,
+   "tier": "play",
+   "tempo_flag": false,
+   "stake": 1,
+   "locked_at": "2027-01-01T20:25:05.728954Z",
+   "recorded_at": "2027-01-01T20:25:57.439525+00:00",
+   "first_spread_home": -4.0,
+   "first_edge": 1.6,
+   "first_at": "2027-01-01T20:25:05.728954Z",
+   "first_pick_line": "Auburn +4.0",
+   "line_history": [
+    {
+     "at": "2027-01-01T20:25:05.728954Z",
+     "spread_home": -4.0,
+     "edge": 1.6
+    }
+   ]
+  },
+  "376352": {
+   "gameId": 376352,
+   "date": "2027-01-03T03:00:00.000Z",
+   "home": "Saint Mary's",
+   "away": "San Diego",
+   "neutral": false,
+   "pick": "San Diego",
+   "pick_line": "San Diego +10.5",
+   "spread_home": -10.5,
+   "book": "Odds feed (1 books)",
+   "edge": 0.46,
+   "tier": "lean",
+   "tempo_flag": false,
+   "stake": 0,
+   "locked_at": "2027-01-01T20:25:05.728954Z",
+   "recorded_at": "2027-01-01T20:25:57.439525+00:00",
+   "first_spread_home": -10.5,
+   "first_edge": 0.46,
+   "first_at": "2027-01-01T20:25:05.728954Z",
+   "first_pick_line": "San Diego +10.5",
+   "line_history": [
+    {
+     "at": "2027-01-01T20:25:05.728954Z",
+     "spread_home": -10.5,
+     "edge": 0.46
+    }
+   ]
+  },
+  "376310": {
+   "gameId": 376310,
+   "date": "2027-01-03T03:00:00.000Z",
+   "home": "Arizona State",
+   "away": "BYU",
+   "neutral": false,
+   "pick": "Arizona State",
+   "pick_line": "Arizona State +1.5",
+   "spread_home": 1.5,
+   "book": "Draft Kings",
+   "edge": 0.8,
+   "tier": "lean",
+   "tempo_flag": false,
+   "stake": 0,
+   "locked_at": "2027-01-01T20:25:05.728954Z",
+   "recorded_at": "2027-01-01T20:25:57.439525+00:00",
+   "first_spread_home": 1.5,
+   "first_edge": 0.8,
+   "first_at": "2027-01-01T20:25:05.728954Z",
+   "first_pick_line": "Arizona State +1.5",
+   "line_history": [
+    {
+     "at": "2027-01-01T20:25:05.728954Z",
+     "spread_home": 1.5,
+     "edge": 0.8
+    }
+   ]
+  },
+  "376372": {
+   "gameId": 376372,
+   "date": "2027-01-03T03:00:00.000Z",
+   "home": "Sacramento State",
+   "away": "Cal State Bakersfield",
+   "neutral": false,
+   "pick": "Sacramento State",
+   "pick_line": "Sacramento State -2.5",
+   "spread_home": -2.5,
+   "book": "Odds feed (1 books)",
+   "edge": 0.16,
+   "tier": "lean",
+   "tempo_flag": false,
+   "stake": 0,
+   "locked_at": "2027-01-01T20:25:05.728954Z",
+   "recorded_at": "2027-01-01T20:25:57.439525+00:00",
+   "first_spread_home": -2.5,
+   "first_edge": 0.16,
+   "first_at": "2027-01-01T20:25:05.728954Z",
+   "first_pick_line": "Sacramento State -2.5",
+   "line_history": [
+    {
+     "at": "2027-01-01T20:25:05.728954Z",
+     "spread_home": -2.5,
+     "edge": 0.16
     }
    ]
   }
  },
- "updated": "2027-01-01T12:39:22.362725+00:00"
+ "updated": "2027-01-01T20:25:57.446863+00:00"
 }
